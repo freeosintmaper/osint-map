@@ -28,10 +28,6 @@
       unknown:   '#ef6c00'
     };
 
-    function t(key) {
-      return window.OSINTTranslations.translate(currentLang, key);
-    }
-
     var UI_PREFS_KEY='osint_ui_preferences_v2';
     function readUIPrefs(){return window.OSINTStorage.readObject(function(){return localStorage;},UI_PREFS_KEY);}
     var uiPrefs=readUIPrefs();
@@ -39,7 +35,9 @@
     var currentLang=['en','ru','uk'].indexOf(uiPrefs.language)>=0?uiPrefs.language:'en';
     var toolAccentColors=uiPrefs.toolColors&&typeof uiPrefs.toolColors==='object'?uiPrefs.toolColors:{};
     var uiPreset=uiPrefs.preset||'midnight',compactToolbar=uiPrefs.compactToolbar===true,motionEnabled=uiPrefs.motionEnabled!==false;
-    function t(key){return(i18n[currentLang]&&i18n[currentLang][key])||(i18n.en[key])||key;}
+    function t(key) {
+      return window.OSINTTranslations.translate(currentLang, key);
+    }
         var loginOverlay = document.getElementById('loginOverlay');
     var loginStatus = document.getElementById('loginStatus');
     var loginFormBlock = document.getElementById('loginFormBlock');
