@@ -69,6 +69,9 @@ jobs:
       - name: Test extracted storage utilities
         run: node scripts/test_storage.js
 
+      - name: Test frontend module wiring
+        run: node scripts/test_frontend_module_wiring.js
+
       - name: Check extracted JavaScript syntax
         run: |
           for file in js/*.js js/modules/*.js; do
