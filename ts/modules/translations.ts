@@ -138,7 +138,7 @@ const translations = {
         themeLight: '☀️ Light', themeDark: '🌙 Dark',
         appearance: 'Appearance'
       }
-    }; as const satisfies Record<Language, Record<string, string>>;
+    } as const satisfies Record<Language, Record<string, string>>;
 
 export function translate(language: string, key: string): string {
   const selected = (translations[language as Language] || translations.en) as Record<string, string>;
