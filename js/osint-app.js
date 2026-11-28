@@ -28,145 +28,6 @@
       unknown:   '#ef6c00'
     };
 
-    var i18n = {
-      ru: {
-        eventsPanelTitle: 'События', controlZones: 'Зоны контроля',
-        territoryRF: 'Территория РФ (DeepStateMap)',
-        owlControl: 'Project Owl',
-        owlPositions: 'Военные подразделения Project Owl',
-        owlGeolocations: 'Объекты и геолокации Project Owl',
-        owlCategoryAreas: 'Места сосредоточения / серая зона / неопределённые (Project Owl)',
-        deepStateDataDate: 'Дата геоданных DeepState',
-        owlArchiveDate: 'Дата архива Project Owl',
-        legendDateUnavailable: 'дата неизвестна',
-        legendCaveat: 'Даты показывают версию исходных данных, а не независимое подтверждение контроля территории.',
-        owlFrontline: 'Линия фронта (Project Owl)',
-        owlRussian: 'Действия РФ (Project Owl)',
-        owlUkrainian: 'Действия ВСУ (Project Owl)',
-        owlHolding: 'Места сосредоточения (Project Owl)',
-        owlGrey: 'Серая зона (Project Owl)',
-        owlUnknown: 'Неопределённая категория (Project Owl)',
-        userZones: 'Карта автора',
-        telegramEvents: 'События из Telegram',
-        raidAlert: 'Воздушная тревога', strike: 'Удар', operation: 'Операция',
-        offensive: 'Наступление', incident: 'Инцидент', politics: 'Политика',
-        summaryTitle: 'Сводка', eventsCount: 'событий',
-        unlocatedTitle: 'Без геопривязки',
-        unlocatedDescription: 'Потенциальные события, которые не получили безопасную привязку и поэтому не отображаются на карте. Показаны только агрегированные счётчики — без публикаций, ссылок и координат.',
-        unlocatedNoDate: 'Дата не указана',
-        noEvents: 'Нет событий', source: 'Источник',
-        toolMarker: 'Метка', toolLine: 'Линия', toolArrow: 'Стрелка',
-        toolPolygon: 'Зона', toolRectangle: 'Прямоугольник', toolCircle: 'Круг',
-        toolMeasure: 'Измерить расстояние', toolClear: 'Очистить всё',
-        toolEraser: 'Ластик — удалять по одной',
-        toolSettings: 'Настройки',
-        toolTheme: 'Тема', toolInfo: 'О проекте',
-        toolShowAll: 'Показать все события',
-        clearConfirm: 'Удалить все рисунки?', total: 'Всего',
-        countryUA: 'Украина', countryRU: 'РФ', countryOSINT: 'OSINT',
-        opacityLabel: 'Прозрачность', modeFill: 'Заливка', modeOutline: 'Контуры',
-        aboutText: 'Карта агрегирует открытые данные из Telegram.\n\nМы не проводим собственный анализ.',
-        time6h: '6ч', time24h: '24ч', time3d: '3д', time7d: '7д', timeAll: 'Всё',
-        updatedJustNow: 'только что', updatedMinutes: 'мин назад',
-        updatedHours: 'ч назад', updatedDays: 'дн назад', updatedLabel: 'Обновлено',
-        refreshTitle: 'Обновить сейчас',
-        settingsTitle: 'Настройки',
-        themeLight: '☀️ Светлая', themeDark: '🌙 Тёмная',
-        appearance: 'Оформление'
-      },
-      uk: {
-        eventsPanelTitle: 'Події', controlZones: 'Зони контролю',
-        territoryRF: 'Територія РФ',
-        owlControl: 'Project Owl',
-        owlPositions: 'Військові підрозділи Project Owl',
-        owlGeolocations: 'Об’єкти та геолокації Project Owl',
-        owlCategoryAreas: 'Місця зосередження / сіра зона / невизначені (Project Owl)',
-        deepStateDataDate: 'Дата геоданих DeepState',
-        owlArchiveDate: 'Дата архіву Project Owl',
-        legendDateUnavailable: 'дата невідома',
-        legendCaveat: 'Дати показують версію вихідних даних, а не незалежне підтвердження контролю території.',
-        owlFrontline: 'Лінія фронту (Project Owl)',
-        owlRussian: 'Дії РФ (Project Owl)',
-        owlUkrainian: 'Дії ЗСУ (Project Owl)',
-        owlHolding: 'Місця зосередження (Project Owl)',
-        owlGrey: 'Сіра зона (Project Owl)',
-        owlUnknown: 'Невизначена категорія (Project Owl)',
-        userZones: 'Карта автора',
-        telegramEvents: 'Події з Telegram',
-        raidAlert: 'Повітряна тривога', strike: 'Удар', operation: 'Операція',
-        offensive: 'Наступ', incident: 'Інцидент', politics: 'Політика',
-        summaryTitle: 'Зведення', eventsCount: 'подій',
-        unlocatedTitle: 'Без геоприв’язки',
-        unlocatedDescription: 'Потенційні події, які не отримали безпечної прив’язки й тому не відображаються на мапі. Показано лише агреговані лічильники — без публікацій, посилань і координат.',
-        unlocatedNoDate: 'Дату не вказано',
-        noEvents: 'Немає',
-        source: 'Джерело', toolMarker: 'Мітка', toolLine: 'Лінія', toolArrow: 'Стрілка',
-        toolPolygon: 'Зона', toolRectangle: 'Прямокутник', toolCircle: 'Коло',
-        toolMeasure: 'Виміряти', toolClear: 'Очистити все',
-        toolEraser: 'Ластик — видаляти по одній',
-        toolSettings: 'Налаштування',
-        toolTheme: 'Тема',
-        toolInfo: 'Про проект',
-        toolShowAll: 'Показати всі події',
-        clearConfirm: 'Видалити всі малюнки?', total: 'Всього',
-        countryUA: 'Україна', countryRU: 'РФ', countryOSINT: 'OSINT',
-        opacityLabel: 'Прозорість', modeFill: 'Заливка', modeOutline: 'Контури',
-        aboutText: 'Карта агрегує відкриті дані.',
-        time6h: '6г', time24h: '24г', time3d: '3д', time7d: '7д', timeAll: 'Все',
-        updatedJustNow: 'щойно', updatedMinutes: 'хв тому',
-        updatedHours: 'г тому', updatedDays: 'дн тому', updatedLabel: 'Оновлено',
-        refreshTitle: 'Оновити зараз',
-        settingsTitle: 'Налаштування',
-        themeLight: '☀️ Світла', themeDark: '🌙 Темна',
-        appearance: 'Оформлення'
-      },
-      en: {
-        eventsPanelTitle: 'Events', controlZones: 'Control Zones',
-        territoryRF: 'Territory held by RF',
-        owlControl: 'Project Owl',
-        owlPositions: 'Project Owl military units',
-        owlGeolocations: 'Project Owl objects and geolocations',
-        owlCategoryAreas: 'Holding areas / grey zones / unclassified (Project Owl)',
-        deepStateDataDate: 'DeepState data date',
-        owlArchiveDate: 'Project Owl archive date',
-        legendDateUnavailable: 'date unavailable',
-        legendCaveat: 'Dates identify source-data versions; they are not independent confirmation of territorial control.',
-        owlFrontline: 'Front line (Project Owl)',
-        owlRussian: 'Russian actions (Project Owl)',
-        owlUkrainian: 'Ukrainian actions (Project Owl)',
-        owlHolding: 'Holding areas (Project Owl)',
-        owlGrey: 'Grey zone (Project Owl)',
-        owlUnknown: 'Unclassified areas (Project Owl)',
-        userZones: "Author's map",
-        telegramEvents: 'Telegram Events',
-        raidAlert: 'Air Raid Alert', strike: 'Strike', operation: 'Operation',
-        offensive: 'Offensive', incident: 'Incident', politics: 'Politics',
-        summaryTitle: 'Summary', eventsCount: 'events',
-        unlocatedTitle: 'Without map location',
-        unlocatedDescription: 'Potential events that did not receive a safe location and therefore are not shown on the map. Only aggregate counts are displayed — no post text, links, or coordinates.',
-        unlocatedNoDate: 'Date unavailable',
-        noEvents: 'No events',
-        source: 'Source', toolMarker: 'Marker', toolLine: 'Line', toolArrow: 'Arrow',
-        toolPolygon: 'Polygon', toolRectangle: 'Rectangle', toolCircle: 'Circle',
-        toolMeasure: 'Measure', toolClear: 'Clear all',
-        toolEraser: 'Eraser — delete one by one',
-        toolSettings: 'Settings',
-        toolTheme: 'Theme',
-        toolInfo: 'About',
-        toolShowAll: 'Show all events',
-        clearConfirm: 'Delete all drawings?', total: 'Total',
-        countryUA: 'Ukraine', countryRU: 'RF', countryOSINT: 'OSINT',
-        opacityLabel: 'Opacity', modeFill: 'Fill', modeOutline: 'Outline',
-        aboutText: 'This map aggregates open data.',
-        time6h: '6h', time24h: '24h', time3d: '3d', time7d: '7d', timeAll: 'All',
-        updatedJustNow: 'just now', updatedMinutes: 'min ago',
-        updatedHours: 'h ago', updatedDays: 'd ago', updatedLabel: 'Updated',
-        refreshTitle: 'Refresh now',
-        settingsTitle: 'Settings',
-        themeLight: '☀️ Light', themeDark: '🌙 Dark',
-        appearance: 'Appearance'
-      }
-    };
     var UI_PREFS_KEY='osint_ui_preferences_v2';
     function readUIPrefs(){return window.OSINTStorage.readObject(function(){return localStorage;},UI_PREFS_KEY);}
     var uiPrefs=readUIPrefs();
@@ -174,7 +35,9 @@
     var currentLang=['en','ru','uk'].indexOf(uiPrefs.language)>=0?uiPrefs.language:'en';
     var toolAccentColors=uiPrefs.toolColors&&typeof uiPrefs.toolColors==='object'?uiPrefs.toolColors:{};
     var uiPreset=uiPrefs.preset||'midnight',compactToolbar=uiPrefs.compactToolbar===true,motionEnabled=uiPrefs.motionEnabled!==false;
-    function t(key){return(i18n[currentLang]&&i18n[currentLang][key])||(i18n.en[key])||key;}
+    function t(key) {
+      return window.OSINTTranslations.translate(currentLang, key);
+    }
         var loginOverlay = document.getElementById('loginOverlay');
     var loginStatus = document.getElementById('loginStatus');
     var loginFormBlock = document.getElementById('loginFormBlock');
@@ -1454,27 +1317,9 @@
     });
     map.addLayer(tgLayer);
 
+    // Compatibility wrapper: relative-time formatting is isolated and unit-tested.
     function getLastUpdateText() {
-      var data = window.TG_DATA || {};
-      var list = data.events || [];
-      var maxDate = data.generated_at ? new Date(data.generated_at).getTime() : 0;
-      if (!isFinite(maxDate)) maxDate = 0;
-      if (!maxDate) {
-        list.forEach(function(ev) {
-          if (ev.date) {
-            var ts = new Date(ev.date).getTime();
-            if (ts > maxDate) maxDate = ts;
-          }
-        });
-      }
-      if (!maxDate) return '';
-      var diffMin = Math.floor((Date.now() - maxDate) / 60000);
-      if (diffMin < 1) return t('updatedJustNow');
-      if (diffMin < 60) return diffMin + ' ' + t('updatedMinutes');
-      var diffH = Math.floor(diffMin / 60);
-      if (diffH < 24) return diffH + ' ' + t('updatedHours');
-      var diffD = Math.floor(diffH / 24);
-      return diffD + ' ' + t('updatedDays');
+      return window.OSINTRelativeTime.formatLastUpdateText(window.TG_DATA || {}, Date.now(), t);
     }
 
     var SOURCE_SIDE_BY_CHANNEL = {
