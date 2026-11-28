@@ -2,18 +2,23 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const previewDir = '.vite-preview';
 
 function copyLegacyRuntimeAssets() {
+  let outputDirectory = '.vite-preview';
+
   return {
     name: 'copy-legacy-runtime-assets',
     apply: 'build',
+    configResolved(config) {
+      outputDirectory = config.build.outDir;
+    },
     closeBundle() {
-      const output = path.resolve(root, previewDir);
+      const output = path.resolve(root, outputDirectory);
+
       for (const directory of ['data', 'js', 'lib']) {
         const source = path.resolve(root, directory);
         if (fs.existsSync(source)) {
-          fs.cpSync(source, path.join(output, directory), { recursive: true });
+          fs.cpSync(source, path.join(output, directory), { recursive: true, force: true });
         }
       }
 
@@ -38,7 +43,7 @@ export default ({ command }) => ({
     strictPort: true
   },
   build: {
-    outDir: previewDir,
+    outDir: '.vite-preview',
     emptyOutDir: true,
     sourcemap: false,
     rollupOptions: {

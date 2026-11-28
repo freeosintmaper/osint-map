@@ -2,13 +2,15 @@
   "name": "osint-map-frontend",
   "private": true,
   "version": "0.1.0",
-  "description": "Vite preview and validation tooling for the legacy-compatible OSINT Map frontend",
+  "description": "Vite build and validation tooling for the OSINT Map frontend",
   "scripts": {
     "dev": "npx --yes --package vite@7.2.2 vite --host 0.0.0.0",
     "build:preview": "npx --yes --package vite@7.2.2 vite build",
+    "build:pages": "npx --yes --package vite@7.2.2 vite build --outDir dist",
     "build:types": "npx --yes --package typescript@5.9.3 tsc --project tsconfig.json",
     "test:typescript": "npm run build:types && node scripts/test_typescript_relative_time.js && node scripts/test_typescript_safe_links.js && node scripts/test_typescript_storage.js && node scripts/test_typescript_translations.js && node scripts/test_typescript_event_provenance.js",
     "test:frontend": "node scripts/test_vite_foundation.js",
+    "test:pages": "node scripts/test_vite_pages_build.js",
     "test:accessibility": "node scripts/test_accessibility_foundation.js"
   }
 }

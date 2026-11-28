@@ -84,7 +84,7 @@ jobs:
       - name: Test shared accessibility and motion styles
         run: node scripts/test_accessibility_foundation.js
 
-      - name: Set up Node.js for the Vite preview
+      - name: Set up Node.js for the Vite builds
         uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -95,8 +95,14 @@ jobs:
       - name: Build the Vite compatibility preview
         run: npm run build:preview
 
-      - name: Verify built pages and legacy runtime assets
+      - name: Verify preview pages and legacy runtime assets
         run: npm run test:frontend
+
+      - name: Build the production GitHub Pages artifact
+        run: npm run build:pages
+
+      - name: Verify production pages and runtime assets
+        run: npm run test:pages
 
       - name: Check extracted JavaScript syntax
         run: |
