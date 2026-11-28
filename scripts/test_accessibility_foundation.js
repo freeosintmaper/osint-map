@@ -16,6 +16,9 @@ assert.match(stylesheet, /forced-colors:\s*active/, 'High-contrast mode support 
 for (const page of pages) {
   const html = fs.readFileSync(path.join(root, page), 'utf8');
   assert.match(html, /href=["']\.\/site-accessibility\.css\?v=1["']/, page + ' must load shared accessibility styles');
+  assert.ok(html.toLowerCase().includes('<html lang="ru"'), page + ' must declare Russian document language');
+  assert.ok(html.toLowerCase().includes('<meta name="viewport"'), page + ' must define a viewport for mobile layouts');
+  assert.ok(html.toLowerCase().includes('<title>'), page + ' must define a document title');
 }
 
 const packageJson = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
