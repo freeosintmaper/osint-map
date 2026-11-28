@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 24,
-      "delta": 22,
+      "current_period": 27,
+      "delta": 25,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -17,17 +17,66 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-11-28T09:20:01+00:00",
-      "description": "ВСУ ударили по служебному авто Васильевской больницы, погибли медицинская сестра и водитель, еще два человека ранены, сообщает Минздрав Запорожской области.\n🤬506😢92🙏49👍8😱4\n  \n  \n    21.1K views09:20",
+      "date": "2026-11-28T13:35:05+00:00",
+      "description": "В Киеве зафиксированы удары беспилотников по объектам критической инфраструктуры. Возможны перебои с электро- и водоснабжением, — Педалий Кличко\n👍123🔥37👌9❤8🤩2\n  \n  \n    6.42K views13:35",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Нежин",
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "boris_rozhin",
+        "operativnoZSU",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-11-28T12:38:32+00:00",
+      "description": "До трех возросло число пострадавших в результате российской атаки на Белую Церковь в Киевской области, — ГСЧС  «С утра враг атакует город. Под ударом оказались жилые дома, гаражный кооператив и объект",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-11-28T12:12:38+00:00",
+      "description": "У Києві влучання в обʼєкт критичної інфраструктури.  У деяких районах міста можуть бути перебої з електро- та водопостачанням, — Кличко \n\nhttps://t.me/operativnoZSU/\n🤬800🙏110😢102❤9😱5🔥4😁2\n  \n  \n    26.",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "boris_rozhin",
+        "operativnoZSU",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-11-28T10:01:31+00:00",
+      "description": "‼️🇷🇺🏴‍☠️ ВСУ нанесли удары по мирным объектам в Белгородской и Запорожской областях: погибли медработник и водитель\n\n▪️ В Белгородской области украинские беспилотники атаковали жилые дома, гражданскую",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
+        "RVvoenkor",
         "astrapress",
-        "boris_rozhin",
-        "uniannet"
+        "boris_rozhin"
       ],
       "status": "requires_human_review"
     }
@@ -35,32 +84,32 @@
   "corroborated_event_count": 8,
   "country_counts": {
     "RU": 6,
-    "UA": 26
+    "UA": 25
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 32,
+  "event_count": 31,
   "event_type_counts": {
-    "Military Operation": 5,
-    "Military Strike": 24,
-    "Political Development": 3
+    "Military Operation": 3,
+    "Military Strike": 27,
+    "Political Development": 1
   },
   "evidence_breakdown": {
     "cross_source_consistent_count": 8,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 24,
-    "rss_reports_not_independently_corroborated_count": 5
+    "not_independently_corroborated_count": 23,
+    "rss_reports_not_independently_corroborated_count": 7
   },
-  "generated_at": "2026-11-28T10:56:23Z",
+  "generated_at": "2026-11-28T13:48:11Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 3,
-  "not_verified_event_count": 24,
+  "new_since_previous_snapshot": 12,
+  "not_verified_event_count": 23,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 24,
-      "delta": 22,
+      "current_period": 27,
+      "delta": 25,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -70,19 +119,19 @@
     }
   ],
   "source_type_counts": {
-    "rss": 5,
-    "telegram": 27
+    "rss": 7,
+    "telegram": 24
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 7,
+      "events": 9,
       "location": "Киев"
     },
     {
       "country": "UA",
       "events": 3,
-      "location": "Нежин"
+      "location": "Харьков"
     },
     {
       "country": "UA",
@@ -97,38 +146,38 @@
     {
       "country": "UA",
       "events": 2,
-      "location": "Киевом"
-    },
-    {
-      "country": "UA",
-      "events": 2,
       "location": "Kremenchuk"
     },
     {
       "country": "UA",
-      "events": 2,
-      "location": "Днепр"
+      "events": 1,
+      "location": "Кременчуг"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 1,
-      "location": "Москва"
+      "location": "Херсон"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Слов'янськ"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 4,
+    "RVvoenkor": 5,
     "The Kyiv Independent": 3,
-    "astrapress": 4,
+    "astrapress": 3,
     "bazabazon": 1,
-    "boris_rozhin": 6,
+    "boris_rozhin": 3,
     "dva_majors": 1,
     "kyivindependent_official": 2,
-    "lost_armour": 1,
-    "operativnoZSU": 2,
-    "ukrpravda_news": 5,
-    "uniannet": 3,
-    "УНІАН": 1
+    "operativnoZSU": 4,
+    "ukrpravda_news": 4,
+    "uniannet": 4,
+    "УНІАН": 1,
+    "Українська правда": 2
   },
-  "window_end": "2026-11-28T10:56:23Z",
-  "window_start": "2026-11-27T10:56:23Z"
+  "window_end": "2026-11-28T13:48:11Z",
+  "window_start": "2026-11-27T13:48:11Z"
 }
