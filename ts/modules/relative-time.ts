@@ -13,7 +13,7 @@ export type Translate = (key: string) => string;
 
 function timestampOf(value: DateInput | null | undefined): number {
   if (value == null) return 0;
-  const timestamp = new Date(value).getTime();
+  const timestamp = value instanceof Date ? value.getTime() : new Date(value).getTime();
   return Number.isFinite(timestamp) ? timestamp : 0;
 }
 
@@ -27,7 +27,7 @@ export function formatLastUpdateText(
   now?: number,
   translate?: Translate
 ): string {
-  const safeData = data && typeof data === 'object' ? data : {};
+  const safeData: RelativeTimeData = data && typeof data === 'object' ? data : {};
   const events = Array.isArray(safeData.events) ? safeData.events : [];
   let maxDate = timestampOf(safeData.generated_at);
 
