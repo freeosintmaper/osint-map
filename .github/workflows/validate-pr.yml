@@ -75,6 +75,9 @@ jobs:
       - name: Test extracted relative-time utilities
         run: node scripts/test_relative_time.js
 
+      - name: Test extracted translations
+        run: node scripts/test_translations.js
+
       - name: Test frontend module wiring
         run: node scripts/test_frontend_module_wiring.js
 
