@@ -28,6 +28,7 @@ const requiredAssets = [
   'js/osint-bootstrap.js',
   'js/osint-extras.js',
   'js/territory-history.js',
+  'js/public-affairs.js',
   'js/modules/safe-links.js',
   'js/modules/event-provenance.js',
   'js/modules/storage.js',
@@ -61,7 +62,14 @@ assert.match(historyHtml, /territory-history\.js/, 'Territory history page scrip
 
 const affairsHtml = fs.readFileSync(path.join(output, 'public-affairs.html'), 'utf8');
 assert.match(affairsHtml, /Загрузка публикаций/, 'Public affairs page content must remain available');
-assert.ok(affairsHtml.toLowerCase().includes('<script'), 'Public affairs inline page logic must be preserved');
+assert.match(affairsHtml, /Content-Security-Policy/, 'Public affairs page must define a restrictive CSP');
+assert.match(affairsHtml, /<script src="\.\/js\/public-affairs\.js" defer><\/script>/, 'Public affairs logic must load as an external script');
+assert.doesNotMatch(affairsHtml, /<script>\s*[\s\S]*?<\/script>/, 'Public affairs page must not contain inline scripts');
+const affairsScript = fs.readFileSync(path.join(output, 'js/public-affairs.js'), 'utf8');
+assert.match(affairsScript, /document\.createElement\('a'\)/, 'Publication cards must use native links');
+assert.match(affairsScript, /noopener noreferrer/, 'External publication links must be isolated from the opener');
+assert.match(affairsScript, /url\.protocol !== 'https:'/ , 'Only HTTPS publication links may be rendered');
+assert.doesNotMatch(affairsScript, /window\.open/, 'Publication navigation must not rely on scripted popups');
 
 const robots = fs.readFileSync(path.join(output, 'robots.txt'), 'utf8');
 assert.ok(robots.toLowerCase().includes('sitemap: https://freeosintmaper.github.io/osint-map/sitemap.xml'), 'robots.txt must advertise the public sitemap');
