@@ -60,6 +60,9 @@ jobs:
       - name: Test territorial source history
         run: python scripts/test_territory_history.py
 
+      - name: Test extracted safe-link utilities
+        run: node scripts/test_safe_links.js
+
       - name: Check extracted JavaScript syntax
         run: |
           for file in js/*.js js/modules/*.js; do
