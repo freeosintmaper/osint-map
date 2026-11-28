@@ -66,6 +66,9 @@ jobs:
       - name: Test extracted event provenance utilities
         run: node scripts/test_event_provenance.js
 
+      - name: Test extracted storage utilities
+        run: node scripts/test_storage.js
+
       - name: Check extracted JavaScript syntax
         run: |
           for file in js/*.js js/modules/*.js; do
