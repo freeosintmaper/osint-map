@@ -168,9 +168,9 @@
       }
     };
     var UI_PREFS_KEY='osint_ui_preferences_v2';
-    function readUIPrefs(){try{var p=JSON.parse(localStorage.getItem(UI_PREFS_KEY)||'{}');return p&&typeof p==='object'&&!Array.isArray(p)?p:{};}catch(e){return {};}}
+    function readUIPrefs(){return window.OSINTStorage.readObject(function(){return localStorage;},UI_PREFS_KEY);}
     var uiPrefs=readUIPrefs();
-    function writeUIPrefs(){try{localStorage.setItem(UI_PREFS_KEY,JSON.stringify(uiPrefs));}catch(e){console.warn('UI preferences unavailable:',e.message);}}
+    function writeUIPrefs(){var result=window.OSINTStorage.writeJson(function(){return localStorage;},UI_PREFS_KEY,uiPrefs);if(!result.ok)console.warn('UI preferences unavailable:',result.error);}
     var currentLang=['en','ru','uk'].indexOf(uiPrefs.language)>=0?uiPrefs.language:'en';
     var toolAccentColors=uiPrefs.toolColors&&typeof uiPrefs.toolColors==='object'?uiPrefs.toolColors:{};
     var uiPreset=uiPrefs.preset||'midnight',compactToolbar=uiPrefs.compactToolbar===true,motionEnabled=uiPrefs.motionEnabled!==false;
