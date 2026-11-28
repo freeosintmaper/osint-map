@@ -1,0 +1,11 @@
+{
+  "name": "osint-map-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Vite preview and validation tooling for the legacy-compatible OSINT Map frontend",
+  "scripts": {
+    "dev": "npx --yes --package vite@7.2.2 vite --host 0.0.0.0",
+    "build:preview": "npx --yes --package vite@7.2.2 vite build",
+    "test:frontend": "node scripts/test_vite_foundation.js"
+  }
+}
