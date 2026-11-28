@@ -72,6 +72,9 @@ jobs:
       - name: Test extracted storage utilities
         run: node scripts/test_storage.js
 
+      - name: Test extracted relative-time utilities
+        run: node scripts/test_relative_time.js
+
       - name: Test frontend module wiring
         run: node scripts/test_frontend_module_wiring.js
 
