@@ -62,6 +62,6 @@ jobs:
 
       - name: Check extracted JavaScript syntax
         run: |
-          for file in js/*.js; do
+          for file in js/*.js js/modules/*.js; do
             node --check "$file"
           done
