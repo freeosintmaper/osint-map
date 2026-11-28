@@ -22,7 +22,7 @@ function copyLegacyRuntimeAssets() {
         }
       }
 
-      for (const file of ['icon.svg', 'manifest.json', 'sw.js']) {
+      for (const file of ['icon.svg', 'manifest.json', 'sw.js', 'robots.txt', 'sitemap.xml']) {
         const source = path.resolve(root, file);
         if (fs.existsSync(source)) {
           fs.copyFileSync(source, path.join(output, file));
