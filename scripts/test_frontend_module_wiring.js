@@ -21,12 +21,14 @@ const bootstrapPosition = scriptPosition('js/osint-bootstrap.js');
 const eventProvenance = scriptPosition('js/modules/event-provenance.js');
 const storage = scriptPosition('js/modules/storage.js');
 const relativeTime = scriptPosition('js/modules/relative-time.js');
+const translations = scriptPosition('js/modules/translations.js');
 const appPosition = scriptPosition('js/osint-app.js');
 
 assert.ok(safeLinks < bootstrapPosition, 'safe-links must load before bootstrap');
 assert.ok(eventProvenance < appPosition, 'event-provenance must load before app');
 assert.ok(storage < appPosition, 'storage must load before app');
 assert.ok(relativeTime < appPosition, 'relative-time must load before app');
+assert.ok(translations < appPosition, 'translations must load before app');
 
 for (const name of ['escapeHtml', 'safeHttpUrl', 'isDirectVideoFile', 'telegramEmbedUrl']) {
   assert.match(bootstrap, new RegExp('function ' + name + '\\('), 'Missing compatibility wrapper: ' + name);
@@ -37,5 +39,6 @@ for (const name of ['getEventSourceLabel', 'formatProvenanceDate', 'getEventSour
 assert.match(app, /OSINTStorage\.readObject/);
 assert.match(app, /OSINTStorage\.writeJson/);
 assert.match(app, /OSINTRelativeTime\.formatLastUpdateText/);
+assert.match(app, /OSINTTranslations\.translate/);
 
 console.log('Frontend module wiring tests passed.');
