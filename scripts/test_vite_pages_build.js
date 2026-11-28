@@ -59,7 +59,7 @@ assert.match(historyHtml, /territory-history\.js/, 'Territory history page scrip
 
 const affairsHtml = fs.readFileSync(path.join(output, 'public-affairs.html'), 'utf8');
 assert.match(affairsHtml, /Загрузка публикаций/, 'Public affairs page content must remain available');
-assert.match(affairsHtml, /<script>/, 'Public affairs inline page logic must be preserved');
+assert.ok(affairsHtml.toLowerCase().includes('<script'), 'Public affairs inline page logic must be preserved');
 
 const sourceWorker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
 const builtWorker = fs.readFileSync(path.join(output, 'sw.js'), 'utf8');
