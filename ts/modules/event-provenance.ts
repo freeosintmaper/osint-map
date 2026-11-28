@@ -42,7 +42,7 @@ export function getEventSourceLabel(event: EventLike | null | undefined): string
 
 export function formatProvenanceDate(value: unknown): string {
   if (!value) return '';
-  const date = new Date(value as string | number | Date);
+  const date = new Date(value as string | number);
   return Number.isFinite(date.getTime()) ? date.toLocaleString('ru-RU') : '';
 }
 
