@@ -107,6 +107,18 @@ def _write_source_health():
     os.replace(temporary_path, SOURCE_HEALTH_FILE)
 
 
+def _should_preserve_previous_snapshot(successful_fetches, total_channels, parsed_posts, previous_event_count):
+    """Reject clearly degraded Telegram scrapes instead of publishing an empty snapshot."""
+    if previous_event_count <= 0:
+        return False
+    minimum_successes = max(3, math.ceil(total_channels * 0.4))
+    if successful_fetches < minimum_successes:
+        return True
+    if parsed_posts == 0:
+        return True
+    return False
+
+
 SPEAKER_CAPITALS = {
     "зеленськ": [50.4501, 30.5234, "Киев", "UA"],
     "зеленск": [50.4501, 30.5234, "Киев", "UA"],
@@ -2087,6 +2099,8 @@ def main():
     skipped_llm_not_event = 0
     llm_used_count = 0
     llm_fallbacks = 0
+    successful_fetches = 0
+    parsed_posts = 0
 
     for channel in CHANNELS:
         print(f"Парсим @{channel}...")
@@ -2095,7 +2109,9 @@ def main():
             stats[channel] = 0
             _update_source_health(channel, items_seen=0, events_matched=0)
             continue
+        successful_fetches += 1
         posts = extract_posts(html)
+        parsed_posts += len(posts)
         print(f"  Найдено постов: {len(posts)}")
         health_updates = {"items_seen": len(posts)}
         latest_item_at = _latest_post_published_at(posts)
@@ -2305,13 +2321,12 @@ def main():
         "events": raw_events
     }
     output = "window.TG_DATA = " + json.dumps(payload, ensure_ascii=False) + ";"
-    # Do not replace a complete published dataset with a degraded regex-only
-    # scrape when the LLM circuit breaker trips. This avoids silently losing
-    # events during Cloudflare Workers AI 429/out-of-capacity periods.
+    # Keep the last known-good snapshot if the source scrape is clearly degraded.
+    # This covers endpoint failures, Telegram HTML/parser changes, and LLM outages.
     preserve_previous_events = False
     previous_event_count = 0
-    if llm_disabled and os.path.isfile("data/telegram-events.js"):
-        try:
+    try:
+        if os.path.isfile("data/telegram-events.js"):
             with open("data/telegram-events.js", "r", encoding="utf-8") as f:
                 previous_output = f.read()
             previous_match = re.match(
@@ -2321,16 +2336,27 @@ def main():
             if previous_match:
                 previous_payload = json.loads(previous_match.group(1))
                 previous_events = previous_payload.get("events")
-                if isinstance(previous_events, list) and previous_events:
-                    preserve_previous_events = True
+                if isinstance(previous_events, list):
                     previous_event_count = len(previous_events)
-                    print(
-                        f"  ⚠️ LLM circuit breaker сработал: сохраняю предыдущий "
-                        f"набор из {previous_event_count} событий вместо "
-                        f"неполной выгрузки из {len(raw_events)}."
-                    )
-        except (OSError, ValueError, TypeError) as exc:
-            print(f"  ⚠️ Не удалось проверить предыдущий набор событий: {exc}", file=sys.stderr)
+        degraded_sources = _should_preserve_previous_snapshot(
+            successful_fetches, len(CHANNELS), parsed_posts, previous_event_count
+        )
+        preserve_previous_events = previous_event_count > 0 and (degraded_sources or llm_disabled)
+        if preserve_previous_events:
+            reason = []
+            if degraded_sources:
+                reason.append(
+                    f"источники/парсер: успешно загружено {successful_fetches}/{len(CHANNELS)} каналов, "
+                    f"извлечено постов {parsed_posts}"
+                )
+            if llm_disabled:
+                reason.append("LLM circuit breaker")
+            print(
+                f"  ⚠️ Неполная выгрузка ({'; '.join(reason)}): сохраняю предыдущий "
+                f"набор из {previous_event_count} событий вместо {len(raw_events)}."
+            )
+    except (OSError, ValueError, TypeError) as exc:
+        print(f"  ⚠️ Не удалось проверить предыдущий набор событий: {exc}", file=sys.stderr)
 
     if not preserve_previous_events:
         temp_path = "data/telegram-events.js.tmp"
@@ -2362,6 +2388,8 @@ def main():
     print(f"   🤖 LLM использована успешно: {llm_used_count}")
     print(f"   🤖 LLM отклонил (не событие): {skipped_llm_not_event}")
     print(f"   🤖 Fallback на regex: {llm_fallbacks}")
+    print(f"   📡 Успешно загружено Telegram-каналов: {successful_fetches}/{len(CHANNELS)}")
+    print(f"   📥 Извлечено постов до фильтрации: {parsed_posts}")
     print(f"   🤖 LLM отключена (circuit breaker): {llm_disabled}")
 
     print("\n📊 Статистика по каналам:")
