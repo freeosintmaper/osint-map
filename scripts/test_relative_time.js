@@ -24,6 +24,6 @@ assert.equal(
 );
 assert.equal(formatLastUpdateText({ generated_at: 'not-a-date', events: [] }, now, t), '');
 assert.equal(formatLastUpdateText(null, now, t), '');
-assert.equal(formatLastUpdateText({ generated_at: '2026-11-28T12:00:00Z' }, now), 'updatedJust now');
+assert.equal(formatLastUpdateText({ generated_at: '2026-11-28T12:00:00Z' }, now), 'updatedJustNow');
 
 console.log('Relative-time utility tests passed.');
