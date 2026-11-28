@@ -824,3 +824,73 @@ body.dark #zoneEditorPanel h4,
 body.dark #settingsPanel .settings-header {
   border-color: rgba(235, 243, 255, .045) !important;
 }
+
+
+/* Final polish: predictable motion, keyboard focus and compact-screen ergonomics. */
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent) !important;
+  outline-offset: 3px;
+  border-radius: 9px;
+}
+
+#eventsPanel .panel-body {
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
+#eventsPanel .event-item,
+#toolbar button,
+#mobileToggle button,
+#settingsPanel button,
+#settingsPanel select {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  #mapBrand,
+  #userBtn,
+  #eventsPanel,
+  #toolbar,
+  .info.legend,
+  #mobileToggle button,
+  #zoneEditBar {
+    background: var(--bg-panel);
+  }
+}
+
+@media (max-width: 768px) {
+  #toolbar {
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    max-width: calc(100vw - 24px);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  #toolbar::-webkit-scrollbar { display: none; }
+
+  #eventsPanel {
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+
+  #eventsPanel .event-tools {
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+  }
+
+  #eventsPanel .event-tools::-webkit-scrollbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

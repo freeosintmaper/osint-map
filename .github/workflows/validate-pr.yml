@@ -81,6 +81,17 @@ jobs:
       - name: Test frontend module wiring
         run: node scripts/test_frontend_module_wiring.js
 
+      - name: Set up Node.js for the Vite preview
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build the Vite compatibility preview
+        run: npm run build:preview
+
+      - name: Verify built pages and legacy runtime assets
+        run: npm run test:frontend
+
       - name: Check extracted JavaScript syntax
         run: |
           for file in js/*.js js/modules/*.js; do
