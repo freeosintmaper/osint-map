@@ -88,7 +88,7 @@
 
 ### Технологии
 
-- **Frontend:** HTML, CSS и JavaScript без сборщика; [Leaflet](https://leafletjs.com/).
+- **Frontend:** многостраничное приложение на HTML/CSS/JavaScript с Vite для локальной разработки и production-сборки; отдельные безопасные утилиты постепенно переводятся на TypeScript; [Leaflet](https://leafletjs.com/).
 - **Карта и инструменты:** Leaflet.markercluster, Leaflet.draw, polylineDecorator.
 - **Обработка Telegram:** Python 3.11, регулярные выражения, [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/).
 - **Геоданные:** GeoNames, OpenStreetMap Nominatim для ограниченного уточнения явно названных мест.
@@ -96,15 +96,41 @@
 - **ИИ-помощник зон:** Supabase Edge Function и Gemini; формирует только проверяемые черновики, не сохраняет изменения автоматически.
 - **Публикация и автоматизация:** GitHub Pages и GitHub Actions.
 
-### Локальный запуск
+### Локальная разработка frontend
 
-Для просмотра фронтенда нужен Python 3 и доступ в интернет к используемым внешним сервисам:
+Для frontend-разработки нужны Git, Node.js и npm. Vite обслуживает все пять публичных страниц и сохраняет совместимость с legacy runtime-ресурсами.
 
     git clone https://github.com/freeosintmaper/osint-map.git
     cd osint-map
-    python3 -m http.server 8000
+    npm run dev
 
-Откройте <http://localhost:8000>. Не рекомендуется запускать страницу через <code>file://</code>: используйте локальный HTTP-сервер.
+Откройте <http://localhost:5173>. Для проверки production-сборки выполните:
+
+    npm run build:pages
+
+Сборка будет создана в каталоге <code>dist/</code>. Не запускайте страницы через <code>file://</code>: используйте Vite или локальный HTTP-сервер.
+
+### Проверки frontend
+
+Доступные команды из <code>package.json</code>:
+
+| Команда | Назначение |
+|---|---|
+| <code>npm run build:preview</code> | Собрать preview в <code>.vite-preview/</code>. |
+| <code>npm run build:pages</code> | Собрать production-версию для GitHub Pages в <code>dist/</code>. |
+| <code>npm run build:types</code> | Проверить TypeScript в строгом режиме. |
+| <code>npm run test:typescript</code> | Проверить типизированные frontend-модули и их регрессии. |
+| <code>npm run test:frontend</code> | Проверить Vite preview и наличие legacy runtime-ресурсов. |
+| <code>npm run test:pages</code> | Проверить production-сборку публичных страниц и SEO-файлы. |
+| <code>npm run test:accessibility</code> | Проверить общие основы доступности и поддержку reduced motion. |
+
+Для полного локального прогона frontend-проверок:
+
+    npm run build:preview
+    npm run test:typescript
+    npm run test:frontend
+    npm run test:pages
+    npm run test:accessibility
 
 **Запуск Telegram-парсера:**
 
