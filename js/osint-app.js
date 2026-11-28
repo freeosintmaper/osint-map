@@ -1454,27 +1454,9 @@
     });
     map.addLayer(tgLayer);
 
+    // Compatibility wrapper: relative-time formatting is isolated and unit-tested.
     function getLastUpdateText() {
-      var data = window.TG_DATA || {};
-      var list = data.events || [];
-      var maxDate = data.generated_at ? new Date(data.generated_at).getTime() : 0;
-      if (!isFinite(maxDate)) maxDate = 0;
-      if (!maxDate) {
-        list.forEach(function(ev) {
-          if (ev.date) {
-            var ts = new Date(ev.date).getTime();
-            if (ts > maxDate) maxDate = ts;
-          }
-        });
-      }
-      if (!maxDate) return '';
-      var diffMin = Math.floor((Date.now() - maxDate) / 60000);
-      if (diffMin < 1) return t('updatedJustNow');
-      if (diffMin < 60) return diffMin + ' ' + t('updatedMinutes');
-      var diffH = Math.floor(diffMin / 60);
-      if (diffH < 24) return diffH + ' ' + t('updatedHours');
-      var diffD = Math.floor(diffH / 24);
-      return diffD + ' ' + t('updatedDays');
+      return window.OSINTRelativeTime.formatLastUpdateText(window.TG_DATA || {}, Date.now(), t);
     }
 
     var SOURCE_SIDE_BY_CHANNEL = {
