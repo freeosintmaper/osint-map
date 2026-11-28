@@ -2330,7 +2330,7 @@ def main():
             with open("data/telegram-events.js", "r", encoding="utf-8") as f:
                 previous_output = f.read()
             previous_match = re.match(
-                r"^\\s*window\\.TG_DATA\\s*=\\s*(\\{.*\\})\\s*;?\\s*$",
+                r"^\s*window\.TG_DATA\s*=\s*(\{.*\})\s*;?\s*$",
                 previous_output, re.DOTALL
             )
             if previous_match:
