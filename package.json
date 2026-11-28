@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "npx --yes --package vite@7.2.2 vite --host 0.0.0.0",
     "build:preview": "npx --yes --package vite@7.2.2 vite build",
+    "build:types": "npx --yes --package typescript@5.9.3 tsc --project tsconfig.json",
+    "test:typescript": "npm run build:types && node scripts/test_typescript_relative_time.js",
     "test:frontend": "node scripts/test_vite_foundation.js"
   }
 }
