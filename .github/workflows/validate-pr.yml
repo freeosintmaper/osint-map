@@ -63,6 +63,9 @@ jobs:
       - name: Test extracted safe-link utilities
         run: node scripts/test_safe_links.js
 
+      - name: Test extracted event provenance utilities
+        run: node scripts/test_event_provenance.js
+
       - name: Check extracted JavaScript syntax
         run: |
           for file in js/*.js js/modules/*.js; do
