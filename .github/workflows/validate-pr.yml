@@ -86,7 +86,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Type-check and test migrated TypeScript utilities
+      - name: Type-check and test migrated TypeScript modules
         run: npm run test:typescript
 
       - name: Build the Vite compatibility preview
