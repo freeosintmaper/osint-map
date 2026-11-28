@@ -61,12 +61,11 @@ export function getEventSourceRecords(event: EventLike | null | undefined): Even
 
   const sourceType = eventValue(event, 'source_type') || 'telegram';
   const date = eventValue(event, 'date') || null;
-  const url = eventValue(event, 'url') || null;
 
   const fallback: EventSourceRecord[] = channels.map(channel => ({
     channel,
     source_type: sourceType,
-    url: channels.length === 1 ? url : null,
+    url: channels.length === 1 ? eventValue(event, 'url') : null,
     date
   }));
 
