@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-11-28T15:25:41Z",
+      "description": "На Полтавщині військового засудили за втрату FPV-дронів вартістю майже 1,5 мільйона гривень",
+      "event_type": "Military Strike",
+      "id": "rss-463b8aa260b9c51d3c-c6a397",
+      "lat": 49.5883,
+      "lng": 34.5514,
+      "location": "Полтава",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-11-28T15:25:41Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/poltava/1458771-na-poltavsini-vijskovogo-zasudili-za-vtratu-fpv-droniv-vartistu-majze-15-miljona-griven/"
+        }
+      ],
+      "url": "https://suspilne.media/poltava/1458771-na-poltavsini-vijskovogo-zasudili-za-vtratu-fpv-droniv-vartistu-majze-15-miljona-griven/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_ukrpravda",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -615,34 +643,6 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-21T16:56:22Z",
-      "description": "Сили оборони уразили командний пункт РФ у районі Пришиба на Запоріжжі — Генштаб ЗСУ",
-      "event_type": "Military Strike",
-      "id": "rss-ea7756f5c49836987f-fe13d6",
-      "lat": 47.8388,
-      "lng": 35.1396,
-      "location": "Запорожье",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-11-21T16:56:22Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/zaporizhzhia/1455871-sili-oboroni-urazili-komandnij-punkt-rf-u-rajoni-prisiba-na-zaporizzi-genstab-zsu/"
-        }
-      ],
-      "url": "https://suspilne.media/zaporizhzhia/1455871-sili-oboroni-urazili-komandnij-punkt-rf-u-rajoni-prisiba-na-zaporizzi-genstab-zsu/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
@@ -650,54 +650,54 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
       "items_seen": 17,
-      "last_attempt": "2026-11-28T13:48:07Z",
+      "last_attempt": "2026-11-28T17:12:41Z",
       "last_error": null,
-      "last_success": "2026-11-28T13:48:07Z",
-      "latest_item_at": "2026-11-28T13:33:32Z",
+      "last_success": "2026-11-28T17:12:41Z",
+      "latest_item_at": "2026-11-28T14:59:17Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 3,
       "items_seen": 15,
-      "last_attempt": "2026-11-28T13:48:07Z",
+      "last_attempt": "2026-11-28T17:12:41Z",
       "last_error": null,
-      "last_success": "2026-11-28T13:48:07Z",
-      "latest_item_at": "2026-11-28T12:23:36Z",
+      "last_success": "2026-11-28T17:12:41Z",
+      "latest_item_at": "2026-11-28T17:04:09Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 8,
+      "events_mapped": 1,
       "items_seen": 50,
-      "last_attempt": "2026-11-28T13:48:07Z",
-      "last_error": "HTTP 403",
-      "last_success": "2026-11-28T10:38:14Z",
-      "latest_item_at": "2026-11-28T10:31:09Z",
-      "status": "error"
+      "last_attempt": "2026-11-28T17:12:41Z",
+      "last_error": null,
+      "last_success": "2026-11-28T17:12:41Z",
+      "latest_item_at": "2026-11-28T17:08:35Z",
+      "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 2,
       "items_seen": 20,
-      "last_attempt": "2026-11-28T13:48:07Z",
+      "last_attempt": "2026-11-28T17:12:41Z",
       "last_error": null,
-      "last_success": "2026-11-28T13:48:07Z",
-      "latest_item_at": "2026-11-28T13:30:00Z",
+      "last_success": "2026-11-28T17:12:41Z",
+      "latest_item_at": "2026-11-28T16:32:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 1,
       "items_seen": 100,
-      "last_attempt": "2026-11-28T13:48:07Z",
+      "last_attempt": "2026-11-28T17:12:41Z",
       "last_error": null,
-      "last_success": "2026-11-28T13:48:07Z",
-      "latest_item_at": "2026-11-28T13:45:00Z",
+      "last_success": "2026-11-28T17:12:41Z",
+      "latest_item_at": "2026-11-28T17:07:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-11-28T13:48:07Z",
+  "generated_at": "2026-11-28T17:12:41Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
