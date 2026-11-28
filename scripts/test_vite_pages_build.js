@@ -64,7 +64,7 @@ assert.match(affairsHtml, /Загрузка публикаций/, 'Public affai
 assert.ok(affairsHtml.toLowerCase().includes('<script'), 'Public affairs inline page logic must be preserved');
 
 const robots = fs.readFileSync(path.join(output, 'robots.txt'), 'utf8');
-assert.match(robots, /Sitemap:\\s*https:\\/\\/freeosintmaper\\.github\\.io\\/osint-map\\/sitemap\\.xml/i, 'robots.txt must advertise the public sitemap');
+assert.ok(robots.toLowerCase().includes('sitemap: https://freeosintmaper.github.io/osint-map/sitemap.xml'), 'robots.txt must advertise the public sitemap');
 
 const sitemap = fs.readFileSync(path.join(output, 'sitemap.xml'), 'utf8');
 for (const page of ['', 'corrections.html', 'methodology.html', 'public-affairs.html', 'territory-history.html']) {
