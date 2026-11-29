@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "channel": "rss_kyivindependent",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-11-29T02:57:29Z",
+      "description": "Russian attack on Zaporizhzhia kills 1, injures 2, including child",
+      "event_type": "Military Offensive",
+      "id": "rss-62a5866ffa6c3a11bf-fe13d6",
+      "lat": 47.8388,
+      "lng": 35.1396,
+      "location": "Запорожье",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_kyivindependent",
+          "date": "2026-11-29T02:57:29Z",
+          "publisher": "The Kyiv Independent",
+          "source_type": "rss",
+          "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-2-including-child/"
+        }
+      ],
+      "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-2-including-child/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_ukrpravda",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -24,6 +52,62 @@
         }
       ],
       "url": "https://www.pravda.com.ua/news/2026/11/28/8065156/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-11-28T17:20:10Z",
+      "description": "У Слов'янську і Краматорську внаслідок обстрілів 28 листопада поранені двоє людей",
+      "event_type": "Military Strike",
+      "id": "rss-cd79e4819258134cf2-025cb9",
+      "lat": 48.7389,
+      "lng": 37.5848,
+      "location": "Краматорск",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-11-28T17:20:10Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/donbas/1458799-u-slovansku-i-kramatorsku-vnaslidok-obstriliv-28-listopada-poraneni-dvoe-ludej/"
+        }
+      ],
+      "url": "https://suspilne.media/donbas/1458799-u-slovansku-i-kramatorsku-vnaslidok-obstriliv-28-listopada-poraneni-dvoe-ludej/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-11-28T17:20:10Z",
+      "description": "У Слов'янську і Краматорську внаслідок обстрілів 28 листопада поранені двоє людей",
+      "event_type": "Military Strike",
+      "id": "rss-cd79e4819258134cf2-4353e7",
+      "lat": 48.8531,
+      "lng": 37.6126,
+      "location": "Славянск",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-11-28T17:20:10Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/donbas/1458799-u-slovansku-i-kramatorsku-vnaslidok-obstriliv-28-listopada-poraneni-dvoe-ludej/"
+        }
+      ],
+      "url": "https://suspilne.media/donbas/1458799-u-slovansku-i-kramatorsku-vnaslidok-obstriliv-28-listopada-poraneni-dvoe-ludej/",
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
@@ -650,54 +734,54 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
       "items_seen": 17,
-      "last_attempt": "2026-11-28T22:51:44Z",
+      "last_attempt": "2026-11-29T03:26:43Z",
       "last_error": null,
-      "last_success": "2026-11-28T22:51:44Z",
+      "last_success": "2026-11-29T03:26:43Z",
       "latest_item_at": "2026-11-28T14:59:17Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
-      "events_mapped": 2,
+      "events_mapped": 3,
       "items_seen": 15,
-      "last_attempt": "2026-11-28T22:51:44Z",
+      "last_attempt": "2026-11-29T03:26:43Z",
       "last_error": null,
-      "last_success": "2026-11-28T22:51:44Z",
-      "latest_item_at": "2026-11-28T20:30:41Z",
+      "last_success": "2026-11-29T03:26:43Z",
+      "latest_item_at": "2026-11-29T02:57:29Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 7,
+      "events_mapped": 3,
       "items_seen": 50,
-      "last_attempt": "2026-11-28T22:51:44Z",
-      "last_error": "HTTP 403",
-      "last_success": "2026-11-28T17:12:41Z",
-      "latest_item_at": "2026-11-28T17:08:35Z",
-      "status": "error"
+      "last_attempt": "2026-11-29T03:26:43Z",
+      "last_error": null,
+      "last_success": "2026-11-29T03:26:43Z",
+      "latest_item_at": "2026-11-28T22:32:17Z",
+      "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 3,
       "items_seen": 20,
-      "last_attempt": "2026-11-28T22:51:44Z",
+      "last_attempt": "2026-11-29T03:26:43Z",
       "last_error": null,
-      "last_success": "2026-11-28T22:51:44Z",
-      "latest_item_at": "2026-11-28T21:37:00Z",
+      "last_success": "2026-11-29T03:26:43Z",
+      "latest_item_at": "2026-11-29T00:36:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-11-28T22:51:44Z",
+      "last_attempt": "2026-11-29T03:26:43Z",
       "last_error": null,
-      "last_success": "2026-11-28T22:51:44Z",
-      "latest_item_at": "2026-11-28T22:46:00Z",
+      "last_success": "2026-11-29T03:26:43Z",
+      "latest_item_at": "2026-11-29T03:22:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-11-28T22:51:44Z",
+  "generated_at": "2026-11-29T03:26:43Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }

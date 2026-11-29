@@ -4,162 +4,75 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 55,
-      "delta": 53,
+      "current_period": 56,
+      "delta": 55,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [
-    {
-      "country": "UA",
-      "date": "2026-11-28T21:45:16+00:00",
-      "description": "Внаслідок атаки російських БпЛА у Києві пошкоджено адміністративну будівлю в Солом’янському районі, відомо про загиблу жінку та 5 постраждалих, серед яких 5-річний хлопчик та 17-річний підліток.\n\nУ Ше",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-11-28T21:35:54+00:00",
-      "description": "Генштаб ЗСУ підтвердив, що Сили оборони в ніч на 28 листопада уразили вузол Urals у Самарській області РФ, станцію «Нурліно» в Башкортостані та НПЗ в Ростовській області Росії\n\n📰 підписатися",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Самара",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-28T20:00:33+00:00",
-      "description": "В оккупированном Луганске при ударе беспилотников погибли три человека\n\nВ субботу вечером беспилотники ударили по восточной части оккупированного Луганска, сообщил глава «ЛНР» Леонид Пасечник. По его ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Луганск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-28T17:58:19+00:00",
-      "description": "‼️🇷🇺☦Кровавый удар по торговому центру и кафе в Луганске: убиты мирные жители\n\n▪️Вечером в субботу враг совершил варварскую атаку: украинские БПЛА атаковали район торгового центра, кафе и пункта выдач",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Луганск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-28T17:55:20+00:00",
-      "description": "💥 Більше 30 загиблих: Сили оборони атакували дронами базу \"Рубикона\" в окупованому Бердянську\n\nВнаслідок удару знищена навчально-тренувальна база для підготовки пілотів, місце розташування особового с",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Бердянськ",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "exilenova_plus",
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-28T17:30:02+00:00",
-      "description": "‼️🇷🇺🇺🇦 Мощный удар по центру Синельниково в Днепропетровской области\n\n▪️ Сообщается о масштабном прилёте в центральной части города Синельниково Днепропетровской области.\n⚠️Подписаться на RV: MAX | t.",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Синельниково",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "lost_armour"
-      ],
-      "status": "requires_human_review"
-    }
-  ],
+  "attention_candidates": [],
   "corroborated_event_count": 10,
   "country_counts": {
     "RU": 12,
-    "UA": 47,
+    "UA": 49,
     "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 60,
+  "event_count": 62,
   "event_type_counts": {
-    "Military Offensive": 1,
+    "Military Offensive": 2,
     "Military Operation": 2,
-    "Military Strike": 55,
+    "Military Strike": 56,
     "Political Development": 2
   },
   "evidence_breakdown": {
     "cross_source_consistent_count": 10,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 50,
-    "rss_reports_not_independently_corroborated_count": 23
+    "not_independently_corroborated_count": 52,
+    "rss_reports_not_independently_corroborated_count": 26
   },
-  "generated_at": "2026-11-28T22:51:49Z",
+  "generated_at": "2026-11-29T03:26:47Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 20,
-  "not_verified_event_count": 50,
+  "new_since_previous_snapshot": 8,
+  "not_verified_event_count": 52,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 55,
-      "delta": 53,
+      "current_period": 56,
+      "delta": 55,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 23,
-    "telegram": 37
+    "rss": 26,
+    "telegram": 36
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 16,
+      "events": 15,
       "location": "Киев"
     },
     {
       "country": "UA",
       "events": 6,
       "location": "Харьков"
+    },
+    {
+      "country": "UA",
+      "events": 4,
+      "location": "Запорожье"
     },
     {
       "country": "UA",
@@ -174,38 +87,33 @@
     {
       "country": "UA",
       "events": 2,
-      "location": "Одесса"
-    },
-    {
-      "country": "UA",
-      "events": 2,
       "location": "Луганск"
     },
     {
       "country": "UA",
       "events": 2,
-      "location": "Запорожье"
+      "location": "Бердянськ"
     },
     {
       "country": "UA",
       "events": 2,
-      "location": "Бердянськ"
+      "location": "Kremenchuk"
     }
   ],
   "top_sources": {
     "RVvoenkor": 4,
-    "The Kyiv Independent": 4,
+    "The Kyiv Independent": 5,
     "astrapress": 5,
-    "boris_rozhin": 2,
     "dva_majors": 2,
     "exilenova_plus": 6,
-    "kyivindependent_official": 8,
+    "kyivindependent_official": 9,
+    "lost_armour": 2,
     "operativnoZSU": 3,
     "ukrpravda_news": 6,
-    "Суспільне Новини": 7,
+    "Суспільне Новини": 9,
     "УНІАН": 3,
     "Українська правда": 8
   },
-  "window_end": "2026-11-28T22:51:49Z",
-  "window_start": "2026-11-21T22:51:49Z"
+  "window_end": "2026-11-29T03:26:47Z",
+  "window_start": "2026-11-22T03:26:47Z"
 }
