@@ -2,10 +2,19 @@
   "category_counts": {
     "diplomacy": 17,
     "economy": 12,
-    "humanitarian": 23
+    "humanitarian": 21
   },
-  "generated_at": "2026-11-29T08:49:45Z",
+  "generated_at": "2026-11-29T17:55:13Z",
   "items": [
+    {
+      "category": "humanitarian",
+      "date": "2026-11-29T12:00:00Z",
+      "id": "8b3029e1fe620a7be4df",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
+    },
     {
       "category": "humanitarian",
       "date": "2026-11-28T12:00:00Z",
@@ -446,33 +455,6 @@
       "source_id": "ecb",
       "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-11-22T12:00:00Z",
-      "id": "2cfeb83de27c0e23848d",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168856"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-11-22T12:00:00Z",
-      "id": "7db61fc25d281d5b64df",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168852"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-11-22T12:00:00Z",
-      "id": "13c240c6508a3dfa0159",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168855"
     }
   ],
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
@@ -519,17 +501,17 @@
     },
     {
       "id": "un_sdg",
-      "items_included": 2,
+      "items_included": 3,
       "items_seen": 30,
-      "latest_item_at": "2026-11-25T12:00:00Z",
+      "latest_item_at": "2026-11-29T12:00:00Z",
       "publisher": "Новости ООН — устойчивое развитие",
       "status": "ok"
     },
     {
       "id": "un_global",
-      "items_included": 23,
+      "items_included": 21,
       "items_seen": 30,
-      "latest_item_at": "2026-11-28T12:00:00Z",
+      "latest_item_at": "2026-11-29T12:00:00Z",
       "publisher": "Новости ООН",
       "status": "ok"
     }
