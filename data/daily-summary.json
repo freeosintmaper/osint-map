@@ -4,169 +4,63 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 32,
+      "current_period": 26,
       "delta": 13,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 19,
+      "previous_period": 13,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [
-    {
-      "country": "UA",
-      "date": "2026-11-29T20:04:18+00:00",
-      "description": "Внаслідок російської атаки на Дніпро пошкоджено багатоповерхівку, 6-річний хлопчик дістав поранення  📰 підписатися\n\nЯк повідомили в поліції, у Дніпрі внаслідок ворожої атаки загинув чоловік, ще двоє л",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Дніпро",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-29T17:25:04+00:00",
-      "description": "Внаслідок ворожої атаки у Вінниці пошкоджено одну з лікарень. У двох відділеннях вибито вікна, — ОВА \n\nПацієнтів із пошкоджених відділень переводять до інших.\n\nВорожа атака триває.\n\n🫡https://t.me/oper",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Дніпро",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-29T17:24:29+00:00",
-      "description": "ВС РФ ударили по жилому дому в Днепре. Информация о пострадавших уточняется, сообщают местные паблики.",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Днепр",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-29T16:12:00+00:00",
-      "description": "Русня ударила по многоэтажке в Днепре  Видео постят местные паблики.  УНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads\n\n\n  \n    \n      \n  \n  \n    \n  \n  \n0:05\n  \n    \n      This media is not supported in y",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Днепр",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-29T16:01:45+00:00",
-      "description": "❗️Ворог атакував багатоповерхівку в Дніпрі, на місці зайнялась пожежа, — ОВА \n\nІнформація щодо постраждалих уточнюється.\n\nUpd: постраждав 6-річний хлопчик, його госпіталізовано.\n\nUpd2: двоє постраждал",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Дніпро",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-29T15:57:58+00:00",
-      "description": "Русня ударила по многоэтажке в Днепре\n\nВидео постят местные паблики.\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Днепр",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-29T14:32:01+00:00",
-      "description": "ВС РФ ударили по табачной фабрике Philip Morris в Харькове — по данным Минобороны, в цехах предприятия производили боеприпасы для ВСУ.\n\nТакже целями российских войск, по сообщениям ведомства, стали эл",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Харьков",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "bazabazon"
-      ],
-      "status": "requires_human_review"
-    }
-  ],
-  "corroborated_event_count": 7,
+  "attention_candidates": [],
+  "corroborated_event_count": 4,
   "country_counts": {
-    "RU": 7,
-    "UA": 32
+    "RU": 5,
+    "UA": 29
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 39,
+  "event_count": 34,
   "event_type_counts": {
     "Military Offensive": 3,
-    "Military Operation": 2,
-    "Military Strike": 32,
-    "Political Development": 2
+    "Military Operation": 4,
+    "Military Strike": 26,
+    "Political Development": 1
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 7,
+    "cross_source_consistent_count": 4,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 32,
+    "not_independently_corroborated_count": 30,
     "rss_reports_not_independently_corroborated_count": 8
   },
-  "generated_at": "2026-11-29T20:48:52Z",
+  "generated_at": "2026-11-30T02:17:34Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 22,
-  "not_verified_event_count": 32,
+  "new_since_previous_snapshot": 6,
+  "not_verified_event_count": 30,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 32,
+      "current_period": 26,
       "delta": 13,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 19,
+      "previous_period": 13,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
     "rss": 8,
-    "telegram": 31
+    "telegram": 26
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 7,
+      "events": 6,
       "location": "Днепр"
     },
     {
@@ -182,43 +76,43 @@
     {
       "country": "UA",
       "events": 3,
-      "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 3,
       "location": "Харьков"
-    },
-    {
-      "country": "UA",
-      "events": 3,
-      "location": "Odesa"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Брянск"
     },
     {
       "country": "RU",
       "events": 2,
       "location": "Москва"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Odesa"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Запорожье"
+    },
+    {
+      "country": "RU",
+      "events": 1,
+      "location": "Донецк"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 3,
+    "RVvoenkor": 2,
     "The Kyiv Independent": 3,
-    "astrapress": 2,
-    "boris_rozhin": 2,
+    "astrapress": 4,
     "dnepr_typical": 2,
-    "exilenova_plus": 6,
-    "kyivindependent_official": 8,
+    "exilenova_plus": 1,
+    "kyivindependent_official": 6,
     "operativnoZSU": 2,
-    "ukrpravda_news": 5,
+    "ukrpravda_news": 4,
     "uniannet": 2,
     "wargonzo": 2,
-    "Суспільне Новини": 2
+    "Суспільне Новини": 2,
+    "УНІАН": 2
   },
-  "window_end": "2026-11-29T20:48:52Z",
-  "window_start": "2026-11-28T20:48:52Z"
+  "window_end": "2026-11-30T02:17:34Z",
+  "window_start": "2026-11-29T02:17:34Z"
 }
