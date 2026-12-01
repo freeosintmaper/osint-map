@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 44,
-      "delta": 41,
+      "current_period": 62,
+      "delta": 61,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,15 +17,109 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-11-30T20:01:48+00:00",
-      "description": "Зеленський розповів про тристоронню зустріч, яка відбулась у понеділок за участю головнокомандувача військ США в Європі Алексуса Гринкевича і його команди та представників ЄС – зовнішньополітичних рад",
-      "event_type": "Political Development",
+      "date": "2026-12-01T16:19:05+00:00",
+      "description": "В Черкассах ракетным ударом разрушен пролет автомобильного моста через р. Днепр. Также поврежден пролет железнодорожного моста.  📍Геопривязка  🔹Мы в MAX\n\n\n\n\n  \n\n\n0:35\n\n  \n    Media is too big\n    VIEW",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Днепр",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "bazabazon",
+        "lost_armour"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-01T15:56:59+00:00",
+      "description": "Число пострадавших в результате российских атак по Киеву достигло 32, — власти   Президент Украины Владимир Зеленский сообщил, что ВС РФ ударили по стране четырьмя баллистическими ракетами и 36 крылат",
+      "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "DeepStateUA",
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-01T15:01:01+00:00",
+      "description": "Сводка Минобороны России о ходе СВО на 1 декабря 2026 г. \n\nГруппировка войск «Север»: в результате решительных действий взят под контроль н.п. Великая Рыбица (Сумская обл.). Поражены две механизирован",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "boris_rozhin",
+        "wargonzo"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-01T14:45:32+00:00",
+      "description": "Число пострадавших в результате российских атак по Киеву достигло 32, — власти   Президент Украины Владимир Зеленский сообщил, что ВС РФ ударили по стране четырьмя баллистическими ракетами и 36 крылат",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-01T14:45:01+00:00",
+      "description": "‼️🇷🇺🇺🇦 Второй день под ударами: в центре Харькова загорелся Госпром, пожар также охватил район рынка «Барабашово»\n\n▪️ Здание Госпрома в центре Харькова второй день подряд подвергается ударам. О новом ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Харьков",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-01T14:19:35+00:00",
+      "description": "В Деснянском районе Киева прилет по объекту инфраструктуры, - Кличко\n\nПосле удара по всему Киеву наблюдаются перебои с водой и светом.\n\n🌟Согласно данным «Світлобота», большая часть Киева сейчас БЕЗ св",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 5,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet",
+        "wargonzo"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-01T13:32:42+00:00",
+      "description": "❗️У Соломʼянському районі Києва сталось влучання БПЛА в дитячий садочок. Також пошкоджено житловий будинок поруч, — Кличко\n\nUpd: також влучання на території обʼєкта інфраструктури в Деснянському район",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
         "ukrpravda_news",
         "uniannet"
       ],
@@ -33,79 +127,104 @@
     },
     {
       "country": "UA",
-      "date": "2026-11-30T18:20:35+00:00",
-      "description": "Зеленский, похоже, анонсировал новую встречу с Трампом\n\n\"В ближайшие недели команды должны все проработать и подготовить встречу Украина-США на самом высоком уровне\", - сказал президент.\n\nКроме того, ",
-      "event_type": "Political Development",
+      "date": "2026-12-01T13:21:00+00:00",
+      "description": "Один из ударов в Киеве сегодня\n3🔥669👌53🤬47🤣35😁10\n  \n  \n    42.9K views13:21",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "boris_rozhin",
+        "wargonzo"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-01T12:55:17+00:00",
+      "description": "Зеленський повідомив, що Росія атакувала Україну 40 ракетами та майже сотнею дронів різних типів. Унаслідок ударів у Києві загинули п’ятеро людей і десятки постраждали, а в Черкасах росіяни влучили в ",
+      "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
         "DeepStateUA",
-        "ukrpravda_news",
-        "uniannet"
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-01T12:31:56+00:00",
+      "description": "Путин призвал Набиуллину «не напрягаться» и рассказал о снижающейся инфляции и растущем ВВП \n\nОб этом он заявил на Международном инвестиционном форуме «Россия зовет». \n\nЕще заявления Путина:\n\n— Инфляц",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "readovkanews"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 4,
+  "corroborated_event_count": 14,
   "country_counts": {
-    "PL": 1,
-    "RU": 6,
-    "UA": 51
+    "RU": 8,
+    "UA": 66
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 58,
+  "event_count": 74,
   "event_type_counts": {
-    "Military Offensive": 5,
+    "Air Raid Alert": 1,
+    "Military Offensive": 4,
     "Military Operation": 5,
-    "Military Strike": 44,
-    "Political Development": 4
+    "Military Strike": 62,
+    "Political Development": 2
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 4,
+    "cross_source_consistent_count": 14,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 54,
-    "rss_reports_not_independently_corroborated_count": 34
+    "not_independently_corroborated_count": 60,
+    "rss_reports_not_independently_corroborated_count": 39
   },
-  "generated_at": "2026-12-01T00:45:31Z",
+  "generated_at": "2026-12-01T16:45:35Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 13,
-  "not_verified_event_count": 54,
+  "new_since_previous_snapshot": 38,
+  "not_verified_event_count": 60,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 44,
-      "delta": 41,
+      "current_period": 62,
+      "delta": 61,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 34,
-    "telegram": 24
+    "rss": 39,
+    "telegram": 35
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 9,
-      "location": "Харьков"
-    },
-    {
-      "country": "UA",
-      "events": 9,
+      "events": 25,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 6,
-      "location": "Запорожье"
+      "events": 9,
+      "location": "Харьков"
     },
     {
       "country": "UA",
@@ -114,39 +233,44 @@
     },
     {
       "country": "UA",
+      "events": 5,
+      "location": "Полтава"
+    },
+    {
+      "country": "UA",
       "events": 4,
       "location": "Одесса"
     },
     {
       "country": "UA",
-      "events": 4,
-      "location": "Полтава"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Винница"
+      "events": 3,
+      "location": "Херсон"
     },
     {
       "country": "RU",
-      "events": 2,
+      "events": 3,
       "location": "Москва"
+    },
+    {
+      "country": "UA",
+      "events": 3,
+      "location": "Запорожье"
     }
   ],
   "top_sources": {
-    "DeepStateUA": 1,
-    "The Kyiv Independent": 8,
+    "RVvoenkor": 3,
+    "The Kyiv Independent": 7,
     "astrapress": 3,
-    "dnepr_typical": 2,
-    "kyivindependent_official": 3,
-    "lost_armour": 9,
-    "operativnoZSU": 2,
-    "ukrpravda_news": 1,
-    "uniannet": 1,
-    "Суспільне Новини": 12,
-    "УНІАН": 4,
-    "Українська правда": 10
+    "boris_rozhin": 3,
+    "kyivindependent_official": 6,
+    "lost_armour": 3,
+    "operativnoZSU": 4,
+    "ukrpravda_news": 3,
+    "uniannet": 6,
+    "Суспільне Новини": 16,
+    "УНІАН": 5,
+    "Українська правда": 11
   },
-  "window_end": "2026-12-01T00:45:31Z",
-  "window_start": "2026-11-24T00:45:31Z"
+  "window_end": "2026-12-01T16:45:35Z",
+  "window_start": "2026-11-24T16:45:35Z"
 }
