@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 59,
-      "delta": 58,
+      "current_period": 44,
+      "delta": 41,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,92 +17,15 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-11-30T11:40:25+00:00",
-      "description": "Силы обороны освободили важное село Филия в Днепропетровской области \n\nБойцы 425-го отдельного штурмового полка \"Скеля\" освободили Филию и прилегающие территории. Населенный пункт имеет стратегическое",
-      "event_type": "Military Operation",
-      "fact_checked": false,
-      "location": "Днепр",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-11-30T11:34:07+00:00",
-      "description": "🔥️ Сили оборони уразили російський військовий аеродром \"Єйськ\" у Краснодарському краї РФ, повідомили у Генштабі ЗСУ.\n\n\"На аеродромі уражено ангари для зберігання авіаційної техніки та резервуар з паль",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Єйськ",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "GeneralStaffZSU",
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-11-30T10:50:16+00:00",
-      "description": "Ангари, пальне і «Оса»: Сили оборони уразили аеродром «Єйськ»\n\n29-го та в ніч на 30 листопада Сили оборони України уразили аеродром «Єйськ» у Краснодарському краї рф.\n\nНа аеродромі уражено ангари для ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Єйськ",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "GeneralStaffZSU",
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "US",
-      "date": "2026-11-30T10:37:29+00:00",
-      "description": "Кім Чен Ин планує відвідати Китай на початку цього тижня, він зустрінеться з Сі Цзіньпіном, — BBG \n\nМайбутній візит Кіма відбудеться після того, як він відхилив пропозицію Трампа про переговори під ча",
+      "date": "2026-11-30T20:01:48+00:00",
+      "description": "Зеленський розповів про тристоронню зустріч, яка відбулась у понеділок за участю головнокомандувача військ США в Європі Алексуса Гринкевича і його команди та представників ЄС – зовнішньополітичних рад",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Вашингтон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-30T09:02:31+00:00",
-      "description": "🇺🇦 Бійці 425-го окремого штурмового полку \"Скеля\", який перебуває в оперативному підпорядкуванні УВ(с) \"Азов\", звільнили село Філію та прилеглі території в Дніпропетровській області.\n\nУкраїнські війсь",
-      "event_type": "Military Operation",
-      "fact_checked": false,
-      "location": "Днепр",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-30T08:35:18+00:00",
-      "description": "В результате удара кацапни по Запорожью пострадали 11 человек, включая двоих детей\n\nСообщается, что ранения получили шесть женщин, трое мужчин и двое детей.\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threa",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Шевченківський",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "astrapress",
+        "DeepStateUA",
         "ukrpravda_news",
         "uniannet"
       ],
@@ -110,125 +33,74 @@
     },
     {
       "country": "UA",
-      "date": "2026-11-30T08:01:02+00:00",
-      "description": "ВС РФ уничтожили американский NASAMS, цеха БПЛА и сухогруз юго-западнее Одессы\n\nВ ночь на 30 ноября российские войска нанесли серию ударов беспилотниками по военным и инфраструктурным объектам на терр",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Одесса",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "lost_armour",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-30T07:26:29+00:00",
-      "description": "В результате удара ВС РФ по Запорожью пострадали 11 человек, включая двоих детей, — ГСЧС. По данным ведомства, ранения получили шесть женщин, трое мужчин и двое детей.",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Шевченківський",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "astrapress",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-11-30T07:00:28+00:00",
-      "description": "Сводка ударов по объектам за 26.11.2026 — 29.11.2026\nЧасть 1\n\nЭнергетика\n• Удар по ПС-330 кВ \"Кировская\" в Кривом Роге\n📍 47.92, 33.43\n• Удар по тяговой ПС железной дороги «Цыганская-тяговая» 110/35/10",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Одесса",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "lost_armour",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "US",
-      "date": "2026-11-30T06:55:19+00:00",
-      "description": "Трамп заявил, что Китай не должен получить доступ к графическим процессорам Nvidia серии Blackwell\n\n\"Нет, не должен. Нет, к Blackwell — нет\", — ответил Трамп на вопрос о том, следует ли разрешить Кита",
+      "date": "2026-11-30T18:20:35+00:00",
+      "description": "Зеленский, похоже, анонсировал новую встречу с Трампом\n\n\"В ближайшие недели команды должны все проработать и подготовить встречу Украина-США на самом высоком уровне\", - сказал президент.\n\nКроме того, ",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Вашингтон",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
-        "operativnoZSU",
+        "DeepStateUA",
+        "ukrpravda_news",
         "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 12,
+  "corroborated_event_count": 4,
   "country_counts": {
-    "BE": 1,
-    "RU": 10,
-    "UA": 61,
-    "US": 2
+    "PL": 1,
+    "RU": 6,
+    "UA": 51
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 74,
+  "event_count": 58,
   "event_type_counts": {
     "Military Offensive": 5,
-    "Military Operation": 4,
-    "Military Strike": 59,
-    "Political Development": 6
+    "Military Operation": 5,
+    "Military Strike": 44,
+    "Political Development": 4
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 12,
+    "cross_source_consistent_count": 4,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 62,
-    "rss_reports_not_independently_corroborated_count": 36
+    "not_independently_corroborated_count": 54,
+    "rss_reports_not_independently_corroborated_count": 34
   },
-  "generated_at": "2026-11-30T11:52:53Z",
+  "generated_at": "2026-12-01T00:45:31Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 31,
-  "not_verified_event_count": 62,
+  "new_since_previous_snapshot": 13,
+  "not_verified_event_count": 54,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 59,
-      "delta": 58,
+      "current_period": 44,
+      "delta": 41,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 36,
-    "telegram": 38
+    "rss": 34,
+    "telegram": 24
   },
   "top_locations": [
     {
       "country": "UA",
       "events": 9,
-      "location": "Днепр"
+      "location": "Харьков"
     },
     {
       "country": "UA",
       "events": 9,
       "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 8,
-      "location": "Харьков"
     },
     {
       "country": "UA",
@@ -238,12 +110,12 @@
     {
       "country": "UA",
       "events": 5,
-      "location": "Одесса"
+      "location": "Днепр"
     },
     {
       "country": "UA",
       "events": 4,
-      "location": "Шевченківський"
+      "location": "Одесса"
     },
     {
       "country": "UA",
@@ -251,25 +123,30 @@
       "location": "Полтава"
     },
     {
+      "country": "UA",
+      "events": 2,
+      "location": "Винница"
+    },
+    {
       "country": "RU",
-      "events": 3,
+      "events": 2,
       "location": "Москва"
     }
   ],
   "top_sources": {
+    "DeepStateUA": 1,
     "The Kyiv Independent": 8,
-    "astrapress": 2,
-    "dva_majors": 2,
-    "exilenova_plus": 3,
-    "kyivindependent_official": 5,
-    "lost_armour": 10,
-    "operativnoZSU": 3,
-    "ukrpravda_news": 6,
-    "uniannet": 3,
+    "astrapress": 3,
+    "dnepr_typical": 2,
+    "kyivindependent_official": 3,
+    "lost_armour": 9,
+    "operativnoZSU": 2,
+    "ukrpravda_news": 1,
+    "uniannet": 1,
     "Суспільне Новини": 12,
-    "УНІАН": 5,
+    "УНІАН": 4,
     "Українська правда": 10
   },
-  "window_end": "2026-11-30T11:52:53Z",
-  "window_start": "2026-11-23T11:52:53Z"
+  "window_end": "2026-12-01T00:45:31Z",
+  "window_start": "2026-11-24T00:45:31Z"
 }
