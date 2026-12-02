@@ -70,6 +70,16 @@ assert.match(affairsScript, /document\.createElement\('a'\)/, 'Publication cards
 assert.match(affairsScript, /noopener noreferrer/, 'External publication links must be isolated from the opener');
 assert.match(affairsScript, /url\.protocol !== 'https:'/ , 'Only HTTPS publication links may be rendered');
 assert.doesNotMatch(affairsScript, /window\.open/, 'Publication navigation must not rely on scripted popups');
+assert.match(affairsHtml, /id="sourceFilter"/, 'Public affairs page must provide a publisher filter');
+assert.match(affairsHtml, /id="periodFilter"/, 'Public affairs page must provide a publication period filter');
+assert.match(affairsHtml, /id="sortOrder"/, 'Public affairs page must provide a sort control');
+assert.match(affairsHtml, /id="resetFilters"/, 'Public affairs page must provide a reset control');
+assert.match(affairsHtml, /id="sourceHealthDetails"/, 'Public affairs page must provide a source transparency panel');
+assert.match(affairsScript, /function renderSourceHealth\(/, 'Source availability details must be rendered');
+assert.match(affairsScript, /function getVisibleItems\(/, 'News filters must be applied before rendering');
+assert.match(affairsScript, /sortOrder === 'oldest'/, 'Readers must be able to reverse publication order');
+assert.match(affairsScript, /source\.status === 'ok'/, 'Source health must distinguish successful and failed fetches');
+assert.match(affairsScript, /generatedAt/, 'The data snapshot timestamp must be visible to readers');
 
 const robots = fs.readFileSync(path.join(output, 'robots.txt'), 'utf8');
 assert.ok(robots.toLowerCase().includes('sitemap: https://freeosintmaper.github.io/osint-map/sitemap.xml'), 'robots.txt must advertise the public sitemap');
