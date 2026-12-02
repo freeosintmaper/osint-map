@@ -1,10 +1,45 @@
 {
-  "generated_at": "2026-11-30T19:42:30Z",
+  "generated_at": "2026-12-02T03:29:54Z",
   "method_note": "Сохраняются даты и закреплённые ссылки на версии открытых картографических источников. Файлы геометрии не дублируются в этом репозитории.",
   "retention_days": 90,
   "schema_version": 1,
-  "snapshot_count": 30,
+  "snapshot_count": 31,
   "snapshots": [
+    {
+      "date": "2026-12-02",
+      "generated_at": "2026-12-02T03:29:54Z",
+      "method_note": "Это журнал версий и ссылок на исходные наборы, а не независимая оценка контроля территории. Геометрии остаются в репозиториях первоисточников; ссылки закреплены на конкретные версии.",
+      "sources": {
+        "deepstate": {
+          "archive_blob_sha": null,
+          "archive_size_bytes": null,
+          "change_status": "changed",
+          "provider": "DeepState",
+          "revision": "05e5bb91eb9d6a948eb5b642d8d3b0e1a44c8a4c",
+          "snapshot_date": "2026-12-01",
+          "source_path": "deepstate-map-data.geojson.gz",
+          "source_url": "https://raw.githubusercontent.com/cyterat/deepstate-map-data/05e5bb91eb9d6a948eb5b642d8d3b0e1a44c8a4c/deepstate-map-data.geojson.gz",
+          "status": "ok",
+          "upstream_commit_date": "2026-12-01T20:28:05Z",
+          "upstream_commit_sha": "05e5bb91eb9d6a948eb5b642d8d3b0e1a44c8a4c",
+          "upstream_commit_url": "https://github.com/cyterat/deepstate-map-data/commit/05e5bb91eb9d6a948eb5b642d8d3b0e1a44c8a4c"
+        },
+        "project_owl": {
+          "archive_blob_sha": "f3b620dcb7c04e154d4a862d9ab98085afde3813",
+          "archive_size_bytes": 3054798,
+          "change_status": "changed",
+          "provider": "Project Owl",
+          "revision": "f3b620dcb7c04e154d4a862d9ab98085afde3813",
+          "snapshot_date": "2026-12-01",
+          "source_path": "2026/261201_0601.kmz",
+          "source_url": "https://raw.githubusercontent.com/owlmaps/UAControlMapBackups/6f1ca7a9297ddedcdbfc7148cf6db2dc1043d52e/2026/261201_0601.kmz",
+          "status": "ok",
+          "upstream_commit_date": "2026-12-01T05:01:06Z",
+          "upstream_commit_sha": "6f1ca7a9297ddedcdbfc7148cf6db2dc1043d52e",
+          "upstream_commit_url": "https://github.com/owlmaps/UAControlMapBackups/commit/6f1ca7a9297ddedcdbfc7148cf6db2dc1043d52e"
+        }
+      }
+    },
     {
       "date": "2026-11-30",
       "generated_at": "2026-11-30T19:42:30Z",
