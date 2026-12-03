@@ -1,6 +1,62 @@
 {
   "events": [
     {
+      "channel": "rss_kyivindependent",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-03T16:27:48Z",
+      "description": "Ukraine's 'Shchedryk' ballet to premiere despite Russian attack on Kyiv opera house",
+      "event_type": "Military Offensive",
+      "id": "rss-5455a05ff0f63d2b44-524c8a",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "location": "Киев",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_kyivindependent",
+          "date": "2026-12-03T16:27:48Z",
+          "publisher": "The Kyiv Independent",
+          "source_type": "rss",
+          "url": "https://kyivindependent.com/ukraines-shchedryk-ballet-to-premiere-despite-russian-attack-on-kyiv-opera-house/"
+        }
+      ],
+      "url": "https://kyivindependent.com/ukraines-shchedryk-ballet-to-premiere-despite-russian-attack-on-kyiv-opera-house/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_ukrpravda",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-03T12:20:00Z",
+      "description": "Київ атакували дрони РФ: є влучання у ТЦ та об’єкт інфраструктури, 5 загиблих, 31 постраждалий",
+      "event_type": "Military Strike",
+      "id": "rss-ce11ec07e83a66b58d-524c8a",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "location": "Киев",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_ukrpravda",
+          "date": "2026-12-03T12:20:00Z",
+          "publisher": "Українська правда",
+          "source_type": "rss",
+          "url": "https://www.pravda.com.ua/news/2026/12/03/8065785/"
+        }
+      ],
+      "url": "https://www.pravda.com.ua/news/2026/12/03/8065785/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_bbc_ukrainian",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -1035,146 +1091,34 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_unian",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-26T10:35:00Z",
-      "description": "У Харкові дрон ударив по будівлі вишу: загинула жінка, є постраждалі",
-      "event_type": "Military Strike",
-      "id": "rss-13818f0a886e5d9af9-7ef15f",
-      "lat": 49.9935,
-      "lng": 36.2304,
-      "location": "Харьков",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_unian",
-          "date": "2026-11-26T10:35:00Z",
-          "publisher": "УНІАН",
-          "source_type": "rss",
-          "url": "https://www.unian.ua/war/udar-po-harkovu-rf-atakuvala-korpus-hai-zaginula-zhinka-novini-harkova-13571949.html"
-        }
-      ],
-      "url": "https://www.unian.ua/war/udar-po-harkovu-rf-atakuvala-korpus-hai-zaginula-zhinka-novini-harkova-13571949.html",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-26T05:09:00Z",
-      "description": "Росіяни поцілили в багатоповерхівку у Харкові: загинуло подружжя",
-      "event_type": "Military Strike",
-      "id": "rss-293d4a2ee76e5dcd30-7ef15f",
-      "lat": 49.9935,
-      "lng": 36.2304,
-      "location": "Харьков",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-11-26T05:09:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/11/26/8064721/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/11/26/8064721/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-26T04:40:00Z",
-      "description": "Кількість постраждалих через ракетну атаку на Київ зросла до 7, двоє у важкому стані",
-      "event_type": "Military Strike",
-      "id": "rss-11f99885f16c4224ea-524c8a",
-      "lat": 50.4501,
-      "lng": 30.5234,
-      "location": "Киев",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-11-26T04:40:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/11/26/8064717/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/11/26/8064717/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-25T20:54:00Z",
-      "description": "У Києві пролунали вибухи: РФ атакувала балістикою, є влучання та постраждалі",
-      "event_type": "Military Strike",
-      "id": "rss-27ca9608783e7b2410-524c8a",
-      "lat": 50.4501,
-      "lng": 30.5234,
-      "location": "Киев",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-11-25T20:54:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/11/25/8064702/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/11/25/8064702/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
     "rss_bbc_ukrainian": {
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
-      "events_mapped": 1,
-      "items_seen": 16,
-      "last_attempt": "2026-12-02T14:13:09Z",
+      "events_mapped": 0,
+      "items_seen": 17,
+      "last_attempt": "2026-12-03T16:42:15Z",
       "last_error": null,
-      "last_success": "2026-12-02T14:13:09Z",
-      "latest_item_at": "2026-12-02T14:11:32Z",
+      "last_success": "2026-12-03T16:42:15Z",
+      "latest_item_at": "2026-12-03T16:41:09Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
-      "events_mapped": 3,
+      "events_mapped": 1,
       "items_seen": 15,
-      "last_attempt": "2026-12-02T14:13:09Z",
+      "last_attempt": "2026-12-03T16:42:15Z",
       "last_error": null,
-      "last_success": "2026-12-02T14:13:09Z",
-      "latest_item_at": "2026-12-02T13:08:14Z",
+      "last_success": "2026-12-03T16:42:15Z",
+      "latest_item_at": "2026-12-03T16:31:31Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
       "events_mapped": 14,
       "items_seen": 50,
-      "last_attempt": "2026-12-02T14:13:09Z",
+      "last_attempt": "2026-12-03T16:42:15Z",
       "last_error": "HTTP 403",
       "last_success": "2026-12-01T16:45:30Z",
       "latest_item_at": "2026-12-01T16:43:27Z",
@@ -1184,24 +1128,24 @@
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 1,
       "items_seen": 20,
-      "last_attempt": "2026-12-02T14:13:09Z",
+      "last_attempt": "2026-12-03T16:42:15Z",
       "last_error": null,
-      "last_success": "2026-12-02T14:13:09Z",
-      "latest_item_at": "2026-12-02T13:18:00Z",
+      "last_success": "2026-12-03T16:42:15Z",
+      "latest_item_at": "2026-12-03T16:36:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-12-02T14:13:09Z",
+      "last_attempt": "2026-12-03T16:42:15Z",
       "last_error": null,
-      "last_success": "2026-12-02T14:13:09Z",
-      "latest_item_at": "2026-12-02T14:05:00Z",
+      "last_success": "2026-12-03T16:42:15Z",
+      "latest_item_at": "2026-12-03T16:32:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-02T14:13:09Z",
+  "generated_at": "2026-12-03T16:42:15Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
