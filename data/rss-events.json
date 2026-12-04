@@ -1,29 +1,57 @@
 {
   "events": [
     {
-      "channel": "rss_kyivindependent",
+      "channel": "rss_suspilne",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
       "country": "UA",
-      "date": "2026-12-03T16:27:48Z",
-      "description": "Ukraine's 'Shchedryk' ballet to premiere despite Russian attack on Kyiv opera house",
-      "event_type": "Military Offensive",
-      "id": "rss-5455a05ff0f63d2b44-524c8a",
-      "lat": 50.4501,
-      "lng": 30.5234,
-      "location": "Киев",
+      "date": "2026-12-04T05:11:53Z",
+      "description": "Через російські обстріли значна частина споживачів у Запоріжжі та області залишилася без світла —Запоріжжяобленерго",
+      "event_type": "Military Strike",
+      "id": "rss-c5de4a540f70b76753-fe13d6",
+      "lat": 47.8388,
+      "lng": 35.1396,
+      "location": "Запорожье",
       "source_count": 1,
       "source_type": "rss",
       "sources": [
         {
-          "channel": "rss_kyivindependent",
-          "date": "2026-12-03T16:27:48Z",
-          "publisher": "The Kyiv Independent",
+          "channel": "rss_suspilne",
+          "date": "2026-12-04T05:11:53Z",
+          "publisher": "Суспільне Новини",
           "source_type": "rss",
-          "url": "https://kyivindependent.com/ukraines-shchedryk-ballet-to-premiere-despite-russian-attack-on-kyiv-opera-house/"
+          "url": "https://suspilne.media/zaporizhzhia/1461039-cerez-rosijski-obstrili-znacna-castina-spozivaciv-u-zaporizzi-ta-oblasti-zalisilasa-bez-svitla-zaporizzaoblenergo/"
         }
       ],
-      "url": "https://kyivindependent.com/ukraines-shchedryk-ballet-to-premiere-despite-russian-attack-on-kyiv-opera-house/",
+      "url": "https://suspilne.media/zaporizhzhia/1461039-cerez-rosijski-obstrili-znacna-castina-spozivaciv-u-zaporizzi-ta-oblasti-zalisilasa-bez-svitla-zaporizzaoblenergo/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_ukrpravda",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "RU",
+      "date": "2026-12-04T05:10:00Z",
+      "description": "У Краснодарському краї РФ дрони атакували порт, через який відбувається постачання до Криму",
+      "event_type": "Military Strike",
+      "id": "rss-f9c496e8692989b4b9-c0d3fe",
+      "lat": 45.0355,
+      "lng": 38.9753,
+      "location": "Краснодар",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_ukrpravda",
+          "date": "2026-12-04T05:10:00Z",
+          "publisher": "Українська правда",
+          "source_type": "rss",
+          "url": "https://www.pravda.com.ua/news/2026/12/04/8066001/"
+        }
+      ],
+      "url": "https://www.pravda.com.ua/news/2026/12/04/8066001/",
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
@@ -1063,89 +1091,61 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-26T20:08:35Z",
-      "description": "На Полтавщині 13-річну дівчинку збили на пішохідному переході",
-      "event_type": "Military Strike",
-      "id": "rss-085f0f17e8e676de82-c6a397",
-      "lat": 49.5883,
-      "lng": 34.5514,
-      "location": "Полтава",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-11-26T20:08:35Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/poltava/1458063-na-poltavsini-13-ricnu-divcinku-zbili-na-pisohidnomu-perehodi/"
-        }
-      ],
-      "url": "https://suspilne.media/poltava/1458063-na-poltavsini-13-ricnu-divcinku-zbili-na-pisohidnomu-perehodi/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
     "rss_bbc_ukrainian": {
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
-      "items_seen": 17,
-      "last_attempt": "2026-12-03T16:42:15Z",
+      "items_seen": 18,
+      "last_attempt": "2026-12-04T09:05:49Z",
       "last_error": null,
-      "last_success": "2026-12-03T16:42:15Z",
-      "latest_item_at": "2026-12-03T16:41:09Z",
+      "last_success": "2026-12-04T09:05:49Z",
+      "latest_item_at": "2026-12-04T08:54:05Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
-      "events_mapped": 1,
+      "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2026-12-03T16:42:15Z",
+      "last_attempt": "2026-12-04T09:05:49Z",
       "last_error": null,
-      "last_success": "2026-12-03T16:42:15Z",
-      "latest_item_at": "2026-12-03T16:31:31Z",
+      "last_success": "2026-12-04T09:05:49Z",
+      "latest_item_at": "2026-12-04T08:55:30Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 14,
+      "events_mapped": 1,
       "items_seen": 50,
-      "last_attempt": "2026-12-03T16:42:15Z",
-      "last_error": "HTTP 403",
-      "last_success": "2026-12-01T16:45:30Z",
-      "latest_item_at": "2026-12-01T16:43:27Z",
-      "status": "error"
+      "last_attempt": "2026-12-04T09:05:49Z",
+      "last_error": null,
+      "last_success": "2026-12-04T09:05:49Z",
+      "latest_item_at": "2026-12-04T08:56:56Z",
+      "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 1,
       "items_seen": 20,
-      "last_attempt": "2026-12-03T16:42:15Z",
+      "last_attempt": "2026-12-04T09:05:49Z",
       "last_error": null,
-      "last_success": "2026-12-03T16:42:15Z",
-      "latest_item_at": "2026-12-03T16:36:00Z",
+      "last_success": "2026-12-04T09:05:49Z",
+      "latest_item_at": "2026-12-04T08:53:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-12-03T16:42:15Z",
+      "last_attempt": "2026-12-04T09:05:49Z",
       "last_error": null,
-      "last_success": "2026-12-03T16:42:15Z",
-      "latest_item_at": "2026-12-03T16:32:00Z",
+      "last_success": "2026-12-04T09:05:49Z",
+      "latest_item_at": "2026-12-04T08:57:27Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-03T16:42:15Z",
+  "generated_at": "2026-12-04T09:05:49Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
