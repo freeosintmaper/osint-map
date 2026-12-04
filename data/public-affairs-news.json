@@ -2,10 +2,37 @@
   "category_counts": {
     "diplomacy": 10,
     "economy": 9,
-    "humanitarian": 21
+    "humanitarian": 22
   },
-  "generated_at": "2026-12-03T16:38:46Z",
+  "generated_at": "2026-12-04T09:11:23Z",
   "items": [
+    {
+      "category": "economy",
+      "date": "2026-12-04T08:15:00Z",
+      "id": "7ef698a44f0e55daff10",
+      "publisher": "Европейский центральный банк",
+      "source_id": "ecb",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+    },
+    {
+      "category": "humanitarian",
+      "date": "2026-12-03T12:00:00Z",
+      "id": "b9708f99d389abc705a6",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929"
+    },
+    {
+      "category": "humanitarian",
+      "date": "2026-12-03T12:00:00Z",
+      "id": "e0eca3f9f53d9b91c325",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928"
+    },
     {
       "category": "diplomacy",
       "date": "2026-12-03T12:00:00Z",
@@ -297,20 +324,20 @@
     {
       "category": "humanitarian",
       "date": "2026-11-29T12:00:00Z",
-      "id": "8b3029e1fe620a7be4df",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-11-29T12:00:00Z",
       "id": "8f3ef3b73aad417258b7",
       "publisher": "Новости ООН",
       "source_id": "un_global",
       "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
+    },
+    {
+      "category": "humanitarian",
+      "date": "2026-11-29T12:00:00Z",
+      "id": "8b3029e1fe620a7be4df",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
     },
     {
       "category": "humanitarian",
@@ -340,15 +367,6 @@
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
     },
     {
-      "category": "humanitarian",
-      "date": "2026-11-27T12:00:00Z",
-      "id": "68a4c5dcc168d6510c7f",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
-    },
-    {
       "category": "diplomacy",
       "date": "2026-11-27T10:29:15Z",
       "id": "542bd44666c748ad2681",
@@ -356,15 +374,6 @@
       "source_id": "european_parliament",
       "title": "Press release - Disability Rights Week 2026: advancing inclusion and independent living",
       "url": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48956/"
-    },
-    {
-      "category": "economy",
-      "date": "2026-11-27T09:00:00Z",
-      "id": "34c79b220007b38ebade",
-      "publisher": "Европейский центральный банк",
-      "source_id": "ecb",
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
     }
   ],
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
@@ -397,7 +406,7 @@
       "id": "ecb",
       "items_included": 11,
       "items_seen": 15,
-      "latest_item_at": "2026-12-02T17:30:00Z",
+      "latest_item_at": "2026-12-04T08:15:00Z",
       "publisher": "Европейский центральный банк",
       "status": "ok"
     },
@@ -410,16 +419,17 @@
       "status": "ok"
     },
     {
+      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
-      "items_included": 5,
-      "items_seen": 30,
-      "latest_item_at": "2026-12-02T12:00:00Z",
+      "items_included": 0,
+      "items_seen": 0,
+      "latest_item_at": null,
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "un_global",
-      "items_included": 22,
+      "items_included": 23,
       "items_seen": 30,
       "latest_item_at": "2026-12-03T12:00:00Z",
       "publisher": "Новости ООН",
