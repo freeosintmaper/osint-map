@@ -4,62 +4,41 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 54,
-      "delta": 52,
-      "event_type": "Military Strike",
+      "current_period": 8,
+      "delta": 8,
+      "event_type": "Military Operation",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
+      "previous_period": 0,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
     {
       "classification": "analytical_signal",
-      "current_period": 10,
-      "delta": 10,
-      "event_type": "Political Development",
+      "current_period": 63,
+      "delta": 62,
+      "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "attention_candidates": [
     {
-      "country": "RU",
-      "date": "2026-12-04T17:05:20+00:00",
-      "description": "Вместо путина на саммит G20 в Майами отправят главного овсоеда российской дипломатии Лаврова, - Кремль\n\nСаммит пройдёт 14-15 декабря. На предыдущей встрече \"Большой двадцатки\" из-за присутствия Лавров",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-04T22:15:06+00:00",
+      "description": "😢 В Киеве в результате вечерней атаки рф погибли два человека, еще 12 пострадали, – ГСЧС\n\nУдар пришелся как минимум по трем районам столицы, но больше всего пострадал Днепровский: там погибли два чело",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
+      "source_count": 5,
       "sources": [
         "RVvoenkor",
         "astrapress",
-        "boris_rozhin",
-        "readovkanews",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-04T16:51:17+00:00",
-      "description": "Глава МИД РФ Сергей Лавров возглавит российскую делегацию на саммите G20 в Майами 14-15 декабря, сообщил Дмитрий Песков\n\nНа предыдущем саммите «Большой двадцатки» Россию также представлял Лавров. Тогд",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 7,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "boris_rozhin",
-        "epoddubny",
-        "readovkanews",
+        "operativnoZSU",
         "ukrpravda_news",
         "uniannet"
       ],
@@ -67,34 +46,16 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-04T16:28:30+00:00",
-      "description": "Двое погибли, еще около десяти пострадали в результате российской атаки по Кременчугу Полтавской области, — власти\n\nСреди пострадавших четыре ребенка.\n\nРоссийский беспилотник попал в проезжую часть, з",
+      "date": "2026-12-04T21:45:37+00:00",
+      "description": "Двоє людей загинули, ще 12 — постраждали внаслідок російських ударів по Києву, повідомили у ДСНС.\n\nЗокрема у Дніпровському районі частково зруйновано 6 приватних житлових будинків — виявлено одного за",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Кременчуг",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-04T15:33:06+00:00",
-      "description": "🇺🇸 Трамп заявив, що не очікує приїзду Путіна на саміт G20 у Флориді в середині грудня.\n\n\"Я не думаю. Думаю, його буде представляти інший високопосадовець\", – сказав американський президент у відповідь",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 7,
+      "source_count": 4,
       "sources": [
         "RVvoenkor",
-        "astrapress",
-        "boris_rozhin",
-        "epoddubny",
-        "readovkanews",
+        "operativnoZSU",
         "ukrpravda_news",
         "uniannet"
       ],
@@ -102,14 +63,95 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-04T15:18:26+00:00",
-      "description": "Русня продолжает терроризировать мирных граждан: в Кременчуге был прилёт дрона по проезжей части, горят автомобили, известно об одном погибшем и трёх раненых, - ОВА  Также повреждены расположенные ряд",
+      "date": "2026-12-04T21:13:14+00:00",
+      "description": "Вчора під окупованим Токмаком ударні БПЛА атакували дві російські мобільні вогневі групи які прикривають сухопутний маршрут. Росіяни стогнуть що серед екіпажів є втрати.\n3🔥3.34K❤273👍23066🤪24🤯19😭17🤬12😐",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Кременчуг",
+      "location": "Токмак",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
+        "exilenova_plus",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-04T20:51:12+00:00",
+      "description": "Внаслідок російських ударів по Києву ввечері загинула людина, ще 10 людей постраждали. У Дніпровському районі пошкоджені приватні житлові будинки, у Шевченківському та Голосіївському районах палають а",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-04T19:55:30+00:00",
+      "description": "👀 Суспільне показало, як російський удар пошкодив їхній офіс у центрі Києва\n\n📰 підписатися",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-04T19:35:11+00:00",
+      "description": "Київ атакують балістикою! Перебувайте в укритті!\n\nУ Дніпровському районі внаслідок ворожої атаки пошкоджено приватний житловий будинок, — КМВА\n\nЗа попередньою інформацією, є постраждалі.\n\nUPD. Також н",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-04T19:23:03+00:00",
+      "description": "Росіяни атакують Київ балістикою — у місті лунають вибухи\n\n📰 підписатися",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Токмак",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "exilenova_plus",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-04T19:00:20+00:00",
+      "description": "Так сегодня выглядит место российского удара возле Национальной оперы Украины в Киеве, нанесённого позавчера, 2 декабря\n\nА сегодня вечером россия снова атаковала центр столицы (на фото).\n\nВ Шевченковс",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
         "astrapress",
         "uniannet"
       ],
@@ -117,154 +159,106 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-04T14:58:02+00:00",
-      "description": "Русня продолжает терроризировать мирных граждан: в Кременчуге был прилёт дрона по проезжей части, горят автомобили, известно об одном погибшем и трёх раненых, - ОВА\n\nТакже повреждены расположенные ряд",
+      "date": "2026-12-04T18:56:17+00:00",
+      "description": "👀 Російський удар по центру Києва пошкодив приміщення центрального офісу Суспільного — загиблих та травмованих серед працівників немає, повідомили у виданні\n\n📰 підписатися",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Кременчуг",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
-        "astrapress",
-        "uniannet"
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-04T14:55:33+00:00",
-      "description": "путин, похоже, не приедет на саммит G20 в Майами, на котором Трамп рассчитывал добиться заключения мирного соглашения между Украиной и россией\n\nОб этом американский рыжий лидер заявил сегодня журналис",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-04T18:31:55+00:00",
+      "description": "‼️🇺🇦 Мощный взрыв прогремел в Киеве\n\n▪️ В столице Украины произошёл сильный взрыв, который связывают с ударом по городу.\n⚠️Подписаться на RV: MAX | t.me/RVvoenkor\n👍1.46K🔥582❤90🤣32🤷‍♂21🫡17👎13🤬13😱9🙏4❤‍🔥",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 7,
+      "source_count": 3,
       "sources": [
         "RVvoenkor",
         "astrapress",
-        "boris_rozhin",
-        "epoddubny",
-        "readovkanews",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-04T13:32:35+00:00",
-      "description": "‼️🇷🇺🏴‍☠️ Украинский беспилотник атаковал жилую многоэтажку в Курске\n\n▪️ В результате атаки ВСУ на Курск пострадали четыре человека. Об этом сообщил губернатор Курской области Александр Хинштейн.\n▪️ Го",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Курск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-04T12:27:59+00:00",
-      "description": "Четыре человека, в том числе ребенок, пострадали при атаке ВСУ на Курск, — губернатор \n\n«Горящий сбитый беспилотник врезался в МКД. На верхних этажах начался пожар, взрывной волной выбило окна в кварт",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Курск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-04T12:04:39+00:00",
-      "description": "Москва не видит необходимости в участии представителей Европы в переговорах по Украине, – заявил пресс-секретарь  президента Дмитрий Песков. Причиной тому – запись разговора Макрона и Бёрнема, которые",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
-      "sources": [
-        "astrapress",
-        "boris_rozhin",
-        "epoddubny",
-        "readovkanews",
-        "ukrpravda_news",
         "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 12,
+  "corroborated_event_count": 15,
   "country_counts": {
-    "FR": 1,
-    "GB": 1,
-    "RU": 25,
-    "UA": 49
+    "RU": 19,
+    "UA": 65
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 76,
+  "event_count": 84,
   "event_type_counts": {
+    "Air Raid Alert": 1,
     "Military Offensive": 6,
-    "Military Operation": 6,
-    "Military Strike": 54,
-    "Political Development": 10
+    "Military Operation": 8,
+    "Military Strike": 63,
+    "Political Development": 6
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 12,
+    "cross_source_consistent_count": 15,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 64,
-    "rss_reports_not_independently_corroborated_count": 40
+    "not_independently_corroborated_count": 69,
+    "rss_reports_not_independently_corroborated_count": 42
   },
-  "generated_at": "2026-12-04T17:56:50Z",
+  "generated_at": "2026-12-05T00:30:33Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 31,
-  "not_verified_event_count": 64,
+  "new_since_previous_snapshot": 27,
+  "not_verified_event_count": 69,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 54,
-      "delta": 52,
-      "event_type": "Military Strike",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 2,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 10,
-      "delta": 10,
-      "event_type": "Political Development",
+      "current_period": 8,
+      "delta": 8,
+      "event_type": "Military Operation",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
       "previous_period": 0,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 63,
+      "delta": 62,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 1,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 40,
-    "telegram": 36
+    "rss": 42,
+    "telegram": 42
   },
   "top_locations": [
     {
+      "country": "UA",
+      "events": 23,
+      "location": "Киев"
+    },
+    {
       "country": "RU",
-      "events": 10,
+      "events": 8,
       "location": "Москва"
     },
     {
       "country": "UA",
-      "events": 7,
-      "location": "Киев"
+      "events": 5,
+      "location": "Днепр"
     },
     {
       "country": "UA",
@@ -277,16 +271,6 @@
       "location": "Харьков"
     },
     {
-      "country": "RU",
-      "events": 4,
-      "location": "Курск"
-    },
-    {
-      "country": "UA",
-      "events": 4,
-      "location": "Днепр"
-    },
-    {
       "country": "UA",
       "events": 4,
       "location": "Полтава"
@@ -294,23 +278,28 @@
     {
       "country": "UA",
       "events": 3,
-      "location": "Кременчуг"
+      "location": "Кременчук"
+    },
+    {
+      "country": "RU",
+      "events": 3,
+      "location": "Саров"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 2,
-    "The Kyiv Independent": 10,
-    "astrapress": 5,
-    "exilenova_plus": 3,
+    "RVvoenkor": 3,
+    "The Kyiv Independent": 9,
+    "exilenova_plus": 2,
+    "kyivindependent_official": 3,
     "lost_armour": 4,
-    "readovkanews": 2,
+    "operativnoZSU": 4,
     "supernova_plus": 4,
-    "ukrpravda_news": 3,
+    "ukrpravda_news": 8,
     "uniannet": 4,
-    "Суспільне Новини": 14,
+    "Суспільне Новини": 16,
     "УНІАН": 5,
-    "Українська правда": 10
+    "Українська правда": 11
   },
-  "window_end": "2026-12-04T17:56:50Z",
-  "window_start": "2026-11-27T17:56:50Z"
+  "window_end": "2026-12-05T00:30:33Z",
+  "window_start": "2026-11-28T00:30:33Z"
 }
