@@ -2,9 +2,9 @@
   "category_counts": {
     "diplomacy": 9,
     "economy": 10,
-    "humanitarian": 23
+    "humanitarian": 24
   },
-  "generated_at": "2026-12-04T18:03:58Z",
+  "generated_at": "2026-12-05T01:00:31Z",
   "items": [
     {
       "category": "economy",
@@ -376,6 +376,15 @@
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168890"
     },
     {
+      "category": "humanitarian",
+      "date": "2026-11-29T12:00:00Z",
+      "id": "d852a5461d523f839c8c",
+      "publisher": "Новости ООН — устойчивое развитие",
+      "source_id": "un_sdg",
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
+    },
+    {
       "category": "economy",
       "date": "2026-11-28T08:00:00Z",
       "id": "fbce79eaf5ac1a718ca9",
@@ -420,22 +429,20 @@
       "status": "ok"
     },
     {
-      "error": "HTTP 503",
       "id": "who",
       "items_included": 0,
-      "items_seen": 0,
+      "items_seen": 83,
       "latest_item_at": null,
       "publisher": "Всемирная организация здравоохранения",
-      "status": "error"
+      "status": "ok"
     },
     {
-      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
-      "items_included": 0,
-      "items_seen": 0,
-      "latest_item_at": null,
+      "items_included": 6,
+      "items_seen": 30,
+      "latest_item_at": "2026-12-03T12:00:00Z",
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "error"
+      "status": "ok"
     },
     {
       "id": "un_global",
