@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-05T07:53:31Z",
+      "description": "Мисливці за дронами в Краматорську. Як мобільно-вогневі групи 44-ї ОМБр захищають місто (відео)",
+      "event_type": "Military Strike",
+      "id": "rss-1cbf3111babe5d57a3-025cb9",
+      "lat": 48.7389,
+      "lng": 37.5848,
+      "location": "Краматорск",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-12-05T07:53:31Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/donbas/1461317-mislivci-za-dronami-v-kramatorsku-ak-mobilno-vognevi-grupi-44-i-ombr-zahisaut-misto-video/"
+        }
+      ],
+      "url": "https://suspilne.media/donbas/1461317-mislivci-za-dronami-v-kramatorsku-ak-mobilno-vognevi-grupi-44-i-ombr-zahisaut-misto-video/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_ukrpravda",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -1147,89 +1175,61 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_unian",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "RU",
-      "date": "2026-11-28T08:23:00Z",
-      "description": "Після атаки дронів горить НПЗ у Ростовській області та нафтовий хаб поблизу Самари",
-      "event_type": "Military Strike",
-      "id": "rss-4592e575d40334a7e3-0a13dd",
-      "lat": 47.2225,
-      "lng": 39.7188,
-      "location": "Ростов-на-Дону",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_unian",
-          "date": "2026-11-28T08:23:00Z",
-          "publisher": "УНІАН",
-          "source_type": "rss",
-          "url": "https://www.unian.ua/war/ataka-na-rosiyu-gorit-npz-u-rostovskiy-oblasti-ta-naftoviy-hab-poblizu-samari-13573911.html"
-        }
-      ],
-      "url": "https://www.unian.ua/war/ataka-na-rosiyu-gorit-npz-u-rostovskiy-oblasti-ta-naftoviy-hab-poblizu-samari-13573911.html",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
     "rss_bbc_ukrainian": {
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
-      "items_seen": 18,
-      "last_attempt": "2026-12-05T00:30:29Z",
+      "items_seen": 17,
+      "last_attempt": "2026-12-05T08:23:58Z",
       "last_error": null,
-      "last_success": "2026-12-05T00:30:29Z",
-      "latest_item_at": "2026-12-04T19:04:07Z",
+      "last_success": "2026-12-05T08:23:58Z",
+      "latest_item_at": "2026-12-05T08:01:49Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2026-12-05T00:30:29Z",
+      "last_attempt": "2026-12-05T08:23:58Z",
       "last_error": null,
-      "last_success": "2026-12-05T00:30:29Z",
-      "latest_item_at": "2026-12-04T23:38:03Z",
+      "last_success": "2026-12-05T08:23:58Z",
+      "latest_item_at": "2026-12-05T07:17:11Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 3,
+      "events_mapped": 4,
       "items_seen": 50,
-      "last_attempt": "2026-12-05T00:30:29Z",
+      "last_attempt": "2026-12-05T08:23:58Z",
       "last_error": null,
-      "last_success": "2026-12-05T00:30:29Z",
-      "latest_item_at": "2026-12-04T21:57:06Z",
+      "last_success": "2026-12-05T08:23:58Z",
+      "latest_item_at": "2026-12-05T08:08:24Z",
       "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 2,
       "items_seen": 20,
-      "last_attempt": "2026-12-05T00:30:29Z",
+      "last_attempt": "2026-12-05T08:23:58Z",
       "last_error": null,
-      "last_success": "2026-12-05T00:30:29Z",
-      "latest_item_at": "2026-12-04T22:58:00Z",
+      "last_success": "2026-12-05T08:23:58Z",
+      "latest_item_at": "2026-12-05T08:18:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
-      "events_mapped": 1,
+      "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-12-05T00:30:29Z",
+      "last_attempt": "2026-12-05T08:23:58Z",
       "last_error": null,
-      "last_success": "2026-12-05T00:30:29Z",
-      "latest_item_at": "2026-12-05T00:14:00Z",
+      "last_success": "2026-12-05T08:23:58Z",
+      "latest_item_at": "2026-12-05T07:58:24Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-05T00:30:29Z",
+  "generated_at": "2026-12-05T08:23:58Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
