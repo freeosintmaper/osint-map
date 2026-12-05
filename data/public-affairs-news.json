@@ -2,9 +2,9 @@
   "category_counts": {
     "diplomacy": 9,
     "economy": 9,
-    "humanitarian": 25
+    "humanitarian": 23
   },
-  "generated_at": "2026-12-05T09:09:25Z",
+  "generated_at": "2026-12-05T18:04:17Z",
   "items": [
     {
       "category": "economy",
@@ -374,24 +374,6 @@
       "source_id": "european_parliament",
       "title": "Press release - EU Parliament leaders to discuss Lithuanian presidency priorities in Vilnius",
       "url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-11-29T12:00:00Z",
-      "id": "8618848188c4141f808f",
-      "publisher": "Новости ООН — устойчивое развитие",
-      "source_id": "un_sdg",
-      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168890"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-11-29T12:00:00Z",
-      "id": "d852a5461d523f839c8c",
-      "publisher": "Новости ООН — устойчивое развитие",
-      "source_id": "un_sdg",
-      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
     }
   ],
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
@@ -437,12 +419,13 @@
       "status": "ok"
     },
     {
+      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
-      "items_included": 6,
-      "items_seen": 30,
-      "latest_item_at": "2026-12-03T12:00:00Z",
+      "items_included": 0,
+      "items_seen": 0,
+      "latest_item_at": null,
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "un_global",
