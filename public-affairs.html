@@ -79,6 +79,40 @@
       color:var(--muted); text-align:center; font-size:13px;
     }
     .footnote { margin:22px 2px 0; max-width:850px; color:#8593a8; font-size:11px; line-height:1.65; }
+
+    .filter-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) auto; gap:10px; margin:0 0 16px; }
+    .filter-field { display:grid; gap:6px; min-width:0; color:var(--muted); font-size:11px; }
+    .filter-field select {
+      width:100%; min-height:40px; padding:9px 11px; border:1px solid var(--line);
+      border-radius:11px; color:var(--text); background:rgba(255,255,255,.065);
+    }
+    .filter-field select:focus-visible, .search:focus-visible, .tab:focus-visible, .clear-filters:focus-visible, .source-panel summary:focus-visible {
+      outline:2px solid var(--accent); outline-offset:3px;
+    }
+    .clear-filters {
+      align-self:end; min-height:40px; padding:9px 14px; border:1px solid var(--line);
+      border-radius:11px; color:var(--text); background:rgba(255,255,255,.045); cursor:pointer;
+      font-size:12px;
+    }
+    .clear-filters:hover { background:rgba(255,255,255,.1); }
+    .source-panel { margin:0 0 14px; padding:12px 14px; border:1px solid var(--line); border-radius:14px; background:var(--panel-soft); }
+    .source-panel summary { display:flex; flex-wrap:wrap; align-items:center; gap:8px; cursor:pointer; color:var(--text); font-size:12px; font-weight:700; }
+    .source-summary-count { color:var(--muted); font-weight:500; }
+    .source-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:12px; }
+    .source-row { display:grid; gap:5px; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:rgba(255,255,255,.025); }
+    .source-row-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
+    .source-row strong { min-width:0; font-size:12px; }
+    .source-state { border-radius:99px; padding:2px 8px; font-size:10px; white-space:nowrap; }
+    .source-state.ok { color:#9fe0b0; background:rgba(54,150,86,.12); }
+    .source-state.error { color:#ffb5b5; background:rgba(190,65,65,.14); }
+    .source-meta { color:var(--muted); font-size:10px; line-height:1.5; }
+    .feed { min-height:80px; }
+    .news-card time { font-variant-numeric:tabular-nums; }
+    @media (max-width:760px) {
+      .filter-row { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .clear-filters { width:100%; }
+      .source-list { grid-template-columns:1fr; }
+    }
     .footnote a { color:#a9c5f3; }
     @media (max-width:640px) {
       .shell { width:min(100% - 20px, 1040px); padding-top:16px; }
@@ -122,6 +156,31 @@
       </div>
       <input id="searchNews" class="search" type="search" placeholder="Поиск по заголовкам и источникам" aria-label="Поиск по заголовкам и источникам">
     </section>
+
+    <section class="filter-row" aria-label="Дополнительные фильтры">
+      <label class="filter-field" for="sourceFilter">Издатель
+        <select id="sourceFilter"><option value="all">Все издатели</option></select>
+      </label>
+      <label class="filter-field" for="periodFilter">Период
+        <select id="periodFilter">
+          <option value="168">За 7 дней</option>
+          <option value="72">За 3 дня</option>
+          <option value="24">За 24 часа</option>
+        </select>
+      </label>
+      <label class="filter-field" for="sortOrder">Сортировка
+        <select id="sortOrder">
+          <option value="newest">Сначала новые</option>
+          <option value="oldest">Сначала старые</option>
+        </select>
+      </label>
+      <button id="resetFilters" class="clear-filters" type="button">Сбросить фильтры</button>
+    </section>
+
+    <details class="source-panel" id="sourceHealthDetails">
+      <summary>Состояние источников <span id="sourceHealthSummary" class="source-summary-count">Проверяю…</span></summary>
+      <div id="sourceHealthList" class="source-list" aria-live="polite"></div>
+    </details>
 
     <div id="feedStatus" class="status" role="status" aria-live="polite">Загрузка публикаций…</div>
     <section id="newsFeed" class="feed" aria-label="Публикации">
