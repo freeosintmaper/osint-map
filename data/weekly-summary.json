@@ -4,256 +4,75 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 60,
-      "delta": 53,
+      "current_period": 48,
+      "delta": 47,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 7,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [
-    {
-      "country": "UA",
-      "date": "2026-12-05T14:57:02+00:00",
-      "description": "❗️Росіяни влучили безпілотником по двоповерховому будинку у Пирятині, — ОВА \n\nСталась часткова руйнація перекриття будівлі. Виникла пожежа. \n\nПопередньо, обійшлося без травмованих.\n\nUpd: постраждали т",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Пирятин",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-05T14:51:05+00:00",
-      "description": "ВС РФ ударили трехтонной бомбой по Запорожской области, погибли два человека, — ОВА\n\nКак сообщил и.о. главы Запорожской областной военной администрации Михаил Семикин, российская авиация  атаковала тр",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-05T14:47:01+00:00",
-      "description": "В Ровно и Хмельницком взрывы, с мест сообщают о огромных столбах огня и дыма после прилетов\n\nUPD: Удар по энергообъекту в Хмельницкой области: повреждено энергооборудование, часть потребителей осталас",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Ровно",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-05T14:19:30+00:00",
-      "description": "«Украина никогда не будет в НАТО». Главное из новых заявлений Лаврова\n\nГлава МИД РФ Сергей Лавров выступил на Дохийском форуме в Катаре. Его главные заявления: \n\n— Россия никогда не приемлет членство ",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "readovkanews"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-05T14:03:01+00:00",
-      "description": "В Чернигове прилет в терминал Новой почты\n🔥543👍215❤24🥰5💯2\n  \n  \n    36K views14:03",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Чернигов",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "boris_rozhin",
-        "operativnoZSU"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-05T13:50:25+00:00",
-      "description": "‼️🇷🇺🇺🇦 Удар по объекту противника в Ровно \n\n▪️ В Ровно сообщают о пожаре после прилета. Над местом попадания поднимается столб дыма.\n⚠️Подписаться на RV: MAX | t.me/RVvoenkor\n🔥1.08K👍312🫡42❤30🤣20👎13🤬12",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Ровно",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-05T13:30:01+00:00",
-      "description": "‼️🇷🇺 «Оставьте нас в покое»: Лавров обозначил позицию России по НАТО, Украине и отношениям с Западом\n\n▪️ Глава МИД России Сергей Лавров на Дохийском форуме заявил, что Москва никогда не согласится на ",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "readovkanews"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-05T13:26:07+00:00",
-      "description": "Росіяни атакували ще один район Запоріжжя — загинули четверо людей, зруйновано два двоповерхові будинки, пошкоджено приватні оселі та автомобілі у приватному секторі\n\n📰 підписатися",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Пирятин",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-05T13:23:57+00:00",
-      "description": "В результате атаки ВС РФ по жилому сектору в Запорожье погибли четыре человека, — ОВА\n\nКак сообщил и.о. главы Запорожской ОВА (областная военная администрация) Михаил Семикин, в результате атаки ВС РФ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-05T13:00:44+00:00",
-      "description": "❗️В Чернігові ворог вдарив по терміналу «Нової пошти», на місці почалась пожежа, — МВА\n\n🫡https://t.me/operativnoZSU/",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Чернигов",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "boris_rozhin",
-        "operativnoZSU"
-      ],
-      "status": "requires_human_review"
-    }
-  ],
-  "corroborated_event_count": 13,
+  "attention_candidates": [],
+  "corroborated_event_count": 0,
   "country_counts": {
     "GB": 1,
-    "RU": 14,
-    "UA": 68
+    "RU": 10,
+    "UA": 52
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 83,
+  "event_count": 63,
   "event_type_counts": {
-    "Air Raid Alert": 2,
     "Military Offensive": 6,
-    "Military Operation": 7,
-    "Military Strike": 60,
-    "Political Development": 8
+    "Military Operation": 4,
+    "Military Strike": 48,
+    "Political Development": 5
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 13,
+    "cross_source_consistent_count": 0,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 70,
-    "rss_reports_not_independently_corroborated_count": 38
+    "not_independently_corroborated_count": 63,
+    "rss_reports_not_independently_corroborated_count": 37
   },
-  "generated_at": "2026-12-05T17:24:43Z",
+  "generated_at": "2026-12-05T23:24:35Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 34,
-  "not_verified_event_count": 70,
+  "new_since_previous_snapshot": 8,
+  "not_verified_event_count": 63,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 60,
-      "delta": 53,
+      "current_period": 48,
+      "delta": 47,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 7,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 38,
-    "telegram": 45
+    "rss": 37,
+    "telegram": 26
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 15,
+      "events": 12,
       "location": "Киев"
     },
     {
       "country": "RU",
-      "events": 9,
+      "events": 7,
       "location": "Москва"
     },
     {
       "country": "UA",
-      "events": 9,
+      "events": 7,
       "location": "Запорожье"
-    },
-    {
-      "country": "UA",
-      "events": 4,
-      "location": "Канів"
     },
     {
       "country": "UA",
@@ -268,28 +87,33 @@
     {
       "country": "UA",
       "events": 3,
-      "location": "Ровно"
+      "location": "Полтава"
     },
     {
       "country": "UA",
-      "events": 3,
-      "location": "Пирятин"
+      "events": 2,
+      "location": "Чернигов"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Канів"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 4,
+    "BBC News Україна": 2,
+    "RVvoenkor": 3,
     "The Kyiv Independent": 7,
-    "astrapress": 6,
-    "boris_rozhin": 4,
+    "astrapress": 2,
+    "dnepr_typical": 2,
+    "dva_majors": 2,
     "informnapalm": 2,
-    "kyivindependent_official": 7,
-    "lost_armour": 6,
-    "operativnoZSU": 4,
-    "ukrpravda_news": 4,
+    "kyivindependent_official": 5,
+    "lost_armour": 5,
     "Суспільне Новини": 14,
     "УНІАН": 5,
-    "Українська правда": 10
+    "Українська правда": 9
   },
-  "window_end": "2026-12-05T17:24:43Z",
-  "window_start": "2026-11-28T17:24:43Z"
+  "window_end": "2026-12-05T23:24:35Z",
+  "window_start": "2026-11-28T23:24:35Z"
 }

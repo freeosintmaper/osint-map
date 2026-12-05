@@ -1035,34 +1035,6 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "RU",
-      "date": "2026-11-28T19:49:00Z",
-      "description": "Сили оборони уразили станції \"Самара\", \"Нурліно\" й Новошахтинський НПЗ – Генштаб",
-      "event_type": "Military Strike",
-      "id": "rss-522adfc0ce6441c92f-457cff",
-      "lat": 53.1959,
-      "lng": 50.1061,
-      "location": "Самара",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-11-28T19:49:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/11/28/8065156/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/11/28/8065156/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
@@ -1070,9 +1042,9 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 1,
       "items_seen": 18,
-      "last_attempt": "2026-12-05T17:24:39Z",
+      "last_attempt": "2026-12-05T23:24:32Z",
       "last_error": null,
-      "last_success": "2026-12-05T17:24:39Z",
+      "last_success": "2026-12-05T23:24:32Z",
       "latest_item_at": "2026-12-05T14:36:41Z",
       "status": "ok"
     },
@@ -1080,17 +1052,17 @@
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2026-12-05T17:24:39Z",
+      "last_attempt": "2026-12-05T23:24:32Z",
       "last_error": null,
-      "last_success": "2026-12-05T17:24:39Z",
-      "latest_item_at": "2026-12-05T16:27:03Z",
+      "last_success": "2026-12-05T23:24:32Z",
+      "latest_item_at": "2026-12-05T21:06:16Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
       "events_mapped": 14,
       "items_seen": 50,
-      "last_attempt": "2026-12-05T17:24:39Z",
+      "last_attempt": "2026-12-05T23:24:32Z",
       "last_error": "HTTP 403",
       "last_success": "2026-12-05T08:23:58Z",
       "latest_item_at": "2026-12-05T08:08:24Z",
@@ -1098,26 +1070,26 @@
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
-      "events_mapped": 2,
+      "events_mapped": 1,
       "items_seen": 20,
-      "last_attempt": "2026-12-05T17:24:39Z",
+      "last_attempt": "2026-12-05T23:24:32Z",
       "last_error": null,
-      "last_success": "2026-12-05T17:24:39Z",
-      "latest_item_at": "2026-12-05T17:12:00Z",
+      "last_success": "2026-12-05T23:24:32Z",
+      "latest_item_at": "2026-12-05T21:54:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 1,
       "items_seen": 100,
-      "last_attempt": "2026-12-05T17:24:39Z",
+      "last_attempt": "2026-12-05T23:24:32Z",
       "last_error": null,
-      "last_success": "2026-12-05T17:24:39Z",
-      "latest_item_at": "2026-12-05T17:17:00Z",
+      "last_success": "2026-12-05T23:24:32Z",
+      "latest_item_at": "2026-12-05T22:41:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-05T17:24:39Z",
+  "generated_at": "2026-12-05T23:24:32Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
