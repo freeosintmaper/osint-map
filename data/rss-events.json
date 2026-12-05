@@ -1,6 +1,62 @@
 {
   "events": [
     {
+      "channel": "rss_unian",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-05T15:44:00Z",
+      "description": "Росія атакувала Івано-Франківськ: уражено об’єкт інфраструктури, є постраждала",
+      "event_type": "Military Strike",
+      "id": "rss-2c3b193308ad57c958-b684a4",
+      "lat": 48.92312,
+      "lng": 24.71248,
+      "location": "Івано-Франківськ",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_unian",
+          "date": "2026-12-05T15:44:00Z",
+          "publisher": "УНІАН",
+          "source_type": "rss",
+          "url": "https://www.unian.ua/war/ataka-na-ivano-frankivsk-urazheno-ob-yekt-infrastrukturi-ye-postrazhdala-13581912.html"
+        }
+      ],
+      "url": "https://www.unian.ua/war/ataka-na-ivano-frankivsk-urazheno-ob-yekt-infrastrukturi-ye-postrazhdala-13581912.html",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_ukrpravda",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-05T09:20:00Z",
+      "description": "Росія масовано атакувала Канів ракетами, рух греблею перекрито",
+      "event_type": "Military Strike",
+      "id": "rss-0006697c096a4e6b54-bb1c7f",
+      "lat": 49.75187,
+      "lng": 31.47003,
+      "location": "Канів",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_ukrpravda",
+          "date": "2026-12-05T09:20:00Z",
+          "publisher": "Українська правда",
+          "source_type": "rss",
+          "url": "https://www.pravda.com.ua/news/2026/12/05/8066175/"
+        }
+      ],
+      "url": "https://www.pravda.com.ua/news/2026/12/05/8066175/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_suspilne",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -24,6 +80,34 @@
         }
       ],
       "url": "https://suspilne.media/donbas/1461317-mislivci-za-dronami-v-kramatorsku-ak-mobilno-vognevi-grupi-44-i-ombr-zahisaut-misto-video/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_bbc_ukrainian",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-05T07:08:23Z",
+      "description": "Росія атакувала Канів ракетами, рух греблею ГЕС зупинено",
+      "event_type": "Military Strike",
+      "id": "rss-7fcdb48aa1aa8ff7db-bb1c7f",
+      "lat": 49.75187,
+      "lng": 31.47003,
+      "location": "Канів",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_bbc_ukrainian",
+          "date": "2026-12-05T07:08:23Z",
+          "publisher": "BBC News Україна",
+          "source_type": "rss",
+          "url": "https://www.bbc.com/ukrainian/articles/cqy4jw8lz433o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "url": "https://www.bbc.com/ukrainian/articles/cqy4jw8lz433o?at_medium=RSS&at_campaign=rss",
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
@@ -979,257 +1063,61 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-28T17:20:10Z",
-      "description": "У Слов'янську і Краматорську внаслідок обстрілів 28 листопада поранені двоє людей",
-      "event_type": "Military Strike",
-      "id": "rss-cd79e4819258134cf2-025cb9",
-      "lat": 48.7389,
-      "lng": 37.5848,
-      "location": "Краматорск",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-11-28T17:20:10Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/donbas/1458799-u-slovansku-i-kramatorsku-vnaslidok-obstriliv-28-listopada-poraneni-dvoe-ludej/"
-        }
-      ],
-      "url": "https://suspilne.media/donbas/1458799-u-slovansku-i-kramatorsku-vnaslidok-obstriliv-28-listopada-poraneni-dvoe-ludej/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-28T17:20:10Z",
-      "description": "У Слов'янську і Краматорську внаслідок обстрілів 28 листопада поранені двоє людей",
-      "event_type": "Military Strike",
-      "id": "rss-cd79e4819258134cf2-4353e7",
-      "lat": 48.8531,
-      "lng": 37.6126,
-      "location": "Славянск",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-11-28T17:20:10Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/donbas/1458799-u-slovansku-i-kramatorsku-vnaslidok-obstriliv-28-listopada-poraneni-dvoe-ludej/"
-        }
-      ],
-      "url": "https://suspilne.media/donbas/1458799-u-slovansku-i-kramatorsku-vnaslidok-obstriliv-28-listopada-poraneni-dvoe-ludej/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-28T15:25:41Z",
-      "description": "На Полтавщині військового засудили за втрату FPV-дронів вартістю майже 1,5 мільйона гривень",
-      "event_type": "Military Strike",
-      "id": "rss-463b8aa260b9c51d3c-c6a397",
-      "lat": 49.5883,
-      "lng": 34.5514,
-      "location": "Полтава",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-11-28T15:25:41Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/poltava/1458771-na-poltavsini-vijskovogo-zasudili-za-vtratu-fpv-droniv-vartistu-majze-15-miljona-griven/"
-        }
-      ],
-      "url": "https://suspilne.media/poltava/1458771-na-poltavsini-vijskovogo-zasudili-za-vtratu-fpv-droniv-vartistu-majze-15-miljona-griven/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-28T12:06:00Z",
-      "description": "У Києві влучання в об'єкт критичної інфраструктури, можливі перебої зі світлом і водою – Кличко",
-      "event_type": "Military Strike",
-      "id": "rss-d598ccccaa6d598195-524c8a",
-      "lat": 50.4501,
-      "lng": 30.5234,
-      "location": "Киев",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-11-28T12:06:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/11/28/8065107/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/11/28/8065107/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-11-28T11:48:00Z",
-      "description": "Російський дрон влучив у дев'ятиповерхівку в Харкові: двоє постраждалих – ОВА",
-      "event_type": "Military Strike",
-      "id": "rss-ed58b73c8fb25c7770-7ef15f",
-      "lat": 49.9935,
-      "lng": 36.2304,
-      "location": "Харьков",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-11-28T11:48:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/11/28/8065105/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/11/28/8065105/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_kyivindependent",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "RU",
-      "date": "2026-11-28T10:05:08Z",
-      "description": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones",
-      "event_type": "Military Strike",
-      "id": "rss-812d2947055b8ad68a-eb63f7",
-      "lat": 55.7558,
-      "lng": 37.6173,
-      "location": "Москва",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_kyivindependent",
-          "date": "2026-11-28T10:05:08Z",
-          "publisher": "The Kyiv Independent",
-          "source_type": "rss",
-          "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/"
-        }
-      ],
-      "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_kyivindependent",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "RU",
-      "date": "2026-11-28T10:05:08Z",
-      "description": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones",
-      "event_type": "Military Strike",
-      "id": "rss-812d2947055b8ad68a-4661bd",
-      "lat": 55.75204,
-      "lng": 37.61781,
-      "location": "Moscow",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_kyivindependent",
-          "date": "2026-11-28T10:05:08Z",
-          "publisher": "The Kyiv Independent",
-          "source_type": "rss",
-          "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/"
-        }
-      ],
-      "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
     "rss_bbc_ukrainian": {
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
-      "events_mapped": 0,
-      "items_seen": 17,
-      "last_attempt": "2026-12-05T08:23:58Z",
+      "events_mapped": 1,
+      "items_seen": 18,
+      "last_attempt": "2026-12-05T17:24:39Z",
       "last_error": null,
-      "last_success": "2026-12-05T08:23:58Z",
-      "latest_item_at": "2026-12-05T08:01:49Z",
+      "last_success": "2026-12-05T17:24:39Z",
+      "latest_item_at": "2026-12-05T14:36:41Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2026-12-05T08:23:58Z",
+      "last_attempt": "2026-12-05T17:24:39Z",
       "last_error": null,
-      "last_success": "2026-12-05T08:23:58Z",
-      "latest_item_at": "2026-12-05T07:17:11Z",
+      "last_success": "2026-12-05T17:24:39Z",
+      "latest_item_at": "2026-12-05T16:27:03Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 4,
+      "events_mapped": 14,
       "items_seen": 50,
-      "last_attempt": "2026-12-05T08:23:58Z",
-      "last_error": null,
+      "last_attempt": "2026-12-05T17:24:39Z",
+      "last_error": "HTTP 403",
       "last_success": "2026-12-05T08:23:58Z",
       "latest_item_at": "2026-12-05T08:08:24Z",
-      "status": "ok"
+      "status": "error"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 2,
       "items_seen": 20,
-      "last_attempt": "2026-12-05T08:23:58Z",
+      "last_attempt": "2026-12-05T17:24:39Z",
       "last_error": null,
-      "last_success": "2026-12-05T08:23:58Z",
-      "latest_item_at": "2026-12-05T08:18:00Z",
+      "last_success": "2026-12-05T17:24:39Z",
+      "latest_item_at": "2026-12-05T17:12:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
-      "events_mapped": 0,
+      "events_mapped": 1,
       "items_seen": 100,
-      "last_attempt": "2026-12-05T08:23:58Z",
+      "last_attempt": "2026-12-05T17:24:39Z",
       "last_error": null,
-      "last_success": "2026-12-05T08:23:58Z",
-      "latest_item_at": "2026-12-05T07:58:24Z",
+      "last_success": "2026-12-05T17:24:39Z",
+      "latest_item_at": "2026-12-05T17:17:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-05T08:23:58Z",
+  "generated_at": "2026-12-05T17:24:39Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
