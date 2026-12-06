@@ -2,52 +2,68 @@
   "analytical_hypotheses": [],
   "analytical_hypotheses_note": "Автоматические предположения о причинах событий, контроле территории или намерениях сторон не формируются из одной статистики публикаций. Для них нужны отдельная доказательная база и человеческая проверка.",
   "analytical_signals": [],
-  "attention_candidates": [],
-  "corroborated_event_count": 0,
+  "attention_candidates": [
+    {
+      "country": "UA",
+      "date": "2026-12-06T01:31:38+00:00",
+      "description": "ВС РФ атаковали центр Запорожья КАБами. Разрушены частные  и многоэтажные дома, пострадали не менее 15 человек, среди которых двое детей, — власти  Взрывы прозвучали во время воздушной тревоги в неско",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    }
+  ],
+  "corroborated_event_count": 2,
   "country_counts": {
     "GB": 1,
-    "RU": 6,
-    "UA": 15
+    "RU": 4,
+    "UA": 17
   },
   "editorially_fact_checked_count": 0,
   "event_count": 22,
   "event_type_counts": {
-    "Military Operation": 1,
-    "Military Strike": 18,
+    "Military Operation": 3,
+    "Military Strike": 16,
     "Political Development": 3
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 0,
+    "cross_source_consistent_count": 2,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 22,
-    "rss_reports_not_independently_corroborated_count": 4
+    "not_independently_corroborated_count": 20,
+    "rss_reports_not_independently_corroborated_count": 6
   },
-  "generated_at": "2026-12-05T23:24:35Z",
+  "generated_at": "2026-12-06T04:09:11Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 8,
-  "not_verified_event_count": 22,
+  "new_since_previous_snapshot": 6,
+  "not_verified_event_count": 20,
   "period": "last_24_hours",
   "publication_activity_signals": [],
   "source_type_counts": {
-    "rss": 4,
-    "telegram": 18
+    "rss": 6,
+    "telegram": 16
   },
   "top_locations": [
     {
+      "country": "UA",
+      "events": 6,
+      "location": "Запорожье"
+    },
+    {
       "country": "RU",
-      "events": 4,
+      "events": 3,
       "location": "Москва"
     },
     {
       "country": "UA",
-      "events": 4,
-      "location": "Киев"
-    },
-    {
-      "country": "UA",
       "events": 2,
-      "location": "Запорожье"
+      "location": "Киев"
     },
     {
       "country": "UA",
@@ -78,17 +94,17 @@
   "top_sources": {
     "RVvoenkor": 3,
     "astrapress": 2,
+    "boris_rozhin": 1,
     "dva_majors": 2,
     "informnapalm": 1,
-    "kyivindependent_official": 4,
+    "kyivindependent_official": 2,
     "lost_armour": 3,
     "readovkanews": 1,
-    "supernova_plus": 1,
     "uniannet": 1,
-    "Суспільне Новини": 1,
+    "Суспільне Новини": 3,
     "УНІАН": 1,
     "Українська правда": 1
   },
-  "window_end": "2026-12-05T23:24:35Z",
-  "window_start": "2026-12-04T23:24:35Z"
+  "window_end": "2026-12-06T04:09:11Z",
+  "window_start": "2026-12-05T04:09:11Z"
 }
