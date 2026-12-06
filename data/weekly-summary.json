@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 44,
-      "delta": 39,
+      "current_period": 39,
+      "delta": 36,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 5,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,118 +17,71 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-06T12:56:53+00:00",
-      "description": "❗️Ракета на Киев\n\nУже не фиксируется. Чисто, — мониторы\n\nЦель исчезла в районе Прилук на Черниговщине.\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
+      "date": "2026-12-06T17:07:12+00:00",
+      "description": "🇺🇦Васильковка Днепропетровская область -  горит зерновоз, а также Запорожье, уже - бензовоз.  кадры нашел Диван\n\nОба сегодня днём уничтожили \"Ланцетами\"\n\nДва майора",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Запорожье",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-06T11:16:14+00:00",
-      "description": "ВС РФ ударили по объекту энергетики в Киеве. Специалисты восстанавливают подачу тепла и электроэнергии в некоторых районах украинской столицы после атаки, — мэр \n\nТакже возникли перебои с водоснабжени",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-06T10:20:25+00:00",
-      "description": "‼️🇷🇺🇺🇦 Новая атака беспилотников на Киев: в нескольких районах столицы перебои со светом, теплом и водой\n\n▪️ В Оболонском районе Киева зафиксированы перебои с отоплением, водоснабжением и электричеств",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
         "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-06T08:02:16+00:00",
-      "description": "‼️🇺🇦 Киев погрузился во тьму после взрыва: момент массового отключения света попал на видео  ▪️ В одном из районов украинской столицы электричество отключилось прямо на глазах у жителей. На опубликова",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
+        "dva_majors"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 4,
+  "corroborated_event_count": 2,
   "country_counts": {
-    "GB": 1,
-    "RU": 6,
-    "UA": 48
+    "RU": 9,
+    "UA": 40
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 55,
+  "event_count": 49,
   "event_type_counts": {
     "Military Offensive": 3,
-    "Military Operation": 2,
-    "Military Strike": 44,
-    "Political Development": 6
+    "Military Operation": 3,
+    "Military Strike": 39,
+    "Political Development": 4
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 4,
+    "cross_source_consistent_count": 2,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 51,
-    "rss_reports_not_independently_corroborated_count": 32
+    "not_independently_corroborated_count": 47,
+    "rss_reports_not_independently_corroborated_count": 31
   },
-  "generated_at": "2026-12-06T13:36:35Z",
+  "generated_at": "2026-12-06T21:31:55Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 14,
-  "not_verified_event_count": 51,
+  "new_since_previous_snapshot": 11,
+  "not_verified_event_count": 47,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 44,
-      "delta": 39,
+      "current_period": 39,
+      "delta": 36,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 5,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 32,
-    "telegram": 23
+    "rss": 31,
+    "telegram": 18
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 15,
+      "events": 8,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 9,
+      "events": 8,
       "location": "Запорожье"
     },
     {
@@ -144,38 +97,38 @@
     {
       "country": "UA",
       "events": 3,
+      "location": "Николаев"
+    },
+    {
+      "country": "UA",
+      "events": 3,
       "location": "Днепр"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Белгород"
     },
     {
       "country": "UA",
       "events": 2,
       "location": "Канів"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Кременчук"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Полтава"
     }
   ],
   "top_sources": {
     "BBC News Україна": 2,
-    "RVvoenkor": 4,
+    "RVvoenkor": 2,
     "The Kyiv Independent": 4,
-    "astrapress": 3,
-    "dva_majors": 2,
-    "kyivindependent_official": 3,
-    "lost_armour": 4,
+    "astrapress": 2,
+    "boris_rozhin": 3,
+    "dva_majors": 3,
+    "informnapalm": 2,
     "readovkanews": 2,
-    "uniannet": 2,
+    "supernova_plus": 1,
     "Суспільне Новини": 14,
     "УНІАН": 3,
-    "Українська правда": 9
+    "Українська правда": 8
   },
-  "window_end": "2026-12-06T13:36:35Z",
-  "window_start": "2026-11-29T13:36:35Z"
+  "window_end": "2026-12-06T21:31:55Z",
+  "window_start": "2026-11-29T21:31:55Z"
 }
