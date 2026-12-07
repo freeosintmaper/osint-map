@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 14,
-      "delta": 9,
+      "current_period": 23,
+      "delta": 18,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -16,12 +16,46 @@
   ],
   "attention_candidates": [
     {
-      "country": "RU",
-      "date": "2026-12-07T00:02:26+00:00",
-      "description": "‼️🇷🇺🏴‍☠Враг атаковал Белгород\n\n▪️Враг направил большое количество дронов на город.\n▪️Силами ПВО сбито много БПЛА. В городе пожары в частном секторе, сообщают наши и вражеские ресурсы.\n⚠️Подписаться на",
+      "country": "UA",
+      "date": "2026-12-07T09:08:21+00:00",
+      "description": "⛴️ Попри застереження лідерів Фінляндії та Італії, Зеленський заявив, що Україна готова завдавати ударів по російських військових кораблях у нейтральних водах, якщо Росія атакуватиме українські судна.",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "dva_majors",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-07T08:34:35+00:00",
+      "description": "🔫 Зеленський підтримав ідею поширити британське ядерне стримування на Україну й заявив, що українці більше не довіряють гарантіям безпеки, які існують лише на папері.\n\nПрезидент застеріг, що без \"конк",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "dva_majors",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "Два человека пострадали в результате российской атаки в Харькове, — власти  «Враг нанес удар по административному зданию в Основянском районе. Предварительно, на четвертом этаже возник пожар. Специаль",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Белгород",
+      "location": "Харьков",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
@@ -31,50 +65,86 @@
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-06T23:10:25+00:00",
-      "description": "Белгородская область под атакой БПЛА, в городе Строитель горит частный дом, — OSINT-анализ ASTRA\n\nОколо полуночи местные тг-каналы сообщили, что в Белгородском округе прозвучало не менее 10 взрывов, а",
-      "event_type": "Military Strike",
+      "country": "UA",
+      "date": "2026-12-07T07:26:01+00:00",
+      "description": "‼️🇺🇦🇷🇺 Зеленский пригрозил российским кораблям ударами в нейтральных водах, несмотря на предупреждения Европы\n\n▪️ Зеленский в интервью британской The Telegraph заявил о готовности Украины продолжать а",
+      "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Белгород",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "RVvoenkor",
-        "astrapress"
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-07T06:25:46+00:00",
+      "description": "🇺🇸🖕🇺🇦Советник Трампа осадил Зеленского в ответ на нытьё о том, что Украину не позвали на саммит «большой двадцатки»\n\n▪️Киев не приглашён, потому что Украина вообще в ней даже не состоит, а Россия — од",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "dva_majors",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-07T05:38:01+00:00",
+      "description": "У Трампа подогнали причину, почему Путина пригласили на саммит G20, а Зеленского – нет\n\nСоветник президента США Алекс Брюзевиц заявил, что все дело в статусе Украины и России в G20.\n\n\"Украину не пригл",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "dva_majors",
+        "ukrpravda_news",
+        "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 2,
+  "corroborated_event_count": 6,
   "country_counts": {
-    "RU": 8,
-    "UA": 9
+    "RU": 4,
+    "UA": 31
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 17,
+  "event_count": 35,
   "event_type_counts": {
-    "Military Operation": 1,
-    "Military Strike": 14,
-    "Political Development": 2
+    "Air Raid Alert": 3,
+    "Military Operation": 4,
+    "Military Strike": 23,
+    "Political Development": 5
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 2,
+    "cross_source_consistent_count": 6,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 15,
-    "rss_reports_not_independently_corroborated_count": 1
+    "not_independently_corroborated_count": 29,
+    "rss_reports_not_independently_corroborated_count": 2
   },
-  "generated_at": "2026-12-07T02:53:36Z",
+  "generated_at": "2026-12-07T10:24:23Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 6,
-  "not_verified_event_count": 15,
+  "new_since_previous_snapshot": 32,
+  "not_verified_event_count": 29,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 14,
-      "delta": 9,
+      "current_period": 23,
+      "delta": 18,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -84,63 +154,64 @@
     }
   ],
   "source_type_counts": {
-    "rss": 1,
-    "telegram": 16
+    "rss": 2,
+    "telegram": 33
   },
   "top_locations": [
     {
+      "country": "UA",
+      "events": 12,
+      "location": "Киев"
+    },
+    {
+      "country": "UA",
+      "events": 5,
+      "location": "Харьков"
+    },
+    {
+      "country": "UA",
+      "events": 3,
+      "location": "Изюм"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Запорожье"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Днепр"
+    },
+    {
       "country": "RU",
-      "events": 4,
+      "events": 2,
       "location": "Белгород"
     },
     {
       "country": "UA",
       "events": 2,
-      "location": "Харьков"
+      "location": "Чернигов"
     },
     {
       "country": "RU",
       "events": 2,
       "location": "Бєлгород"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Москва"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Славянск"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Николаев"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Днепр"
     }
   ],
   "top_sources": {
-    "BBC News Україна": 1,
-    "RVvoenkor": 2,
-    "astrapress": 3,
-    "boris_rozhin": 3,
-    "dva_majors": 2,
+    "RVvoenkor": 7,
+    "astrapress": 6,
+    "boris_rozhin": 1,
+    "dva_majors": 3,
     "exilenova_plus": 2,
-    "lost_armour": 1,
-    "readovkanews": 2,
+    "lost_armour": 4,
+    "operativnoZSU": 6,
     "supernova_plus": 1,
-    "ukrpravda_news": 1
+    "ukrpravda_news": 2,
+    "uniannet": 4,
+    "Суспільне Новини": 2
   },
-  "window_end": "2026-12-07T02:53:36Z",
-  "window_start": "2026-12-06T02:53:36Z"
+  "window_end": "2026-12-07T10:24:23Z",
+  "window_start": "2026-12-06T10:24:23Z"
 }

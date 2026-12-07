@@ -1,17 +1,17 @@
 {
-  "current_event_count": 53,
+  "current_event_count": 68,
   "date_utc": "2026-12-07",
   "events_added": [
     {
       "event": {
-        "channel": "astrapress",
+        "channel": "lost_armour",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
         "country": "UA",
-        "date": "2026-12-07T00:18:45+00:00",
-        "description": "Семь человек пострадали в результате атаки ВС РФ на Харьков, — власти\n\nПо словам Олега Синегубова, главы Харьковской ОГА, были атакованы Холодногорский и Основянский районы. Ранения получили сем челов",
-        "event_type": "Military Strike",
-        "id": 12,
+        "date": "2026-12-07T10:15:14+00:00",
+        "description": "Харьковская область.\n\nОператор группы «Антагонист» с одного удара вырубил украинский бронеавтомобиль UAT-TISA.\n\nСудный⭐️День\n📲Max\n🔵ТГ",
+        "event_type": "Military Operation",
+        "id": 31,
         "lat": 49.9935,
         "lng": 36.2304,
         "location": "Харьков",
@@ -19,84 +19,324 @@
         "source_type": "telegram",
         "sources": [
           {
-            "channel": "astrapress",
-            "date": "2026-12-07T00:18:45+00:00",
+            "channel": "lost_armour",
+            "date": "2026-12-07T10:15:14+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/astrapress/133212"
+            "url": "https://t.me/lost_armour/12562"
           }
         ],
-        "url": "https://t.me/astrapress/133212",
+        "url": "https://t.me/lost_armour/12562",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "e80f24352761e1aed1de260226840f39c722cefe30579990544696fc8a85ed2e"
-    },
-    {
-      "event": {
-        "channel": "RVvoenkor",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-07T00:02:26+00:00",
-        "description": "‼️🇷🇺🏴‍☠Враг атаковал Белгород\n\n▪️Враг направил большое количество дронов на город.\n▪️Силами ПВО сбито много БПЛА. В городе пожары в частном секторе, сообщают наши и вражеские ресурсы.\n⚠️Подписаться на",
-        "event_type": "Military Strike",
-        "id": 21,
-        "lat": 50.5952,
-        "lng": 36.5873,
-        "location": "Белгород",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "RVvoenkor",
-            "date": "2026-12-07T00:02:26+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/RVvoenkor/128685"
-          }
-        ],
-        "url": "https://t.me/RVvoenkor/128685",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "RVvoenkor",
-          "astrapress"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "270867f652682850aabd31ff68680eb8fd2541ea1047b0325971d5883374426f"
+      "fingerprint": "83015ee2cf7036fee1c34139d80ad6077f29d72e3241ddd657572c035103580e"
     },
     {
       "event": {
         "channel": "astrapress",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-06T23:10:25+00:00",
-        "description": "Белгородская область под атакой БПЛА, в городе Строитель горит частный дом, — OSINT-анализ ASTRA\n\nОколо полуночи местные тг-каналы сообщили, что в Белгородском округе прозвучало не менее 10 взрывов, а",
+        "country": "UA",
+        "date": "2026-12-07T10:13:47+00:00",
+        "description": "До 15 возросло число пострадавших при российском ударе КАБами по Изюму Харьковской области, двое погибли, — ОВА  «В Изюме количество пострадавших от вражеской атаки возросло до 15 человек. Среди них –",
         "event_type": "Military Strike",
-        "id": 11,
-        "lat": 50.5952,
-        "lng": 36.5873,
-        "location": "Белгород",
+        "id": 26,
+        "lat": 49.208,
+        "lng": 37.2757,
+        "location": "Изюм",
         "source_count": 1,
         "source_type": "telegram",
         "sources": [
           {
             "channel": "astrapress",
-            "date": "2026-12-06T23:10:25+00:00",
+            "date": "2026-12-07T10:13:47+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/astrapress/133209"
+            "url": "https://t.me/astrapress/133247"
           }
         ],
-        "url": "https://t.me/astrapress/133209",
+        "url": "https://t.me/astrapress/133247",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "63e06f0edf52cf8e1fce574e8a4ecebf0b59181fac75e1839f0a91b020e8f74e"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:36:53Z",
+        "description": "Через атаку дрона РФ у Корабельному районі Херсона поранений чоловік",
+        "event_type": "Military Strike",
+        "id": "rss-8dfb4e0aab868e2584-d82582",
+        "lat": 46.6354,
+        "lng": 32.6169,
+        "location": "Херсон",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-12-07T09:36:53Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/kherson/1462178-cerez-ataku-drona-rf-u-korabelnomu-rajoni-hersona-poranenij-colovik/"
+          }
+        ],
+        "url": "https://suspilne.media/kherson/1462178-cerez-ataku-drona-rf-u-korabelnomu-rajoni-hersona-poranenij-colovik/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "4e96f880898f90078b37a8026ebd6c3038a84be328382facd20d588eb311bb0f"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:35:21+00:00",
+        "description": "🐷 Оккупанты продвинулись на фронте под Ореховым, вблизи Новоданиловки в Запорожской области — DeepState\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
+        "event_type": "Military Operation",
+        "id": 11,
+        "lat": 47.5667,
+        "lng": 35.7833,
+        "location": "Орехов",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-07T09:35:21+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/209128"
+          }
+        ],
+        "url": "https://t.me/uniannet/209128",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "98d3e43592f845b732da8675b225580e55636a9cc1356ec77193ea4ab7484dd8"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:35:21+00:00",
+        "description": "🐷 Оккупанты продвинулись на фронте под Ореховым, вблизи Новоданиловки в Запорожской области — DeepState\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
+        "event_type": "Military Operation",
+        "id": 12,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-07T09:35:21+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/209128"
+          }
+        ],
+        "url": "https://t.me/uniannet/209128",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "1ef2be75640abfc0c6b2e4f263797593ae016f69650a7624723f9c05e16b31d4"
+    },
+    {
+      "event": {
+        "channel": "operativnoZSU",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:29:00+00:00",
+        "description": "❗️Вночі росія атакувала енергетику, житлові будинки та залізницю. Наслідки є в Києві,  Дніпропетровській, Запорізькій, Київській, Полтавській і Харківській областях, — Корецький\n\n▪️У Кривому Розі воро",
+        "event_type": "Military Strike",
+        "id": 5,
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "operativnoZSU",
+            "date": "2026-12-07T09:29:00+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/operativnoZSU/227908"
+          }
+        ],
+        "url": "https://t.me/operativnoZSU/227908",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "41592230826f35cf991beaa18cc82d5066f065154a6c294e552c68c45ccd5beb"
+    },
+    {
+      "event": {
+        "channel": "operativnoZSU",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:29:00+00:00",
+        "description": "❗️Вночі росія атакувала енергетику, житлові будинки та залізницю. Наслідки є в Києві,  Дніпропетровській, Запорізькій, Київській, Полтавській і Харківській областях, — Корецький\n\n▪️У Кривому Розі воро",
+        "event_type": "Military Strike",
+        "id": 6,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "operativnoZSU",
+            "date": "2026-12-07T09:29:00+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/operativnoZSU/227908"
+          }
+        ],
+        "url": "https://t.me/operativnoZSU/227908",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "77c1ed85246b26b5566fd0fd6fb75dda1b8bcc8a6dfc6513beb4465adbbab6a2"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:15:01+00:00",
+        "description": "Два человека погибли, не менее восьми пострадали в результате атаки ВС РФ управляемыми авиабомбами по частному жилому сектору Изюма Харьковской области, — ОВА  «На данный момент известно о двух погибш",
+        "event_type": "Military Strike",
+        "id": 25,
+        "lat": 49.208,
+        "lng": 37.2757,
+        "location": "Изюм",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-07T09:15:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/133245"
+          }
+        ],
+        "url": "https://t.me/astrapress/133245",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "43b55e908fdd33cf62f71d8cbf36586416ca0fbb67990cac6b02aaf48a89ab7b"
+    },
+    {
+      "event": {
+        "channel": "ukrpravda_news",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:08:21+00:00",
+        "description": "⛴️ Попри застереження лідерів Фінляндії та Італії, Зеленський заявив, що Україна готова завдавати ударів по російських військових кораблях у нейтральних водах, якщо Росія атакуватиме українські судна.",
+        "event_type": "Political Development",
+        "id": 8,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "ukrpravda_news",
+            "date": "2026-12-07T09:08:21+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/ukrpravda_news/87678"
+          }
+        ],
+        "url": "https://t.me/ukrpravda_news/87678",
         "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
         "verification_sources": [
           "RVvoenkor",
-          "astrapress"
+          "dva_majors",
+          "ukrpravda_news",
+          "uniannet"
         ],
         "verification_status": "corroborated"
       },
-      "fingerprint": "137ad3305d8979c2fb1d04079f9acbb6761770502afe6e0cc2c5474075d8278e"
+      "fingerprint": "2c94fc1ca14fce5e8313f50cfaec130dbcfb55947a79528ae8ac1c27ff731f86"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:05:21+00:00",
+        "description": "‼️🇷🇺🇺🇦 Новые удары по Киевской области: поражён инфраструктурный объект, в столице гремят взрывы\n\n▪️ В Белой Церкви зафиксирован удар по объекту критической инфраструктуры. Информацию подтвердила Киев",
+        "event_type": "Military Strike",
+        "id": 40,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-07T09:05:21+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/128702"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/128702",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "e69192a63774970c1a680e371222b8e173c1225c3471e932f18174eacd5df199"
+    },
+    {
+      "event": {
+        "channel": "operativnoZSU",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T09:02:02+00:00",
+        "description": "❗️У Києві знову оголошено повітряну тривогу через загрозу БПЛА\n\n🫡https://t.me/operativnoZSU",
+        "event_type": "Air Raid Alert",
+        "id": 4,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "operativnoZSU",
+            "date": "2026-12-07T09:02:02+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/operativnoZSU/227906"
+          }
+        ],
+        "url": "https://t.me/operativnoZSU/227906",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "755f77308ccc433eb3ef77a58f5c241731d3b7093f2dafcd654a37e8faef94a5"
     },
     {
       "event": {
@@ -104,29 +344,610 @@
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
         "country": "UA",
-        "date": "2026-12-06T23:02:04+00:00",
-        "description": "1.Боевая работа 50 отдельной бригады \"Варяг\" по уничтожению артиллерийской батареи на Славянском тактическом направлении в рамках операции \"Вена\".\n\n2.Боевая работа 50-й отдельный бригады \"Варяг\" по ун",
-        "event_type": "Military Operation",
-        "id": 18,
-        "lat": 48.8531,
-        "lng": 37.6126,
-        "location": "Славянск",
+        "date": "2026-12-07T08:40:11+00:00",
+        "description": "FPV-дрон на оптоволокне поражает украинский БЭК носитель FPV, на реке  Днепр.\n\n@divannyevoini\n👍438🔥130❤28👏18👌4\n  \n  \n    27.9K views08:40",
+        "event_type": "Military Strike",
+        "id": 32,
+        "lat": 48.4647,
+        "lng": 35.0462,
+        "location": "Днепр",
         "source_count": 1,
         "source_type": "telegram",
         "sources": [
           {
             "channel": "boris_rozhin",
-            "date": "2026-12-06T23:02:04+00:00",
+            "date": "2026-12-07T08:40:11+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/boris_rozhin/236045"
+            "url": "https://t.me/boris_rozhin/236095"
           }
         ],
-        "url": "https://t.me/boris_rozhin/236045",
+        "url": "https://t.me/boris_rozhin/236095",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "dd6231fedef055df97817e3390feb17b390983c748c4800e4da6840874c24da8"
+      "fingerprint": "52df6a4a7657169275548de53b2748de13d20512f60d1dc054ae1af6748a115c"
+    },
+    {
+      "event": {
+        "channel": "ukrpravda_news,uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T08:34:35+00:00",
+        "description": "🔫 Зеленський підтримав ідею поширити британське ядерне стримування на Україну й заявив, що українці більше не довіряють гарантіям безпеки, які існують лише на папері.\n\nПрезидент застеріг, що без \"конк",
+        "event_type": "Political Development",
+        "id": 7,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 2,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "ukrpravda_news",
+            "date": "2026-12-07T08:34:35+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/ukrpravda_news/87676"
+          },
+          {
+            "channel": "uniannet",
+            "date": "2026-12-07T08:20:20+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/209125"
+          }
+        ],
+        "url": "https://t.me/ukrpravda_news/87676",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "dva_majors",
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "3f59e65ce4693980205569ba06403e18c7c620c356e3eee77597d22639503f51"
+    },
+    {
+      "event": {
+        "channel": "operativnoZSU",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T08:21:19+00:00",
+        "description": "❗️В Києві оголошено повітряну тривогу через загрозу БПЛА \n\n🫡https://t.me/operativnoZSU",
+        "event_type": "Air Raid Alert",
+        "id": 3,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "operativnoZSU",
+            "date": "2026-12-07T08:21:19+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/operativnoZSU/227903"
+          }
+        ],
+        "url": "https://t.me/operativnoZSU/227903",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "a17167176b5201ffdcc04741895fd36ebf591532ad0fd1c34769a0fd34560dfc"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T08:15:00+00:00",
+        "description": "Два человека погибли, не менее восьми пострадали в результате атаки ВС РФ управляемыми авиабомбами по частному жилому сектору Изюма Харьковской области, — ОВА\n\n«На данный момент известно о двух погибш",
+        "event_type": "Military Strike",
+        "id": 24,
+        "lat": 49.208,
+        "lng": 37.2757,
+        "location": "Изюм",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-07T08:15:00+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/133238"
+          }
+        ],
+        "url": "https://t.me/astrapress/133238",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "80d56a947303a91d33110674434c057a2640f1595f56e390b09c6d4cbb5c2114"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-07T08:10:00+00:00",
+        "description": "Один человек погиб, еще четыре пострадали в результате украинских атак в Белгородской области, — оперштаб\n\n«В городе Грайворон вследствие детонации дрона мужчина скончался, получив тяжелые ранения. Вы",
+        "event_type": "Military Strike",
+        "id": 23,
+        "lat": 50.5952,
+        "lng": 36.5873,
+        "location": "Белгород",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-07T08:10:00+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/133237"
+          }
+        ],
+        "url": "https://t.me/astrapress/133237",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "6d10f4f691953acbdb058453545a26d50c2879b08950f984ae46b1ccc278c483"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor,astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T08:00:00+00:00",
+        "description": "Два человека пострадали в результате российской атаки в Харькове, — власти  «Враг нанес удар по административному зданию в Основянском районе. Предварительно, на четвертом этаже возник пожар. Специаль",
+        "event_type": "Military Strike",
+        "id": 22,
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 2,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-07T08:00:00+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/133236"
+          },
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-07T08:46:41+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/128701"
+          }
+        ],
+        "url": "https://t.me/astrapress/133236",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "astrapress"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "9dfb428657d79e79c948c13cffce41c996a15b60da3cb15098f59186d7855390"
+    },
+    {
+      "event": {
+        "channel": "operativnoZSU",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:55:06+00:00",
+        "description": "❗️Ворог вдарив «шахедом» по Основʼянському району Харкова. Постраждали дві людини, — Терехов \n\nUpd: 5 постраждалих. Пошкоджено адмінбудівлю, — ОВА \n\nUpd2: кількість постраждалих зросла до 7.\n\n🫡https:/",
+        "event_type": "Military Strike",
+        "id": 2,
+        "lat": 49.98177,
+        "lng": 36.25475,
+        "location": "Харков",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "operativnoZSU",
+            "date": "2026-12-07T07:55:06+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/operativnoZSU/227899"
+          }
+        ],
+        "url": "https://t.me/operativnoZSU/227899",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "5f73ea4722016a5205b7376efaf7411276a1290aa9b8b1b81731acb1a94c169a"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:55:01+00:00",
+        "description": "13-летняя девочка пострадала в результате российских атак в Черниговской области, — ОВА\n\n«Враг атаковал Корюковку. В городе прозвучало несколько взрывов. Удары пришлись по предприятию и транспортной и",
+        "event_type": "Military Strike",
+        "id": 21,
+        "lat": 51.4982,
+        "lng": 31.2893,
+        "location": "Чернигов",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-07T07:55:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/133232"
+          }
+        ],
+        "url": "https://t.me/astrapress/133232",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "682208c6ccb5d6a42968ccc877cd1bd62a24744d446c8ec6a6f6f7ca7ff35ab0"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:30:04Z",
+        "description": "Влучання у Харкові 7 грудня: відомо про удар по Основ'янському району",
+        "event_type": "Military Strike",
+        "id": "rss-49ac0a7121e699bca2-7ef15f",
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-12-07T07:30:04Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/kharkiv/1462104-vlucanna-u-harkovi-7-grudna-vidomo-pro-udar-po-osnovanskomu-rajonu/"
+          }
+        ],
+        "url": "https://suspilne.media/kharkiv/1462104-vlucanna-u-harkovi-7-grudna-vidomo-pro-udar-po-osnovanskomu-rajonu/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "8ec8d1e03214625af2665844281d23b0b0587561b9b71b34fa330edbac280bc5"
+    },
+    {
+      "event": {
+        "channel": "operativnoZSU",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:28:11+00:00",
+        "description": "❗️В Києві оголошено повітряну тривогу через загрозу БПЛА \n\n🫡https://t.me/operativnoZSU/",
+        "event_type": "Air Raid Alert",
+        "id": 1,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "operativnoZSU",
+            "date": "2026-12-07T07:28:11+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/operativnoZSU/227897"
+          }
+        ],
+        "url": "https://t.me/operativnoZSU/227897",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "84b8c06ae960a9ee4115746296759b1789a2751a194fa099efb46dedfeadb2d2"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:26:01+00:00",
+        "description": "‼️🇺🇦🇷🇺 Зеленский пригрозил российским кораблям ударами в нейтральных водах, несмотря на предупреждения Европы\n\n▪️ Зеленский в интервью британской The Telegraph заявил о готовности Украины продолжать а",
+        "event_type": "Political Development",
+        "id": 38,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-07T07:26:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/128694"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/128694",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "43ee55ee03169e700b70fd9373a4f013c2b49735516328a9c05aaa799b1cb605"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:06:01+00:00",
+        "description": "🇷🇺💥🇺🇦Россия готовит волны ударов по энергетике Киева и мостам через Днепр\n\n▪️В течение следующих нескольких суток Россия планирует нанесение ударов реактивными БПЛА по ТЭЦ-4 и ТЭЦ-5 в Киеве, подстанци",
+        "event_type": "Military Strike",
+        "id": 36,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-07T07:06:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/128693"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/128693",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "fd200df715334c27bf2ced26510eb83963ab8856635ed39e8869c67582c4ff6e"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:06:01+00:00",
+        "description": "🇷🇺💥🇺🇦Россия готовит волны ударов по энергетике Киева и мостам через Днепр\n\n▪️В течение следующих нескольких суток Россия планирует нанесение ударов реактивными БПЛА по ТЭЦ-4 и ТЭЦ-5 в Киеве, подстанци",
+        "event_type": "Military Strike",
+        "id": 37,
+        "lat": 48.4647,
+        "lng": 35.0462,
+        "location": "Днепр",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-07T07:06:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/128693"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/128693",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "2bc211665918703a0867476e44884d79e31d8785167810580bee862db39d68df"
+    },
+    {
+      "event": {
+        "channel": "lost_armour",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:01:05+00:00",
+        "description": "Сводка ударов по объектам за 03.12.2026 — 06.12.2026\n\nЭнергетика\n• Удары \"Геранями\" по ТЭЦ-6 в Киеве\n 50.53, 30.66\n• Удар по Криворожской ТЭС в Зеленодольске Днепропетровской области\n 47.54, 33.66\n• У",
+        "event_type": "Military Strike",
+        "id": 30,
+        "lat": 51.4982,
+        "lng": 31.2893,
+        "location": "Чернигов",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "lost_armour",
+            "date": "2026-12-07T07:01:05+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/lost_armour/12555"
+          }
+        ],
+        "url": "https://t.me/lost_armour/12555",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "6b42be08ed3ca2eba1dc88a3bba3355a4293d54ed19b3146e6d43b15e089cc26"
+    },
+    {
+      "event": {
+        "channel": "lost_armour",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:01:05+00:00",
+        "description": "Сводка ударов по объектам за 03.12.2026 — 06.12.2026\n\nЭнергетика\n• Удары \"Геранями\" по ТЭЦ-6 в Киеве\n 50.53, 30.66\n• Удар по Криворожской ТЭС в Зеленодольске Днепропетровской области\n 47.54, 33.66\n• У",
+        "event_type": "Military Strike",
+        "id": 28,
+        "lat": 49.7962,
+        "lng": 30.1117,
+        "location": "Белая Церковь",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "lost_armour",
+            "date": "2026-12-07T07:01:05+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/lost_armour/12555"
+          }
+        ],
+        "url": "https://t.me/lost_armour/12555",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "95ee506e1848c66e2d56f7a2bde9bec1f4b4b55a97b5ce3a67584f87039d8b41"
+    },
+    {
+      "event": {
+        "channel": "lost_armour",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T07:01:05+00:00",
+        "description": "Сводка ударов по объектам за 03.12.2026 — 06.12.2026\n\nЭнергетика\n• Удары \"Геранями\" по ТЭЦ-6 в Киеве\n 50.53, 30.66\n• Удар по Криворожской ТЭС в Зеленодольске Днепропетровской области\n 47.54, 33.66\n• У",
+        "event_type": "Military Strike",
+        "id": 29,
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "lost_armour",
+            "date": "2026-12-07T07:01:05+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/lost_armour/12555"
+          }
+        ],
+        "url": "https://t.me/lost_armour/12555",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "98fda91b9f04f49ab5c4514cb20eca5b60fa022923922f00cbe6178066d94f57"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor,dva_majors",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T06:25:46+00:00",
+        "description": "🇺🇸🖕🇺🇦Советник Трампа осадил Зеленского в ответ на нытьё о том, что Украину не позвали на саммит «большой двадцатки»\n\n▪️Киев не приглашён, потому что Украина вообще в ней даже не состоит, а Россия — од",
+        "event_type": "Political Development",
+        "id": 35,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 2,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-07T06:25:46+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/128691"
+          },
+          {
+            "channel": "dva_majors",
+            "date": "2026-12-07T06:58:50+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/dva_majors/103088"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/128691",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "dva_majors",
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "503358b56745edf9846cb84bfb9419bc79cf68420266b87686c0f9bd96b68469"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T05:46:25+00:00",
+        "description": "‼️🇺🇦🏴‍☠ Россия готовит масштабный блэкаут: под мощной атакой подстанция, передаюшая энергию с Ровенской АЭС в Киев.\n\n▪️Россия готовит Киеву масштабные отключения электроэнергии: целый день под атакой ",
+        "event_type": "Military Operation",
+        "id": 34,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-07T05:46:25+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/128689"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/128689",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "f78369aea3eb1810ca12b38ee3ab60a1184b44203b0113f6f5b199cad8bf5dfb"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-07T05:38:01+00:00",
+        "description": "У Трампа подогнали причину, почему Путина пригласили на саммит G20, а Зеленского – нет\n\nСоветник президента США Алекс Брюзевиц заявил, что все дело в статусе Украины и России в G20.\n\n\"Украину не пригл",
+        "event_type": "Political Development",
+        "id": 9,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-07T05:38:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/209119"
+          }
+        ],
+        "url": "https://t.me/uniannet/209119",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "dva_majors",
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "495e83a901f10b9663af12859dc17d5bf5c2f5de765412a5fd36e3733fa73a5e"
     },
     {
       "event": {
@@ -135,9 +956,9 @@
         "coordinate_precision": "settlement_center",
         "country": "RU",
         "date": "2026-12-06T21:48:21+00:00",
-        "description": "Момент атаки на Бєлгород.\n\n\n  \nНа місцях вибухів спалахнули пожежі.\n1🔥2.7K👍257❤12260🎉59👀18🤡13😁10🗿7🙈3🙉3\n  \n  \n    63.1K views21:48",
+        "description": "Момент атаки на Бєлгород.\n\n\n  \nНа місцях вибухів спалахнули пожежі.\n1🔥4.65K👍440❤222100🎉94🤡37👀29😁22🗿7🙈5🙉4\n  \n  \n    132K views21:48",
         "event_type": "Military Strike",
-        "id": 8,
+        "id": 19,
         "lat": 50.60343,
         "lng": 36.58091,
         "location": "Бєлгород",
@@ -156,7 +977,7 @@
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "2618394af3f0bd15e57bba9234a29237977e0ca5f2dc5992c371a72594827583"
+      "fingerprint": "a022670c8bd7bd4850d0c62f60ae607302f73904aab4b3bec6fa4a8d92a49a59"
     },
     {
       "event": {
@@ -165,9 +986,9 @@
         "coordinate_precision": "settlement_center",
         "country": "RU",
         "date": "2026-12-06T21:29:29+00:00",
-        "description": "Белгород .. прилет в сарай\n🔥662🤔64🤷‍♂56👏27🤡26❤22🎉15🤮13🥴13💩6💘4\n  \n  \n    42.9K views21:29",
+        "description": "Белгород .. прилет в сарай\n1🔥1.03K🤔100🤷‍♂70🤡39❤30👏30🎉22🥴15🤮14💩11💘5\n  \n  \n    97K views21:29",
         "event_type": "Military Strike",
-        "id": 9,
+        "id": 20,
         "lat": 50.5952,
         "lng": 36.5873,
         "location": "Белгород",
@@ -186,7 +1007,7 @@
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "b483ec23e80e903e210c293268b7b2c6f1a0c99b4b8ebff4507ceb27fb5967bd"
+      "fingerprint": "3025a7d9aa26461ee41e9f0cb18c6f61ffc8ba59e5d072983eaefb83de2782be"
     }
   ],
   "events_removed": [
@@ -372,8 +1193,349 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "37dc93b574650699684985a3007cd3f48a9aff2623765412f83b66f64346c435"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-06T21:26:33+00:00",
+        "description": "БПЛА атаковали девять населенных пунктов Белгородской области. Пострадала женщина, — власти\n\nПо данным Оперштаба Белгородской области, в селе Старовщина Шебекинского округа в результате атаки дрона на",
+        "event_type": "Military Strike",
+        "id": 10,
+        "lat": 50.5952,
+        "lng": 36.5873,
+        "location": "Белгород",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-06T21:26:33+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/133205"
+          }
+        ],
+        "url": "https://t.me/astrapress/133205",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "2f938100a2a059f9e809d6ba4768888bf32dfdc20421ecd6c30eb7ba657dfb62"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-06T20:33:38+00:00",
+        "description": "‼️🇷🇺🇺🇦 Новый удар по Киеву: удар нанесен по объекту инфраструктуры \n\n▪️ В Деснянском районе Киева зафиксирован прилет по инфраструктурному объекту. Удар подтвердил Кличко.\n⚠️Подписаться на RV: MAX | t",
+        "event_type": "Military Strike",
+        "id": 20,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-06T20:33:38+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/128678"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/128678",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "965461aa814a622eeb6ce21706561028cea14a32d23b3e2ff5ea3950fcf98594"
+    },
+    {
+      "event": {
+        "channel": "boris_rozhin",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-06T20:03:42+00:00",
+        "description": "1.Результат удара реактивной Герани по бензовозу на трассе М-11 «Днепр-Николаев», в районе н.п. Казанка, Николаевская.\n\n2. Уничтоженный ланцетом бензовоз в Запорожье\n\n@divannyevoini",
+        "event_type": "Military Strike",
+        "id": 16,
+        "lat": 46.975,
+        "lng": 31.9946,
+        "location": "Николаев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "boris_rozhin",
+            "date": "2026-12-06T20:03:42+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/boris_rozhin/236036"
+          }
+        ],
+        "url": "https://t.me/boris_rozhin/236036",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "7f0387441d80af92bd92f18e4a088d324ff1ee2407e9c8006953fba575cafab0"
+    },
+    {
+      "event": {
+        "channel": "boris_rozhin",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-06T20:03:42+00:00",
+        "description": "1.Результат удара реактивной Герани по бензовозу на трассе М-11 «Днепр-Николаев», в районе н.п. Казанка, Николаевская.\n\n2. Уничтоженный ланцетом бензовоз в Запорожье\n\n@divannyevoini",
+        "event_type": "Military Strike",
+        "id": 17,
+        "lat": 48.4647,
+        "lng": 35.0462,
+        "location": "Днепр",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "boris_rozhin",
+            "date": "2026-12-06T20:03:42+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/boris_rozhin/236036"
+          }
+        ],
+        "url": "https://t.me/boris_rozhin/236036",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "0cd23f49399745d6094aeb859a67401613071c439280e7717cc81865f16f456a"
+    },
+    {
+      "event": {
+        "channel": "ukrpravda_news",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-06T15:09:46+00:00",
+        "description": "💬 Речник Кремля Пєсков заявив, що псевдостенограма вигаданої телефонної розмови президента Франції та прем’єра Британії засвідчила наявність планів щодо підготовки до ядерної війни з Росією та відторг",
+        "event_type": "Political Development",
+        "id": 1,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "ukrpravda_news",
+            "date": "2026-12-06T15:09:46+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/ukrpravda_news/87658"
+          }
+        ],
+        "url": "https://t.me/ukrpravda_news/87658",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "f5c7c7f324e10b676b8438b36c7b9f4c26998a4904870da627d9fc5f8c3fa6a4"
+    },
+    {
+      "event": {
+        "channel": "readovkanews",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-06T11:20:54+00:00",
+        "description": "В главном россияне едины — Путин\n\nПо всем фундаментальным ценностям в российском обществе сложился консенсус, и в этом заключается народная сплочённость, заявил Владимир Путин на съезде партии «Единая",
+        "event_type": "Political Development",
+        "id": 13,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 2,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "readovkanews",
+            "date": "2026-12-06T11:20:54+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/readovkanews/117545"
+          },
+          {
+            "channel": "readovkanews",
+            "date": "2026-12-06T11:47:18+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/readovkanews/117546"
+          }
+        ],
+        "url": "https://t.me/readovkanews/117545",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "2b9ed34ce808397eadfa5f722200f34fdc91f2998879b6e1dd9090f6d5ed63a6"
+    },
+    {
+      "event": {
+        "channel": "rss_ukrpravda",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-11-30T08:34:00Z",
+        "description": "Бійці \"Скелі\" звільнили від росіян Філію у Дніпропетровській області – корпус \"Азов\"",
+        "event_type": "Military Operation",
+        "id": "rss-dd9bcd5b266fe5ec81-9ad345",
+        "lat": 48.4647,
+        "lng": 35.0462,
+        "location": "Днепр",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_ukrpravda",
+            "date": "2026-11-30T08:34:00Z",
+            "publisher": "Українська правда",
+            "source_type": "rss",
+            "url": "https://www.pravda.com.ua/news/2026/11/30/8065295/"
+          }
+        ],
+        "url": "https://www.pravda.com.ua/news/2026/11/30/8065295/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "b84addcf192b82d527562fc4b12713ec2eae2e54b99786fd859a504972eaa631"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-11-30T05:41:57Z",
+        "description": "Понад 20 ударів БпЛА: російська армія атакувала Дніпро та три райони області",
+        "event_type": "Military Strike",
+        "id": "rss-d70f4a50290d97c2cc-9ad345",
+        "lat": 48.4647,
+        "lng": 35.0462,
+        "location": "Днепр",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-11-30T05:41:57Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/dnipro/1459116-ponad-20-udariv-bpla-rosijska-armia-atakuvala-dnipro-ta-tri-rajoni-oblasti/"
+          }
+        ],
+        "url": "https://suspilne.media/dnipro/1459116-ponad-20-udariv-bpla-rosijska-armia-atakuvala-dnipro-ta-tri-rajoni-oblasti/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "404460b40b4f37a736d994e8519370f959d36f36b777fe3350edfcef86395d18"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-11-30T05:41:57Z",
+        "description": "Понад 20 ударів БпЛА: російська армія атакувала Дніпро та три райони області",
+        "event_type": "Military Strike",
+        "id": "rss-d70f4a50290d97c2cc-cfdef2",
+        "lat": 48.46664,
+        "lng": 35.04066,
+        "location": "Дніпро",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-11-30T05:41:57Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/dnipro/1459116-ponad-20-udariv-bpla-rosijska-armia-atakuvala-dnipro-ta-tri-rajoni-oblasti/"
+          }
+        ],
+        "url": "https://suspilne.media/dnipro/1459116-ponad-20-udariv-bpla-rosijska-armia-atakuvala-dnipro-ta-tri-rajoni-oblasti/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "260477c2ea9d56ab13895df79433730ecadeb60420c8b916239be59ebe7cd8ce"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-11-30T05:31:34Z",
+        "description": "Російські обстріли Запоріжжя та області 30 листопада: є поранені",
+        "event_type": "Military Strike",
+        "id": "rss-61ab937e2a5bff8619-fe13d6",
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-11-30T05:31:34Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/zaporizhzhia/1459109-rosijski-obstrili-zaporizza-ta-oblasti-30-listopada-e-zagibla-ta-poraneni/"
+          }
+        ],
+        "url": "https://suspilne.media/zaporizhzhia/1459109-rosijski-obstrili-zaporizza-ta-oblasti-30-listopada-e-zagibla-ta-poraneni/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "ca9951a2d5d6345a9ff1b2646ab289a75cf27ba54dda4d5dad29dcaebf40a5a1"
+    },
+    {
+      "event": {
+        "channel": "rss_kyivindependent",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-11-30T05:10:56Z",
+        "description": "10 injured in Russian attack on Zaporizhzhia",
+        "event_type": "Military Offensive",
+        "id": "rss-97dbdc2301b1d6eee2-fe13d6",
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_kyivindependent",
+            "date": "2026-11-30T05:10:56Z",
+            "publisher": "The Kyiv Independent",
+            "source_type": "rss",
+            "url": "https://kyivindependent.com/10-injured-in-russian-attack-on-zaporizhzhia/"
+          }
+        ],
+        "url": "https://kyivindependent.com/10-injured-in-russian-attack-on-zaporizhzhia/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "73132552018ff9387e2824f2b97bb6156a7280e303d57f9b880bdcfaaaf32f18"
     }
   ],
-  "generated_at": "2026-12-07T02:53:36Z",
+  "generated_at": "2026-12-07T10:24:23Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }
