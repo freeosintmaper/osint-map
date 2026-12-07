@@ -1,68 +1,107 @@
 {
   "analytical_hypotheses": [],
   "analytical_hypotheses_note": "Автоматические предположения о причинах событий, контроле территории или намерениях сторон не формируются из одной статистики публикаций. Для них нужны отдельная доказательная база и человеческая проверка.",
-  "analytical_signals": [],
+  "analytical_signals": [
+    {
+      "classification": "analytical_signal",
+      "current_period": 14,
+      "delta": 9,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 5,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    }
+  ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-06T17:07:12+00:00",
-      "description": "🇺🇦Васильковка Днепропетровская область -  горит зерновоз, а также Запорожье, уже - бензовоз.  кадры нашел Диван\n\nОба сегодня днём уничтожили \"Ланцетами\"\n\nДва майора",
+      "country": "RU",
+      "date": "2026-12-07T00:02:26+00:00",
+      "description": "‼️🇷🇺🏴‍☠Враг атаковал Белгород\n\n▪️Враг направил большое количество дронов на город.\n▪️Силами ПВО сбито много БПЛА. В городе пожары в частном секторе, сообщают наши и вражеские ресурсы.\n⚠️Подписаться на",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Белгород",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "astrapress",
-        "dva_majors"
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-06T23:10:25+00:00",
+      "description": "Белгородская область под атакой БПЛА, в городе Строитель горит частный дом, — OSINT-анализ ASTRA\n\nОколо полуночи местные тг-каналы сообщили, что в Белгородском округе прозвучало не менее 10 взрывов, а",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Белгород",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
       ],
       "status": "requires_human_review"
     }
   ],
   "corroborated_event_count": 2,
   "country_counts": {
-    "RU": 5,
-    "UA": 11
+    "RU": 8,
+    "UA": 9
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 16,
+  "event_count": 17,
   "event_type_counts": {
     "Military Operation": 1,
-    "Military Strike": 13,
+    "Military Strike": 14,
     "Political Development": 2
   },
   "evidence_breakdown": {
     "cross_source_consistent_count": 2,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 14,
+    "not_independently_corroborated_count": 15,
     "rss_reports_not_independently_corroborated_count": 1
   },
-  "generated_at": "2026-12-06T21:31:55Z",
+  "generated_at": "2026-12-07T02:53:36Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 11,
-  "not_verified_event_count": 14,
+  "new_since_previous_snapshot": 6,
+  "not_verified_event_count": 15,
   "period": "last_24_hours",
-  "publication_activity_signals": [],
+  "publication_activity_signals": [
+    {
+      "classification": "analytical_signal",
+      "current_period": 14,
+      "delta": 9,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 5,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    }
+  ],
   "source_type_counts": {
     "rss": 1,
-    "telegram": 15
+    "telegram": 16
   },
   "top_locations": [
     {
-      "country": "UA",
-      "events": 3,
-      "location": "Запорожье"
-    },
-    {
       "country": "RU",
-      "events": 2,
+      "events": 4,
       "location": "Белгород"
     },
     {
       "country": "UA",
       "events": 2,
-      "location": "Николаев"
+      "location": "Харьков"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Бєлгород"
     },
     {
       "country": "RU",
@@ -70,9 +109,9 @@
       "location": "Москва"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 1,
-      "location": "Бєлгород"
+      "location": "Славянск"
     },
     {
       "country": "UA",
@@ -82,26 +121,26 @@
     {
       "country": "UA",
       "events": 1,
-      "location": "Днепр"
+      "location": "Николаев"
     },
     {
       "country": "UA",
       "events": 1,
-      "location": "Васильковка"
+      "location": "Днепр"
     }
   ],
   "top_sources": {
     "BBC News Україна": 1,
     "RVvoenkor": 2,
-    "astrapress": 2,
+    "astrapress": 3,
     "boris_rozhin": 3,
-    "dva_majors": 3,
-    "exilenova_plus": 1,
+    "dva_majors": 2,
+    "exilenova_plus": 2,
     "lost_armour": 1,
     "readovkanews": 2,
     "supernova_plus": 1,
     "ukrpravda_news": 1
   },
-  "window_end": "2026-12-06T21:31:55Z",
-  "window_start": "2026-12-05T21:31:55Z"
+  "window_end": "2026-12-07T02:53:36Z",
+  "window_start": "2026-12-06T02:53:36Z"
 }

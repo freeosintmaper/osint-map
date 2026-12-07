@@ -4,74 +4,89 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 39,
-      "delta": 36,
+      "current_period": 40,
+      "delta": 38,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-06T17:07:12+00:00",
-      "description": "🇺🇦Васильковка Днепропетровская область -  горит зерновоз, а также Запорожье, уже - бензовоз.  кадры нашел Диван\n\nОба сегодня днём уничтожили \"Ланцетами\"\n\nДва майора",
+      "country": "RU",
+      "date": "2026-12-07T00:02:26+00:00",
+      "description": "‼️🇷🇺🏴‍☠Враг атаковал Белгород\n\n▪️Враг направил большое количество дронов на город.\n▪️Силами ПВО сбито много БПЛА. В городе пожары в частном секторе, сообщают наши и вражеские ресурсы.\n⚠️Подписаться на",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Белгород",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "astrapress",
-        "dva_majors"
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-06T23:10:25+00:00",
+      "description": "Белгородская область под атакой БПЛА, в городе Строитель горит частный дом, — OSINT-анализ ASTRA\n\nОколо полуночи местные тг-каналы сообщили, что в Белгородском округе прозвучало не менее 10 взрывов, а",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Белгород",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
       ],
       "status": "requires_human_review"
     }
   ],
   "corroborated_event_count": 2,
   "country_counts": {
-    "RU": 9,
-    "UA": 40
+    "RU": 12,
+    "UA": 38
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 49,
+  "event_count": 50,
   "event_type_counts": {
     "Military Offensive": 3,
     "Military Operation": 3,
-    "Military Strike": 39,
+    "Military Strike": 40,
     "Political Development": 4
   },
   "evidence_breakdown": {
     "cross_source_consistent_count": 2,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 47,
+    "not_independently_corroborated_count": 48,
     "rss_reports_not_independently_corroborated_count": 31
   },
-  "generated_at": "2026-12-06T21:31:55Z",
+  "generated_at": "2026-12-07T02:53:36Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 11,
-  "not_verified_event_count": 47,
+  "new_since_previous_snapshot": 6,
+  "not_verified_event_count": 48,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 39,
-      "delta": 36,
+      "current_period": 40,
+      "delta": 38,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
     "rss": 31,
-    "telegram": 18
+    "telegram": 19
   },
   "top_locations": [
     {
@@ -81,8 +96,18 @@
     },
     {
       "country": "UA",
-      "events": 8,
+      "events": 6,
       "location": "Запорожье"
+    },
+    {
+      "country": "UA",
+      "events": 5,
+      "location": "Харьков"
+    },
+    {
+      "country": "RU",
+      "events": 4,
+      "location": "Белгород"
     },
     {
       "country": "RU",
@@ -91,44 +116,34 @@
     },
     {
       "country": "UA",
-      "events": 4,
-      "location": "Харьков"
-    },
-    {
-      "country": "UA",
-      "events": 3,
-      "location": "Николаев"
-    },
-    {
-      "country": "UA",
       "events": 3,
       "location": "Днепр"
     },
     {
-      "country": "RU",
-      "events": 2,
-      "location": "Белгород"
-    },
-    {
       "country": "UA",
       "events": 2,
-      "location": "Канів"
+      "location": "Славянск"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Бєлгород"
     }
   ],
   "top_sources": {
     "BBC News Україна": 2,
     "RVvoenkor": 2,
     "The Kyiv Independent": 4,
-    "astrapress": 2,
+    "astrapress": 3,
     "boris_rozhin": 3,
-    "dva_majors": 3,
+    "dva_majors": 2,
+    "exilenova_plus": 2,
     "informnapalm": 2,
     "readovkanews": 2,
-    "supernova_plus": 1,
     "Суспільне Новини": 14,
     "УНІАН": 3,
     "Українська правда": 8
   },
-  "window_end": "2026-12-06T21:31:55Z",
-  "window_start": "2026-11-29T21:31:55Z"
+  "window_end": "2026-12-07T02:53:36Z",
+  "window_start": "2026-11-30T02:53:36Z"
 }
