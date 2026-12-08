@@ -4,23 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 36,
-      "delta": 34,
+      "current_period": 38,
+      "delta": 32,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 6,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -28,61 +17,29 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-08T02:28:56+00:00",
-      "description": "🇺🇸🖕🇺🇦Трамп: Я никогда не думал о том, чтобы пригласить Зеленского на саммит G20 в Майами\n\n▪️Трамп добавил, что пригласит Зеленского на саммит G20 в Майами, только если тот положит конец украинскому ко",
-      "event_type": "Political Development",
+      "date": "2026-12-08T11:13:24+00:00",
+      "description": "Внаслідок ворожої атаки на околицях Вінниці знищено вантажний автомобіль і два причепи, — ОВА   Також пошкоджено 22 вантажні автомобілі, 5 легкових автомобілів і три господарські споруди.  https://t.m",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Винница",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "astrapress"
+        "operativnoZSU",
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-08T01:46:45+00:00",
-      "description": "Трамп заявил, что пригласит Зеленского на саммит G20, если он «закончит эту войну»\n\nНа церемонии вручения наград Kennedy Center Honors журналисты напомнили президенту США, что госсекретарь Марко Рубио",
-      "event_type": "Political Development",
+      "date": "2026-12-08T10:19:01+00:00",
+      "description": "Внаслідок російської атаки на околицях Вінниці постраждала 21-річна дівчина, пошкоджено транспортні засоби\n\n📰 підписатися",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Винница",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "astrapress"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-07T20:34:21+00:00",
-      "description": "🇺🇦🇬🇧Зеленський провів зустріч з міністром закордонних справ Великої Британії Едом Мілібендом\n\nСторони обговорили кроки, які можуть підштовхнути росію до миру, зокрема, продовження санкційного тиску та",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "operativnoZSU"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-07T19:27:22+00:00",
-      "description": "‼️🇺🇦🇺🇸 Трамп — не мой друг, у меня вообще в политике друзей нет, — неожиданно заявил Зеленский\n\n➖\"Я очень осторожно отношусь к тому, кого называть друзьями. Друг - это моя жена, она 100% на моей сторо",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
         "operativnoZSU",
         "ukrpravda_news"
       ],
@@ -90,129 +47,181 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-07T18:34:16+00:00",
-      "description": "В Лондоні Зеленський зустрівся з екс-міністром оборони та Канцлером скарбниці Великої Британії Джоном Гілі, а також лідерами страхового ринку, зокрема Lloyd’s\n \nПід час зустрічі лідери страхового ринк",
+      "date": "2026-12-08T10:06:42+00:00",
+      "description": "😔 Чернигов полностью остался без света в результате российской атаки на объект энергетической инфраструктуры, - \"Черниговоблэнерго\"\n\nВсего в трёх районах Черниговской области обесточены около 285 тыся",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Чернигов",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "dnepr_typical",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-08T09:49:50+00:00",
+      "description": "Правоохоронці затримали двох підозрюваних — молодиків 17 та 18 років — у замовному вбивстві військовослужбовця у Житомирі. Попередньо, вони діяли на замовлення спецслужб Росії.\n\nЗа даними слідства, чо",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Житомир",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-08T08:24:42+00:00",
+      "description": "росіяни планують залучити ще 50 тисяч північнокорейських військових і не факт, що після навчання вони воюватимуть проти України, — Зеленський закликав світ зняти рожеві окуляри та перестати боятися аб",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Житомир",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-08T07:24:30+00:00",
+      "description": "Внаслідок ворожої атаки на околицях Вінниці знищено вантажний автомобіль і два причепи, — ОВА \n\nТакож пошкоджено 22 вантажні автомобілі, 5 легкових автомобілів і три господарські споруди.\n\nhttps://t.m",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Винница",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
         "operativnoZSU",
         "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-08T05:36:44+00:00",
+      "description": "Дніпропетровщина\n8 грудня\n7:30\n\nМайже 10 разів ворог атакував територію області. Обійшлося без постраждалих.\n\n▪️Кам’янський район. Противник атакував транспортну інфраструктуру у П’ятихатській громаді",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Чернигов",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "dnepr_typical",
+        "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 6,
+  "corroborated_event_count": 7,
   "country_counts": {
-    "RU": 7,
-    "UA": 43
+    "BE": 1,
+    "RU": 8,
+    "UA": 42
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 50,
+  "event_count": 51,
   "event_type_counts": {
     "Military Offensive": 2,
-    "Military Operation": 4,
-    "Military Strike": 36,
-    "Political Development": 8
+    "Military Operation": 5,
+    "Military Strike": 38,
+    "Political Development": 6
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 6,
+    "cross_source_consistent_count": 7,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
     "not_independently_corroborated_count": 44,
-    "rss_reports_not_independently_corroborated_count": 30
+    "rss_reports_not_independently_corroborated_count": 29
   },
-  "generated_at": "2026-12-08T02:31:00Z",
+  "generated_at": "2026-12-08T13:39:21Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 17,
+  "new_since_previous_snapshot": 21,
   "not_verified_event_count": 44,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 36,
-      "delta": 34,
+      "current_period": 38,
+      "delta": 32,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 6,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 30,
-    "telegram": 20
+    "rss": 29,
+    "telegram": 22
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 13,
+      "events": 7,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 6,
+      "events": 5,
       "location": "Харьков"
     },
     {
       "country": "UA",
-      "events": 5,
+      "events": 4,
       "location": "Запорожье"
     },
     {
       "country": "UA",
+      "events": 4,
+      "location": "Житомир"
+    },
+    {
+      "country": "UA",
       "events": 3,
-      "location": "Полтава"
+      "location": "Винница"
     },
     {
       "country": "RU",
-      "events": 2,
+      "events": 3,
       "location": "Москва"
     },
     {
+      "country": "UA",
+      "events": 2,
+      "location": "Чернигов"
+    },
+    {
       "country": "RU",
       "events": 2,
-      "location": "Бєлгород"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Канів"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Кременчук"
+      "location": "Туапсе"
     }
   ],
   "top_sources": {
     "BBC News Україна": 2,
-    "RVvoenkor": 4,
+    "RVvoenkor": 3,
     "The Kyiv Independent": 3,
-    "astrapress": 3,
-    "exilenova_plus": 2,
-    "informnapalm": 2,
-    "lost_armour": 4,
-    "operativnoZSU": 2,
-    "ukrpravda_news": 2,
-    "Суспільне Новини": 15,
+    "astrapress": 2,
+    "boris_rozhin": 3,
+    "operativnoZSU": 4,
+    "supernova_plus": 2,
+    "ukrpravda_news": 3,
+    "uniannet": 2,
+    "Суспільне Новини": 14,
     "УНІАН": 3,
     "Українська правда": 7
   },
-  "window_end": "2026-12-08T02:31:00Z",
-  "window_start": "2026-12-01T02:31:00Z"
+  "window_end": "2026-12-08T13:39:21Z",
+  "window_start": "2026-12-01T13:39:21Z"
 }
