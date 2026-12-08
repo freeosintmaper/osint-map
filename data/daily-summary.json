@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 13,
-      "delta": 8,
+      "current_period": 10,
+      "delta": 6,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 5,
+      "previous_period": 4,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,140 +17,133 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-07T12:08:37+00:00",
-      "description": "Россия сейчас находится в самом слабом положении на поле боя за последние годы, а мы перехватываем инициативу, — Зеленский\n\nВо время выступления на Пятом парламентском саммите Крымской платформы в Вел",
+      "date": "2026-12-08T02:28:56+00:00",
+      "description": "🇺🇸🖕🇺🇦Трамп: Я никогда не думал о том, чтобы пригласить Зеленского на саммит G20 в Майами\n\n▪️Трамп добавил, что пригласит Зеленского на саммит G20 в Майами, только если тот положит конец украинскому ко",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "ukrpravda_news",
-        "uniannet"
+        "RVvoenkor",
+        "astrapress"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-07T11:53:01+00:00",
-      "description": "🇬🇧🇫🇷 Зеленський у виступі на п'ятому парламентському саміті Міжнародної кримської платформи у Британії заявив, що росіяни поширюють абсурдні фейки для того, щоб виштовхнути Британію і Францію з диплом",
+      "date": "2026-12-08T01:46:45+00:00",
+      "description": "Трамп заявил, что пригласит Зеленского на саммит G20, если он «закончит эту войну»\n\nНа церемонии вручения наград Kennedy Center Honors журналисты напомнили президенту США, что госсекретарь Марко Рубио",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "dva_majors",
-        "ukrpravda_news",
-        "uniannet"
+        "RVvoenkor",
+        "astrapress"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-07T11:29:38+00:00",
-      "description": "🗣️У Кремлі заявили, що вважають передчасним стверджувати, що процес переговорів між США, Україною та РФ зупинився, але зазначили, що домовленостей щодо чергового раунду переговорів до Нового року нема",
+      "country": "UA",
+      "date": "2026-12-07T20:34:21+00:00",
+      "description": "🇺🇦🇬🇧Зеленський провів зустріч з міністром закордонних справ Великої Британії Едом Мілібендом\n\nСторони обговорили кроки, які можуть підштовхнути росію до миру, зокрема, продовження санкційного тиску та",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-07T19:27:22+00:00",
+      "description": "‼️🇺🇦🇺🇸 Трамп — не мой друг, у меня вообще в политике друзей нет, — неожиданно заявил Зеленский\n\n➖\"Я очень осторожно отношусь к тому, кого называть друзьями. Друг - это моя жена, она 100% на моей сторо",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
       "sources": [
         "RVvoenkor",
         "astrapress",
+        "operativnoZSU",
         "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-07T07:01:05+00:00",
-      "description": "Сводка ударов по объектам за 03.12.2026 — 06.12.2026\n\nЭнергетика\n• Удары \"Геранями\" по ТЭЦ-6 в Киеве\n 50.53, 30.66\n• Удар по Криворожской ТЭС в Зеленодольске Днепропетровской области\n 47.54, 33.66\n• У",
-      "event_type": "Military Strike",
+      "date": "2026-12-07T18:34:16+00:00",
+      "description": "В Лондоні Зеленський зустрівся з екс-міністром оборони та Канцлером скарбниці Великої Британії Джоном Гілі, а також лідерами страхового ринку, зокрема Lloyd’s\n \nПід час зустрічі лідери страхового ринк",
+      "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "lost_armour"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-07T06:58:50+00:00",
-      "description": "Зеленский хотел бы распространить на Украину британский «ядерный зонтик», - интервью The Telegraph.\n\nДва майора\n🤬502😁118👍64👎21❤18🔥11🫡6\n  \n  \n    49.7K viewsedited  06:58",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "dva_majors",
-        "ukrpravda_news",
-        "uniannet"
+        "operativnoZSU",
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 9,
+  "corroborated_event_count": 6,
   "country_counts": {
-    "RU": 5,
-    "UA": 19
+    "RU": 2,
+    "UA": 18
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 24,
+  "event_count": 20,
   "event_type_counts": {
-    "Air Raid Alert": 1,
     "Military Operation": 3,
-    "Military Strike": 13,
+    "Military Strike": 10,
     "Political Development": 7
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 9,
+    "cross_source_consistent_count": 6,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 15,
-    "rss_reports_not_independently_corroborated_count": 2
+    "not_independently_corroborated_count": 14,
+    "rss_reports_not_independently_corroborated_count": 4
   },
-  "generated_at": "2026-12-07T12:28:06Z",
+  "generated_at": "2026-12-08T02:31:00Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 10,
-  "not_verified_event_count": 15,
+  "new_since_previous_snapshot": 16,
+  "not_verified_event_count": 14,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 13,
-      "delta": 8,
+      "current_period": 10,
+      "delta": 6,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 5,
+      "previous_period": 4,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 2,
-    "telegram": 22
+    "rss": 4,
+    "telegram": 16
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 10,
+      "events": 6,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 4,
+      "events": 3,
       "location": "Харьков"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Белгород"
     },
     {
       "country": "UA",
@@ -159,8 +152,18 @@
     },
     {
       "country": "RU",
-      "events": 2,
-      "location": "Бєлгород"
+      "events": 1,
+      "location": "Иваново"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Днепр"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Полтава"
     },
     {
       "country": "RU",
@@ -170,26 +173,18 @@
     {
       "country": "UA",
       "events": 1,
-      "location": "Изюм"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Херсон"
+      "location": "Черноморск"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 3,
+    "RVvoenkor": 4,
     "astrapress": 3,
-    "dva_majors": 1,
-    "exilenova_plus": 2,
-    "lost_armour": 2,
-    "operativnoZSU": 4,
-    "supernova_plus": 1,
-    "ukrpravda_news": 4,
-    "uniannet": 5,
-    "Суспільне Новини": 2
+    "bazabazon": 1,
+    "lost_armour": 4,
+    "operativnoZSU": 2,
+    "ukrpravda_news": 2,
+    "Суспільне Новини": 4
   },
-  "window_end": "2026-12-07T12:28:06Z",
-  "window_start": "2026-12-06T12:28:06Z"
+  "window_end": "2026-12-08T02:31:00Z",
+  "window_start": "2026-12-07T02:31:00Z"
 }
