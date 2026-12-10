@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 22,
-      "delta": 18,
+      "current_period": 34,
+      "delta": 25,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 4,
+      "previous_period": 9,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,8 +17,23 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-09T11:47:29+00:00",
-      "description": "Несколько человек погибли и получили ранения в результате воздушной атаки на Таганрог. \n\nПо словам губернатора Ростовской области, повреждены несколько многоквартирных домов и производственно-складски",
+      "date": "2026-12-10T01:52:51+00:00",
+      "description": "8 человек погибли, 78 пострадали в результате массированной ракетной атаки ВСУ в Таганроге, — губернатор  Повреждены фасады и остекление в 4 многоквартирных домах, учебный корпус Таганрогского механич",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Таганрог",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "dva_majors"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-09T23:52:41+00:00",
+      "description": "В Ростове-на-Дону на фоне атаки БПЛА повреждена многоэтажка в ЖК «Движение61», — OSINT-анализ ASTRA\n\nСообщения о том, что поврежден 22-этажный дом в новом жилом комплексе, стали появляться в местных ч",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Таганрог",
@@ -26,253 +41,239 @@
       "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "bazabazon"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-09T11:44:18+00:00",
-      "description": "🔥Тем временем гойда пожаловала на завод «Атлант-Аэро» в Таганроге, где производят дроны  Предварительно, удар пришелся прямо по цеху во время дневной смены. Было около 3-4 ракет.  УНИАН в 🕸Google | 👥 ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Таганрог",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "astrapress",
-        "exilenova_plus",
-        "supernova_plus",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-09T11:40:47+00:00",
-      "description": "Потрібно продовжувати планування і нанесення ударів по Україні, — путін   Також в ході зустрічі з гєрасімовим путінський воєвода заявив, що до Запоріжжя передовим підрозділам окупаційної армії лишилос",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "operativnoZSU"
+        "astrapress"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-09T11:03:01+00:00",
-      "description": "всрф взяли под контроль Одаровку и Блакитное в Запорожской области - герасимов З нетерпінням чекаємо, як русняві z-блогери це прокоментують. 😁\n\n\n  \nвсрф вышли на подступы к Запорожью, до городской чер",
+      "date": "2026-12-09T22:43:24+00:00",
+      "description": "Російська армія завдала удару по торгівельному об’єкту в центрі Чернігова, 33 людей постраждали, з них 7 людей. Ще 7 людей постраждали через інші удари по місту в цей вечір\n\n📰 підписатися",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Чернигов",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 5,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-09T21:33:47+00:00",
+      "description": "В Днепре произошел взрыв на парковке у супермаркета. Погиб мужчина, который взорвал гранату во время конфликта с бывшей женой, — Нацполиция\n\nТакже ранения получили три человека, в том числе бывшая суп",
       "event_type": "Military Operation",
       "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Днепр",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "exilenova_plus"
+        "astrapress",
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-09T10:58:44+00:00",
-      "description": "🔥Тем временем гойда пожаловала на завод «Атлант-Аэро» в Таганроге, где производят дроны\n\nПредварительно, удар пришелся прямо по цеху во время дневной смены. Было около 3-4 ракет.\n\nУНИАН в 🕸Google | 👥 ",
+      "country": "UA",
+      "date": "2026-12-09T21:26:27+00:00",
+      "description": "‼️🇺🇦🔥 Удар по центру Чернигова: поражены объекты инфраструктуры\n\n▪️ В результате удара в том числе разрушено здание торгового центра, сообщили власти.\n⚠️Подписаться на RV: MAX | t.me/RVvoenkor",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Таганрог",
+      "location": "Чернигов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 4,
       "sources": [
+        "RVvoenkor",
         "astrapress",
-        "exilenova_plus",
-        "supernova_plus",
+        "ukrpravda_news",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-09T10:44:59+00:00",
-      "description": "Потрібно продовжувати планування і нанесення ударів по Україні, — путін \n\nТакож в ході зустрічі з гєрасімовим путінський воєвода заявив, що до Запоріжжя передовим підрозділам окупаційної армії лишилос",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-09T20:56:44+00:00",
+      "description": "В Чернигове число пострадавших в результате российского удара увеличилось до 22 человек. Среди них 7 детей, — власти   Четырехлетний ребенок находится в тяжёлом состоянии, добавил Зеленский. Один чело",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Чернигов",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-09T20:12:53+00:00",
+      "description": "❗️Ворог вдарив по ТЦ у Чернігові, — МВА  Одна людина у важкому стані, ще двоє перебувають під завалами. Десять людей людей були врятовані з-під завалів і їхньому життю нічого не загрожує.  Upd: кількі",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Чернигов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-09T19:53:13+00:00",
+      "description": "Сообщается, что русня ударила по детскому саду в Чернигове\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Чернигов",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-09T18:59:15+00:00",
+      "description": "❗️Сьогодні на парковці поблизу супермаркету у Дніпрі пролунав вибух: один чоловік загинув, попередньо, ще троє людей травмовані, — поліція\n\nОбставини інциденту встановлюються.\n\n🫡https://t.me/operativn",
+      "event_type": "Military Operation",
+      "fact_checked": false,
+      "location": "Днепр",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
         "astrapress",
         "operativnoZSU"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "UA",
-      "date": "2026-12-09T09:41:01+00:00",
-      "description": "В Днепропетровской области ударом двух барражирующих боеприпасов \"Ланцет\" уничтожен американский бронетранспортер M1126 \"Stryker\" ВСУ. \nhttps://t.me/lost_armour/12594\n👍315🔥94❤16👏4🥰2\n  \n  \n    29K view",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Днепр",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "boris_rozhin",
-        "lost_armour"
-      ],
-      "status": "requires_human_review"
-    },
-    {
       "country": "RU",
-      "date": "2026-12-09T08:50:01+00:00",
-      "description": "Песков заявил, что журналисты из США не приедут на прямую линию с Путиным из-за риска быть задержанными, а проводящих «антипрезидентсткую линию» блогеров туда не пустят\n\n«Никакой дифференциации не дел",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "operativnoZSU"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-09T08:33:07+00:00",
-      "description": "🇺🇸🇺🇦 Зеленський заявив, що адміністрація Трампа не бажає перемоги Україні у війні, оскільки боїться непередбачуваності програшу Росії.\n\n\"Я думаю, що американська адміністрація вважає це ескалацією. То",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-09T07:19:47+00:00",
-      "description": "В Днепропетровской области ударом двух барражирующих боеприпасов \"Ланцет\" уничтожен американский бронетранспортер M1126 \"Stryker\" ВСУ. \n\n📍Геопривязка\n\nСтатистика \"Ланцетов\": https://lostarmour.info/ta",
+      "date": "2026-12-09T18:29:36+00:00",
+      "description": "Сегодня днем, Ростовская область:\n\n8 человек погибли и 78 обратились за медицинской помощью в результате массированной ракетной атаки на Таганрог \n\nАдминистрацией Таганрога введён режим ЧС в границах ",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Днепр",
+      "location": "Таганрог",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 5,
       "sources": [
-        "boris_rozhin",
-        "lost_armour"
+        "astrapress",
+        "bazabazon",
+        "dva_majors",
+        "ukrpravda_news",
+        "wargonzo"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 11,
+  "corroborated_event_count": 18,
   "country_counts": {
-    "RU": 11,
-    "UA": 20,
-    "US": 1
+    "RU": 12,
+    "UA": 32
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 32,
+  "event_count": 44,
   "event_type_counts": {
-    "Air Raid Alert": 1,
-    "Military Operation": 2,
-    "Military Strike": 22,
-    "Political Development": 7
+    "Military Operation": 7,
+    "Military Strike": 34,
+    "Political Development": 3
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 11,
+    "cross_source_consistent_count": 18,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 21,
-    "rss_reports_not_independently_corroborated_count": 9
+    "not_independently_corroborated_count": 26,
+    "rss_reports_not_independently_corroborated_count": 7
   },
-  "generated_at": "2026-12-09T11:51:32Z",
+  "generated_at": "2026-12-10T02:03:03Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 25,
-  "not_verified_event_count": 21,
+  "new_since_previous_snapshot": 35,
+  "not_verified_event_count": 26,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 22,
-      "delta": 18,
+      "current_period": 34,
+      "delta": 25,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 4,
+      "previous_period": 9,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 9,
-    "telegram": 23
+    "rss": 7,
+    "telegram": 37
   },
   "top_locations": [
     {
+      "country": "RU",
+      "events": 8,
+      "location": "Таганрог"
+    },
+    {
       "country": "UA",
-      "events": 4,
+      "events": 8,
+      "location": "Чернигов"
+    },
+    {
+      "country": "UA",
+      "events": 5,
+      "location": "Днепр"
+    },
+    {
+      "country": "UA",
+      "events": 3,
       "location": "Запорожье"
     },
     {
       "country": "UA",
-      "events": 4,
-      "location": "Киев"
+      "events": 2,
+      "location": "Chernihiv"
     },
     {
       "country": "RU",
-      "events": 4,
-      "location": "Краснодар"
-    },
-    {
-      "country": "UA",
-      "events": 4,
-      "location": "Днепр"
-    },
-    {
-      "country": "RU",
-      "events": 3,
-      "location": "Таганрог"
-    },
-    {
-      "country": "RU",
-      "events": 3,
+      "events": 2,
       "location": "Москва"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 1,
-      "location": "Chernivtsi"
+      "location": "Невинномысск"
     },
     {
       "country": "UA",
       "events": 1,
-      "location": "Бровари"
+      "location": "Лиман"
     }
   ],
   "top_sources": {
-    "BBC News Україна": 5,
-    "RVvoenkor": 6,
+    "BBC News Україна": 3,
+    "RVvoenkor": 5,
     "astrapress": 5,
-    "bazabazon": 1,
-    "boris_rozhin": 2,
-    "exilenova_plus": 6,
+    "boris_rozhin": 1,
+    "dva_majors": 4,
+    "kyivindependent_official": 5,
     "lost_armour": 3,
-    "operativnoZSU": 3,
-    "supernova_plus": 1,
+    "operativnoZSU": 6,
     "ukrpravda_news": 3,
-    "uniannet": 2,
-    "Українська правда": 2
+    "uniannet": 5,
+    "wargonzo": 3,
+    "Суспільне Новини": 3
   },
-  "window_end": "2026-12-09T11:51:32Z",
-  "window_start": "2026-12-08T11:51:32Z"
+  "window_end": "2026-12-10T02:03:03Z",
+  "window_start": "2026-12-09T02:03:03Z"
 }
