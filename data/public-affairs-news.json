@@ -1,11 +1,20 @@
 {
   "category_counts": {
-    "diplomacy": 11,
-    "economy": 9,
+    "diplomacy": 10,
+    "economy": 7,
     "humanitarian": 20
   },
-  "generated_at": "2026-12-11T03:34:25Z",
+  "generated_at": "2026-12-11T20:58:23Z",
   "items": [
+    {
+      "category": "humanitarian",
+      "date": "2026-12-11T12:00:00Z",
+      "id": "3bebb2e11f727ae3ec9d",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984"
+    },
     {
       "category": "diplomacy",
       "date": "2026-12-10T14:03:01Z",
@@ -329,42 +338,6 @@
       "source_id": "un_global",
       "title": "Live: Myanmar crisis in the spotlight",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-07T12:00:00Z",
-      "id": "e52b97b2a045c14b6a57",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168946"
-    },
-    {
-      "category": "economy",
-      "date": "2026-12-04T13:00:00Z",
-      "id": "2485bbf341093c0b2d70",
-      "publisher": "Европейский центральный банк",
-      "source_id": "ecb",
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-04T10:03:00Z",
-      "id": "c48be06e36f827a612f5",
-      "publisher": "Европейский парламент",
-      "source_id": "european_parliament",
-      "title": "Press release - 2026 Sakharov Prize: seminar and interviews with laureates and finalists",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20261126IPR49120/"
-    },
-    {
-      "category": "economy",
-      "date": "2026-12-04T08:15:00Z",
-      "id": "7ef698a44f0e55daff10",
-      "publisher": "Европейский центральный банк",
-      "source_id": "ecb",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
     }
   ],
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
@@ -379,7 +352,7 @@
     },
     {
       "id": "european_parliament",
-      "items_included": 9,
+      "items_included": 8,
       "items_seen": 20,
       "latest_item_at": "2026-12-10T14:03:01Z",
       "publisher": "Европейский парламент",
@@ -395,7 +368,7 @@
     },
     {
       "id": "ecb",
-      "items_included": 5,
+      "items_included": 3,
       "items_seen": 15,
       "latest_item_at": "2026-12-10T07:00:00Z",
       "publisher": "Европейский центральный банк",
@@ -422,7 +395,7 @@
       "id": "un_global",
       "items_included": 26,
       "items_seen": 30,
-      "latest_item_at": "2026-12-10T12:00:00Z",
+      "latest_item_at": "2026-12-11T12:00:00Z",
       "publisher": "Новости ООН",
       "status": "ok"
     }
