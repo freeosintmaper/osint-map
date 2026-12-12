@@ -895,145 +895,61 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_unian",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-05T15:44:00Z",
-      "description": "Росія атакувала Івано-Франківськ: уражено об’єкт інфраструктури, є постраждала",
-      "event_type": "Military Strike",
-      "id": "rss-2c3b193308ad57c958-b684a4",
-      "lat": 48.92312,
-      "lng": 24.71248,
-      "location": "Івано-Франківськ",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_unian",
-          "date": "2026-12-05T15:44:00Z",
-          "publisher": "УНІАН",
-          "source_type": "rss",
-          "url": "https://www.unian.ua/war/ataka-na-ivano-frankivsk-urazheno-ob-yekt-infrastrukturi-ye-postrazhdala-13581912.html"
-        }
-      ],
-      "url": "https://www.unian.ua/war/ataka-na-ivano-frankivsk-urazheno-ob-yekt-infrastrukturi-ye-postrazhdala-13581912.html",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-05T09:20:00Z",
-      "description": "Росія масовано атакувала Канів ракетами, рух греблею перекрито",
-      "event_type": "Military Strike",
-      "id": "rss-0006697c096a4e6b54-bb1c7f",
-      "lat": 49.75187,
-      "lng": 31.47003,
-      "location": "Канів",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-12-05T09:20:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/12/05/8066175/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/12/05/8066175/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-05T07:53:31Z",
-      "description": "Мисливці за дронами в Краматорську. Як мобільно-вогневі групи 44-ї ОМБр захищають місто (відео)",
-      "event_type": "Military Strike",
-      "id": "rss-1cbf3111babe5d57a3-025cb9",
-      "lat": 48.7389,
-      "lng": 37.5848,
-      "location": "Краматорск",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-12-05T07:53:31Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/donbas/1461317-mislivci-za-dronami-v-kramatorsku-ak-mobilno-vognevi-grupi-44-i-ombr-zahisaut-misto-video/"
-        }
-      ],
-      "url": "https://suspilne.media/donbas/1461317-mislivci-za-dronami-v-kramatorsku-ak-mobilno-vognevi-grupi-44-i-ombr-zahisaut-misto-video/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
     "rss_bbc_ukrainian": {
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
-      "items_seen": 20,
-      "last_attempt": "2026-12-12T01:41:35Z",
+      "items_seen": 19,
+      "last_attempt": "2026-12-12T16:09:36Z",
       "last_error": null,
-      "last_success": "2026-12-12T01:41:35Z",
-      "latest_item_at": "2026-12-11T21:04:53Z",
+      "last_success": "2026-12-12T16:09:36Z",
+      "latest_item_at": "2026-12-12T14:57:35Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2026-12-12T01:41:35Z",
+      "last_attempt": "2026-12-12T16:09:36Z",
       "last_error": null,
-      "last_success": "2026-12-12T01:41:35Z",
-      "latest_item_at": "2026-12-12T00:51:28Z",
+      "last_success": "2026-12-12T16:09:36Z",
+      "latest_item_at": "2026-12-12T15:59:35Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
       "events_mapped": 0,
       "items_seen": 50,
-      "last_attempt": "2026-12-12T01:41:35Z",
+      "last_attempt": "2026-12-12T16:09:36Z",
       "last_error": null,
-      "last_success": "2026-12-12T01:41:35Z",
-      "latest_item_at": "2026-12-11T22:05:22Z",
+      "last_success": "2026-12-12T16:09:36Z",
+      "latest_item_at": "2026-12-12T16:06:31Z",
       "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
-      "events_mapped": 1,
+      "events_mapped": 0,
       "items_seen": 20,
-      "last_attempt": "2026-12-12T01:41:35Z",
+      "last_attempt": "2026-12-12T16:09:36Z",
       "last_error": null,
-      "last_success": "2026-12-12T01:41:35Z",
-      "latest_item_at": "2026-12-11T23:48:00Z",
+      "last_success": "2026-12-12T16:09:36Z",
+      "latest_item_at": "2026-12-12T15:39:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-12-12T01:41:35Z",
+      "last_attempt": "2026-12-12T16:09:36Z",
       "last_error": null,
-      "last_success": "2026-12-12T01:41:35Z",
-      "latest_item_at": "2026-12-12T01:11:00Z",
+      "last_success": "2026-12-12T16:09:36Z",
+      "latest_item_at": "2026-12-12T16:00:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-12T01:41:35Z",
+  "generated_at": "2026-12-12T16:09:36Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }

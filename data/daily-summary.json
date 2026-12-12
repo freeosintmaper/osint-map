@@ -1,141 +1,50 @@
 {
   "analytical_hypotheses": [],
   "analytical_hypotheses_note": "Автоматические предположения о причинах событий, контроле территории или намерениях сторон не формируются из одной статистики публикаций. Для них нужны отдельная доказательная база и человеческая проверка.",
-  "analytical_signals": [
-    {
-      "classification": "analytical_signal",
-      "current_period": 39,
-      "delta": 24,
-      "event_type": "Military Strike",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 15,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    }
-  ],
+  "analytical_signals": [],
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-12T01:18:13+00:00",
-      "description": "Херсонская ТЭЦ не сможет работать этой зимой после российских авиаударов, — местные власти\n\nХерсонская ТЭЦ получила критические повреждения в результате российских авиаударов минувшей ночью. Восстанов",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Херсон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-11T22:47:01+00:00",
-      "description": "Противник сообщил, что под утро по Херсонской ТЭЦ прилетало сразу 7 ФАБ с УМПК. Объект получил серьезные повреждения и нормально не функционирует. Противник заявляет, что ведет ремонтные работы. Херсо",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Херсон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-11T21:40:02+00:00",
-      "description": "💥Велікій Новгород, єсть пробітіє  Також БПЛА атакують цілі у Владімірі та хімзавод «Азот» у Новомосковську.  За твердженням противника відбувається ДУЖЕ масований наліт добрих безпілотників.  🫡https:/",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Новомосковск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "exilenova_plus",
-        "operativnoZSU",
-        "supernova_plus"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-11T21:17:47+00:00",
-      "description": "❗️Вибух авто у центрі Києва кваліфіковано як теракт, — ОГП  За процесуального керівництва Київської міської прокуратури розпочато досудове розслідування за фактом терористичного акту, що призвів до за",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
-      "sources": [
-        "DeepStateUA",
-        "RVvoenkor",
-        "bazabazon",
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-11T21:14:51+00:00",
-      "description": "СБУ установила личность предполагаемого организатора сегодняшнего теракта в Киеве. Это военный пенсионер, имеющий многочисленные связи с рф, - Зеленский\n\nПо словам президента, подозреваемый не имеет о",
-      "event_type": "Military Operation",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-11T20:38:30+00:00",
-      "description": "💥Велікій Новгород, єсть пробітіє  Також БПЛА атакують цілі у Владімірі та хімзавод «Азот» у Новомосковську.  За твердженням противника відбувається ДУЖЕ масований наліт добрих безпілотників.  🫡https:/",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Новомосковськ",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "exilenova_plus",
-        "operativnoZSU",
-        "supernova_plus"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-11T20:04:12+00:00",
-      "description": "‼️🇺🇦🇪🇺 Киев готовится к возвращению украинских беженцев из Европы: Кабмин утвердил план действий до 2028 года\n\n▪️ Украинские власти намерены провести переговоры со странами Евросоюза по вопросу возвра",
+      "date": "2026-12-12T15:40:17+00:00",
+      "description": "Зеленський провів розмову з прем’єр-міністром Польщі Туском про результати його візиту до Китаю, європейські питання і двосторонню співпрацю\n\nПрезидент подякував Туску за допомогу, зокрема за підняття",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "RVvoenkor",
+        "operativnoZSU",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-12T14:40:14+00:00",
+      "description": "«Я уже выдохнула, мол — все, приехала». Пострадавшей при ударе по Запорожью ампутировали руку\n\nЖительница Запорожья, пострадавшая в результате российской атаки на город, лишилась руки. В момент удара ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
         "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-11T19:40:01+00:00",
-      "description": "‼️Подробиці теракту у Києві. За інформацією з джерел у правоохоронних органах, автомобіль був зареєстрований на 60-річного чоловіка. Підприємець, уродженець Мирнограда на Донеччині. В період 2018-2021",
-      "event_type": "Military Operation",
+      "date": "2026-12-12T14:10:26+00:00",
+      "description": "🇪🇺🇺🇦Президент Євроради Антоніу Кошта запросив Зеленського на робочу зустріч до Брюсселя 17 грудня\n\nТам разом з президенткою ЄК фон дер Ляєн вони обговорять поточну роботу та подальші кроки на новий рі",
+      "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
+        "RVvoenkor",
         "operativnoZSU",
         "uniannet"
       ],
@@ -143,110 +52,114 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-11T19:20:29+00:00",
-      "description": "‼️🇺🇦 Загадочный автомобиль и выезд его владельца в Польшу: появились новые подробности взрыва в центре Киева\n\n▪️ Украинский журналист Роман Бочкала со ссылкой на собственные источники сообщил, что взо",
-      "event_type": "Military Strike",
+      "date": "2026-12-12T13:59:01+00:00",
+      "description": "Зеленский заявил, что путин все ещё хочет захватить всю Украину, и признался, что не понимает, почему ему доверяет Трамп\n\nПо словам президента, россия с самого начала стремилась захватить всю Украину,",
+      "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
+      "source_count": 3,
       "sources": [
-        "DeepStateUA",
         "RVvoenkor",
-        "bazabazon",
         "operativnoZSU",
-        "ukrpravda_news",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-11T18:59:16+00:00",
-      "description": "▶Итоги 11 декабря\nвидеосводка от руководителя проекта @rybar Михаила Звинчука специально для @SolovievLive\n\nОбсуждаем ключевые заявления Владимира Путина в ходе прямой линии и обстановку на Лиманском ",
+      "country": "GB",
+      "date": "2026-12-12T12:50:22+00:00",
+      "description": "‼️🇬🇧 В Британии готовятся к десятилетию угроз: премьер-министр уже запасся водой и собачьим кормом — The Telegraph\n\n▪️ Премьер-министр Великобритании Энди Бёрнем призвал британцев готовиться к возможн",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Лондон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 5,
+      "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "bazabazon",
-        "readovkanews",
-        "rybar",
-        "uniannet"
+        "DeepStateUA",
+        "RVvoenkor"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-12T12:13:09+00:00",
+      "description": "Семеро людей, які постраждали внаслідок російських ударів по громадському транспорту в Запоріжжі 11 грудня, перебувають у важкому стані.\n\nУнаслідок іншого удару – по міському автобусу – загинула 21 лю",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "GB",
+      "date": "2026-12-12T08:50:12+00:00",
+      "description": "🇨🇳🇬🇧 Китай і Велика Британія домовилися розширити військову співпрацю\n\n🖥 Про це повідомляє The Independent із посиланням на заяву Міністерства оборони Китаю. Оборонні переговори відбулися 11 грудня у ",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Лондон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "DeepStateUA",
+        "RVvoenkor"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 21,
+  "corroborated_event_count": 7,
   "country_counts": {
-    "GB": 1,
-    "RU": 14,
-    "UA": 36,
+    "GB": 2,
+    "RU": 5,
+    "UA": 16,
     "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 52,
+  "event_count": 24,
   "event_type_counts": {
-    "Air Raid Alert": 1,
-    "Military Operation": 4,
-    "Military Strike": 39,
-    "Political Development": 8
+    "Military Strike": 17,
+    "Political Development": 7
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 21,
+    "cross_source_consistent_count": 7,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 31,
-    "rss_reports_not_independently_corroborated_count": 4
+    "not_independently_corroborated_count": 17,
+    "rss_reports_not_independently_corroborated_count": 0
   },
-  "generated_at": "2026-12-12T01:41:38Z",
+  "generated_at": "2026-12-12T16:09:41Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 48,
-  "not_verified_event_count": 31,
+  "new_since_previous_snapshot": 21,
+  "not_verified_event_count": 17,
   "period": "last_24_hours",
-  "publication_activity_signals": [
-    {
-      "classification": "analytical_signal",
-      "current_period": 39,
-      "delta": 24,
-      "event_type": "Military Strike",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 15,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    }
-  ],
+  "publication_activity_signals": [],
   "source_type_counts": {
-    "rss": 4,
-    "telegram": 48
+    "telegram": 24
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 19,
-      "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 9,
+      "events": 6,
       "location": "Запорожье"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 4,
-      "location": "Великий Новгород"
+      "location": "Киев"
     },
     {
-      "country": "RU",
-      "events": 4,
-      "location": "Владимир"
+      "country": "GB",
+      "events": 2,
+      "location": "Лондон"
     },
     {
       "country": "UA",
-      "events": 3,
+      "events": 2,
       "location": "Херсон"
     },
     {
@@ -255,30 +168,35 @@
       "location": "Москва"
     },
     {
-      "country": "RU",
-      "events": 2,
-      "location": "Таганрог"
+      "country": "UA",
+      "events": 1,
+      "location": "Черноморск"
     },
     {
-      "country": "US",
+      "country": "UA",
       "events": 1,
-      "location": "Вашингтон"
+      "location": "Чернигов"
+    },
+    {
+      "country": "RU",
+      "events": 1,
+      "location": "Великий Новгород"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 5,
+    "DeepStateUA": 1,
+    "RVvoenkor": 3,
     "astrapress": 3,
-    "boris_rozhin": 3,
-    "exilenova_plus": 3,
-    "kyivindependent_official": 6,
-    "lost_armour": 5,
-    "operativnoZSU": 10,
+    "boris_rozhin": 1,
+    "dva_majors": 2,
+    "kyivindependent_official": 4,
+    "lost_armour": 2,
+    "odesa_typical": 1,
+    "operativnoZSU": 3,
     "supernova_plus": 2,
-    "ukrpravda_news": 3,
-    "uniannet": 6,
-    "wargonzo": 4,
-    "Суспільне Новини": 3
+    "ukrpravda_news": 1,
+    "uniannet": 2
   },
-  "window_end": "2026-12-12T01:41:38Z",
-  "window_start": "2026-12-11T01:41:38Z"
+  "window_end": "2026-12-12T16:09:41Z",
+  "window_start": "2026-12-11T16:09:41Z"
 }
