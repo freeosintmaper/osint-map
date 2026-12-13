@@ -1,43 +1,40 @@
 {
   "analytical_hypotheses": [],
   "analytical_hypotheses_note": "Автоматические предположения о причинах событий, контроле территории или намерениях сторон не формируются из одной статистики публикаций. Для них нужны отдельная доказательная база и человеческая проверка.",
-  "analytical_signals": [],
+  "analytical_signals": [
+    {
+      "classification": "analytical_signal",
+      "current_period": 16,
+      "delta": 14,
+      "event_type": "Political Development",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 2,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    }
+  ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-12T15:40:17+00:00",
-      "description": "Зеленський провів розмову з прем’єр-міністром Польщі Туском про результати його візиту до Китаю, європейські питання і двосторонню співпрацю\n\nПрезидент подякував Туску за допомогу, зокрема за підняття",
+      "country": "RU",
+      "date": "2026-12-13T06:17:01+00:00",
+      "description": "Без Путина не соберутся\n\nПрезидент России выступит на саммите лидеров G20 по видеосвязи, сообщил Дональд Трамп. Президент США уточнил, что российский лидер «будет общаться [с участниками встречи] чере",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "operativnoZSU",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-12T14:40:14+00:00",
-      "description": "«Я уже выдохнула, мол — все, приехала». Пострадавшей при ударе по Запорожью ампутировали руку\n\nЖительница Запорожья, пострадавшая в результате российской атаки на город, лишилась руки. В момент удара ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
       "sources": [
         "astrapress",
-        "ukrpravda_news"
+        "readovkanews",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-12T14:10:26+00:00",
-      "description": "🇪🇺🇺🇦Президент Євроради Антоніу Кошта запросив Зеленського на робочу зустріч до Брюсселя 17 грудня\n\nТам разом з президенткою ЄК фон дер Ляєн вони обговорять поточну роботу та подальші кроки на новий рі",
+      "date": "2026-12-13T06:10:15+00:00",
+      "description": "‼️🇺🇸🇺🇦 «Тебе наконец-то нужно заключить сделку»: Трамп заявил, что Путин больше заинтересован в мире, чем Зеленский\n\n▪️ Президент США Дональд Трамп раскрыл содержание напряжённого телефонного разговор",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
@@ -45,15 +42,15 @@
       "source_count": 3,
       "sources": [
         "RVvoenkor",
-        "operativnoZSU",
+        "exilenova_plus",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-12T13:59:01+00:00",
-      "description": "Зеленский заявил, что путин все ещё хочет захватить всю Украину, и признался, что не понимает, почему ему доверяет Трамп\n\nПо словам президента, россия с самого начала стремилась захватить всю Украину,",
+      "date": "2026-12-13T05:55:58+00:00",
+      "description": "Трамп во время телефонного разговора с Зеленским сказал ему \"остановиться и заключить сделку\"\n\n«Я сказал ему, что он наконец должен заключить сделку... Вы должны помнить: Россия большая страна, Украин",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
@@ -61,111 +58,190 @@
       "source_count": 3,
       "sources": [
         "RVvoenkor",
-        "operativnoZSU",
+        "exilenova_plus",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "GB",
-      "date": "2026-12-12T12:50:22+00:00",
-      "description": "‼️🇬🇧 В Британии готовятся к десятилетию угроз: премьер-министр уже запасся водой и собачьим кормом — The Telegraph\n\n▪️ Премьер-министр Великобритании Энди Бёрнем призвал британцев готовиться к возможн",
+      "country": "RU",
+      "date": "2026-12-13T05:36:58+00:00",
+      "description": "Трамп заявил, что Путин присоединится к саммиту G20 через Zoom\n\n«Как это будет работать? Я пока не знаю, но мы уладим это», - отметил Трамп.\n\nОн также крайне агрессивно ответил на вопрос об участии в ",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Лондон",
+      "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "DeepStateUA",
-        "RVvoenkor"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-12T12:13:09+00:00",
-      "description": "Семеро людей, які постраждали внаслідок російських ударів по громадському транспорту в Запоріжжі 11 грудня, перебувають у важкому стані.\n\nУнаслідок іншого удару – по міському автобусу – загинула 21 лю",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "astrapress",
-        "ukrpravda_news"
+        "readovkanews",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "GB",
-      "date": "2026-12-12T08:50:12+00:00",
-      "description": "🇨🇳🇬🇧 Китай і Велика Британія домовилися розширити військову співпрацю\n\n🖥 Про це повідомляє The Independent із посиланням на заяву Міністерства оборони Китаю. Оборонні переговори відбулися 11 грудня у ",
+      "country": "RU",
+      "date": "2026-12-13T03:26:32+00:00",
+      "description": "Трамп заявил, что Путин примет участие в G20 через Zoom\n\nПо словам журналиста «Радио Свобода» Алекса Рауфоглу, президент США, кроме того, что сообщил журналистам о том, что Путин присоединится к самми",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Лондон",
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "astrapress",
+        "readovkanews",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-13T02:37:41+00:00",
+      "description": "Журналист: Что вы сказали президенту Зеленскому во время вчерашнего телефонного разговора? Похоже, он был напряжённым.\n\nТрамп: Я просто сказал ему: «Ты должен наконец заключить сделку». Он убивает мно",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "exilenova_plus",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-12T19:18:19+00:00",
+      "description": "‼️🇷🇺🚀 Армия России испытала новую крылатую ракету «Герань-5К» с камерой, атаковав мосты в Херсоне и Запорожье\n\n▪️Ракета \"Герань 5К Seeker\" при испытании ударила по Антоновскосу мосту в Херсоне, полнос",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Херсон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "dva_majors",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-12T18:59:31+00:00",
+      "description": "Украинские тг-каналы публикуют видео испытания новой российской крылатой ракеты \"Герань-5К Seeker\" на Антоновском мосту в Херсоне\n\nКак сообщается, в результате удара в дорожном полотне образовалось от",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Херсон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "dva_majors",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-12T18:10:23+00:00",
+      "description": "Трамп звинуватив Зеленського у саботуванні мирних зусиль і закликав його поїхати до москви на прямі переговори з путіним під час напруженого 50-хвилинного телефонного дзвінка.\n\nТрамп неодноразово став",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "DeepStateUA",
-        "RVvoenkor"
+        "RVvoenkor",
+        "exilenova_plus"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-12T15:50:31+00:00",
+      "description": "‼️🇺🇸🇺🇦 Зеленский обвинил Трампа в стремлении завершить конфликт победой России\n\n▪️ Зеленский в интервью Sky News признал, что Украина больше не является центральной темой американской внешнеполитическ",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "exilenova_plus"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 7,
+  "corroborated_event_count": 10,
   "country_counts": {
-    "GB": 2,
-    "RU": 5,
-    "UA": 16,
-    "US": 1
+    "GB": 1,
+    "PL": 2,
+    "RU": 4,
+    "UA": 25
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 24,
+  "event_count": 32,
   "event_type_counts": {
-    "Military Strike": 17,
-    "Political Development": 7
+    "Military Operation": 2,
+    "Military Strike": 14,
+    "Political Development": 16
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 7,
+    "cross_source_consistent_count": 10,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 17,
-    "rss_reports_not_independently_corroborated_count": 0
+    "not_independently_corroborated_count": 22,
+    "rss_reports_not_independently_corroborated_count": 2
   },
-  "generated_at": "2026-12-12T16:09:41Z",
+  "generated_at": "2026-12-13T06:26:53Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 21,
-  "not_verified_event_count": 17,
+  "new_since_previous_snapshot": 26,
+  "not_verified_event_count": 22,
   "period": "last_24_hours",
-  "publication_activity_signals": [],
+  "publication_activity_signals": [
+    {
+      "classification": "analytical_signal",
+      "current_period": 16,
+      "delta": 14,
+      "event_type": "Political Development",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 2,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    }
+  ],
   "source_type_counts": {
-    "telegram": 24
+    "rss": 2,
+    "telegram": 30
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 6,
+      "events": 10,
+      "location": "Киев"
+    },
+    {
+      "country": "UA",
+      "events": 5,
       "location": "Запорожье"
     },
     {
       "country": "UA",
       "events": 4,
-      "location": "Киев"
-    },
-    {
-      "country": "GB",
-      "events": 2,
-      "location": "Лондон"
-    },
-    {
-      "country": "UA",
-      "events": 2,
       "location": "Херсон"
     },
     {
       "country": "RU",
-      "events": 2,
+      "events": 3,
       "location": "Москва"
+    },
+    {
+      "country": "PL",
+      "events": 2,
+      "location": "Варшава"
     },
     {
       "country": "UA",
@@ -175,28 +251,28 @@
     {
       "country": "UA",
       "events": 1,
-      "location": "Чернигов"
+      "location": "Донецк"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 1,
-      "location": "Великий Новгород"
+      "location": "Ивано-Франковск"
     }
   ],
   "top_sources": {
-    "DeepStateUA": 1,
-    "RVvoenkor": 3,
+    "RVvoenkor": 8,
     "astrapress": 3,
     "boris_rozhin": 1,
-    "dva_majors": 2,
-    "kyivindependent_official": 4,
-    "lost_armour": 2,
+    "dva_majors": 3,
+    "exilenova_plus": 2,
+    "kyivindependent_official": 5,
     "odesa_typical": 1,
-    "operativnoZSU": 3,
-    "supernova_plus": 2,
+    "readovkanews": 1,
     "ukrpravda_news": 1,
-    "uniannet": 2
+    "uniannet": 5,
+    "УНІАН": 1,
+    "Українська правда": 1
   },
-  "window_end": "2026-12-12T16:09:41Z",
-  "window_start": "2026-12-11T16:09:41Z"
+  "window_end": "2026-12-13T06:26:53Z",
+  "window_start": "2026-12-12T06:26:53Z"
 }
