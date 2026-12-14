@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 51,
+      "current_period": 52,
       "delta": 50,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
@@ -27,34 +27,33 @@
   ],
   "attention_candidates": [
     {
-      "country": "US",
-      "date": "2026-12-13T21:57:40+00:00",
-      "description": "🇺🇸Трамп планує зробити питання завершення війни в Україні однією з головних тем саміту G20, — The Telegraph\n\nЗа словами американського високопосадовця, Трамп нібито наполегливо працює над завершенням ",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-14T09:39:21+00:00",
+      "description": "До четырех увеличилось число пострадавших в результате российских ударов по электровозу в пригороде Днепра, — власти\n\nДве женщины находятся в тяжелом состоянии. \n\nКроме того, как минимум семь человек ",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Вашингтон",
+      "location": "Днепр",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "operativnoZSU",
-        "uniannet"
+        "astrapress"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-13T21:34:46+00:00",
-      "description": "У російському Воронежі після атаки БпЛА горить промислове підприємство. За даними соцмереж, йдеться про завод «Воронежсинтезкаучук», який, зокрема, виробляє продукцію для Міноборони РФ.\n\nВостаннє це п",
+      "date": "2026-12-14T09:25:15+00:00",
+      "description": "В Таганроге от обломков сбитых БПЛА загорелись завод и склады, — губернатор  «В Таганроге в результате падения обломков БПЛА возникло несколько возгораний (ангар с зерном, складские помещения, завод т",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Воронеж",
+      "location": "Таганрог",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 5,
       "sources": [
+        "RVvoenkor",
         "astrapress",
-        "exilenova_plus",
-        "supernova_plus",
+        "dva_majors",
         "ukrpravda_news",
         "uniannet"
       ],
@@ -62,25 +61,121 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-13T21:11:21+00:00",
-      "description": "Два человека пострадали в результате российского удара по Вознесеновскому району Запорожья\n\n\n  \n    \n      \n  \n  \n    \n  \n  \n0:10\n  \n    \n      This media is not supported in your browser\n      VIEW I",
+      "date": "2026-12-14T08:40:26+00:00",
+      "description": "‼️🇷🇺🇺🇦 Последствия ударов по транспортной инфраструктуре Днепропетровской области\n\n▪️ Появились новые кадры последствий удара по электричке. \n▪️ Кроме того, после очередного удара на левом берегу Днеп",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Днепр",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "astrapress",
-        "boris_rozhin",
-        "operativnoZSU"
+        "astrapress"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-13T20:40:21+00:00",
-      "description": "‼️🇷🇺🇺🇸 Кадры прибытия главы МИД России Сергея Лаврова в Майами для участия в саммите G20\n\n▪️ Лавров возглавляет российскую делегацию на саммите «Большой двадцатки», который состоится 14–15 декабря.\n⚠️",
+      "date": "2026-12-14T08:23:58+00:00",
+      "description": "Премьер-министр Великобритании заявил, что будет присутствовать на сессии G20 во время выступления Владимира Путина, чтобы «однозначно осудить незаконное вторжение России в Украину».\n\n«Я тщательно всё",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "readovkanews",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-14T08:00:01+00:00",
+      "description": "‼️🇷🇺🏴‍☠️ ВСУ атаковали Таганрог\n\n▪️ Как сообщил губернатор Ростовской области, в результате падения обломков украинских беспилотников возникли возгорания в ангаре с зерном, складских помещениях и на з",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Таганрог",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-14T07:57:52+00:00",
+      "description": "В Таганроге от обломков сбитых БПЛА загорелись завод и склады, — губернатор  «В Таганроге в результате падения обломков БПЛА возникло несколько возгораний (ангар с зерном, складские помещения, завод т",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Таганрог",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 5,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "dva_majors",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-14T07:50:02+00:00",
+      "description": "В Кремле предложили создать с США совместный фонд для восстановления Украины после войны, - Politico\n\nСпецпредставитель путина Кирилл Дмитриев заявил, что Российский фонд прямых инвестиций хочет вмест",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "readovkanews",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-14T06:38:33+00:00",
+      "description": "🔥 У Таганрозі в Ростовській області РФ безпілотники атакували авіабудівне підприємство \"Ростеху\", аеропорт, військовий склад і завод, внаслідок чого в місті почалася масштабна пожежа й можливо детонац",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Таганрог",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-14T05:48:58+00:00",
+      "description": "Трамп потребовал от участников G20 «уважительно» отнестись к выступлению бункерной моли Путина\n\n«Я уверен, что они будут вести себя уважительно. Думаю, они проявят уважение», — заявил он.\n\nУНИАН в 🕸Go",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "readovkanews",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-14T04:51:24+00:00",
+      "description": "Лавров прибыл на саммит G20 в Майями\n\nПри этом россияне уже пожаловались, что полет до Майями \"в облет недружественных стран\" занял почти сутки. До полномасштабного вторжения РФ в Украину прямой перел",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Москва",
@@ -88,148 +183,47 @@
       "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-13T20:20:26+00:00",
-      "description": "Дроны ударили по Воронежу — под атакой завод «Воронежсинтезкаучук», — OSINT-анализ ASTRA  Как показал OSINT-аналитик ASTRA по кадрам очевидцев, в результате ударов дронов по Воронежку повреждения полу",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Воронеж",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 5,
-      "sources": [
-        "astrapress",
-        "exilenova_plus",
-        "supernova_plus",
-        "ukrpravda_news",
         "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-13T19:37:07+00:00",
-      "description": "Тем временем в российском Воронеже атаковано химическое предприятие \"Воронежсинтезкаучук\", - местные паблики\n\nНа территории завода вспыхнул масштабный пожар.\n\nПредприятие входит в холдинг \"СИБУР\" и яв",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Воронеж",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 5,
-      "sources": [
-        "astrapress",
-        "exilenova_plus",
-        "supernova_plus",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-13T19:35:26+00:00",
-      "description": "‼️🇷🇺🇺🇦 Беспилотник ВСУ атаковал автомобиль омбудсмена Запорожской области\n\n▪️ В результате атаки украинского БПЛА региональный уполномоченный по правам человека и его помощник получили ранения.\n⚠️Подп",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "boris_rozhin",
-        "operativnoZSU"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-13T19:13:17+00:00",
-      "description": "Трамп намерен сделать завершение войны в Украине одной из главных тем саммита G20, на который при этом не пригласил саму Украину, - The Telegraph\n\nКак сообщили источники издания в Белом доме, вопрос з",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Вашингтон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "operativnoZSU",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-13T19:10:23+00:00",
-      "description": "‼️🇷🇺🇺🇸 Лавров прибыл в Майами на саммит G20\n\n▪️ Министр иностранных дел России С. Лавров во главе российской делегации прибыл в США для участия в саммите «Большой двадцатки».\n⚠️Подписаться на RV: MAX ",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-13T17:07:48+00:00",
-      "description": "В результате удара ВС РФ по Запорожью пострадали 6 человек, — ОВА \n\nГлава Запорожской ОВА сообщил, что в результате удара ВС РФ по Запорожье. Под атаку попало одно из медучреждений города. Пострадали ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "boris_rozhin",
-        "operativnoZSU"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 12,
+  "corroborated_event_count": 13,
   "country_counts": {
-    "GB": 2,
-    "RU": 9,
-    "UA": 53,
+    "GB": 1,
+    "RU": 18,
+    "UA": 46,
     "US": 2
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 66,
+  "event_count": 67,
   "event_type_counts": {
     "Military Offensive": 1,
     "Military Operation": 5,
-    "Military Strike": 51,
+    "Military Strike": 52,
     "Political Development": 9
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 12,
+    "cross_source_consistent_count": 13,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
     "not_independently_corroborated_count": 54,
     "rss_reports_not_independently_corroborated_count": 31
   },
-  "generated_at": "2026-12-13T22:06:01Z",
+  "generated_at": "2026-12-14T10:00:20Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 28,
+  "new_since_previous_snapshot": 29,
   "not_verified_event_count": 54,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 51,
+      "current_period": 52,
       "delta": 50,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
@@ -247,28 +241,33 @@
   ],
   "source_type_counts": {
     "rss": 31,
-    "telegram": 35
+    "telegram": 36
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 11,
+      "events": 10,
       "location": "Запорожье"
     },
     {
       "country": "UA",
-      "events": 9,
-      "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 6,
+      "events": 8,
       "location": "Днепр"
     },
     {
       "country": "RU",
-      "events": 4,
-      "location": "Воронеж"
+      "events": 7,
+      "location": "Таганрог"
+    },
+    {
+      "country": "UA",
+      "events": 7,
+      "location": "Киев"
+    },
+    {
+      "country": "RU",
+      "events": 5,
+      "location": "Москва"
     },
     {
       "country": "UA",
@@ -281,30 +280,25 @@
       "location": "Вашингтон"
     },
     {
-      "country": "RU",
-      "events": 2,
-      "location": "Москва"
-    },
-    {
       "country": "UA",
       "events": 2,
-      "location": "Покровск"
+      "location": "Дніпро"
     }
   ],
   "top_sources": {
     "BBC News Україна": 5,
     "RVvoenkor": 4,
-    "astrapress": 6,
-    "boris_rozhin": 4,
-    "dva_majors": 4,
+    "astrapress": 4,
+    "boris_rozhin": 2,
     "exilenova_plus": 4,
-    "operativnoZSU": 4,
-    "rybar": 3,
-    "ukrpravda_news": 3,
-    "Суспільне Новини": 17,
+    "lost_armour": 7,
+    "operativnoZSU": 2,
+    "ukrpravda_news": 2,
+    "uniannet": 7,
+    "Суспільне Новини": 15,
     "УНІАН": 4,
-    "Українська правда": 5
+    "Українська правда": 7
   },
-  "window_end": "2026-12-13T22:06:01Z",
-  "window_start": "2026-12-06T22:06:01Z"
+  "window_end": "2026-12-14T10:00:20Z",
+  "window_start": "2026-12-07T10:00:20Z"
 }
