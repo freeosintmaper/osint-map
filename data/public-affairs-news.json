@@ -1,11 +1,38 @@
 {
   "category_counts": {
     "diplomacy": 23,
-    "economy": 6,
+    "economy": 7,
     "humanitarian": 18
   },
-  "generated_at": "2026-12-16T01:22:12Z",
+  "generated_at": "2026-12-16T13:30:46Z",
   "items": [
+    {
+      "category": "economy",
+      "date": "2026-12-16T11:20:50Z",
+      "id": "617984794618444fb500",
+      "publisher": "Европейский парламент",
+      "source_id": "european_parliament",
+      "title": "Press release - More trade with Indonesia, less dependence on China",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/"
+    },
+    {
+      "category": "diplomacy",
+      "date": "2026-12-16T09:03:06Z",
+      "id": "9eab5de307a421fb89fc",
+      "publisher": "Европейский парламент",
+      "source_id": "european_parliament",
+      "title": "Press release - Corporate cars and vans: increasing the share of clean vehicles",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329/"
+    },
+    {
+      "category": "diplomacy",
+      "date": "2026-12-16T07:33:00Z",
+      "id": "636e7a32601970900bde",
+      "publisher": "Европейский парламент",
+      "source_id": "european_parliament",
+      "title": "Press release - EP TODAY",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49323/"
+    },
     {
       "category": "diplomacy",
       "date": "2026-12-15T13:33:16Z",
@@ -342,6 +369,15 @@
     {
       "category": "humanitarian",
       "date": "2026-12-10T12:00:00Z",
+      "id": "7d884f15b73afd0b9097",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977"
+    },
+    {
+      "category": "humanitarian",
+      "date": "2026-12-10T12:00:00Z",
       "id": "b51e5bbcc5fa42a74bbe",
       "publisher": "Новости ООН",
       "source_id": "un_global",
@@ -365,15 +401,6 @@
       "source_id": "un_global",
       "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168980"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-10T12:00:00Z",
-      "id": "7d884f15b73afd0b9097",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977"
     },
     {
       "category": "diplomacy",
@@ -403,15 +430,6 @@
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
     },
     {
-      "category": "diplomacy",
-      "date": "2026-12-10T02:33:01Z",
-      "id": "1e3b6c6f1fffa38c60fa",
-      "publisher": "Европейский парламент",
-      "source_id": "european_parliament",
-      "title": "Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/"
-    },
-    {
       "category": "economy",
       "date": "2026-12-09T17:30:00Z",
       "id": "d64fddb8de751a87258c",
@@ -419,15 +437,6 @@
       "source_id": "ecb",
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-09T06:53:06Z",
-      "id": "80a3d8eced9811b0b0a2",
-      "publisher": "Европейский парламент",
-      "source_id": "european_parliament",
-      "title": "Press release - Citizens want EU to invest more in strategic autonomy, poll shows",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49247/"
     }
   ],
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
@@ -442,9 +451,9 @@
     },
     {
       "id": "european_parliament",
-      "items_included": 17,
+      "items_included": 18,
       "items_seen": 20,
-      "latest_item_at": "2026-12-15T13:33:16Z",
+      "latest_item_at": "2026-12-16T11:20:50Z",
       "publisher": "Европейский парламент",
       "status": "ok"
     },
@@ -473,13 +482,12 @@
       "status": "ok"
     },
     {
-      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
-      "items_included": 0,
-      "items_seen": 0,
-      "latest_item_at": null,
+      "items_included": 1,
+      "items_seen": 30,
+      "latest_item_at": "2026-12-10T12:00:00Z",
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "error"
+      "status": "ok"
     },
     {
       "id": "un_global",
