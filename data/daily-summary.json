@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 16,
-      "delta": 12,
-      "event_type": "Political Development",
+      "current_period": 28,
+      "delta": 15,
+      "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 4,
+      "previous_period": 13,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,78 +17,76 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-15T07:20:19+00:00",
-      "description": "‼️🇫🇷🇷🇺 Макрон назвал прекращение боевых действий условием снятия санкций с России\n\n▪️ Президент Франции Эммануэль Макрон, обращаясь к президенту России Владимиру Путину, заявил, что для отмены антирос",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "readovkanews"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-15T07:05:24+00:00",
-      "description": "‼️🇺🇸🇺🇦 Трамп назвал Зеленского, а не Россию, главным препятствием на пути к миру — The Washington Post\n\n▪️ Президент США Дональд Трамп в ходе закрытого разговора с европейскими лидерами на саммите G20",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-15T06:33:22+00:00",
-      "description": "🇺🇸 На саміті G20 Трамп заперечив слова прем'єра Британії Бернема, що завершити війну в Україні може лише Путін, заявивши, що для цього також потрібна участь Зеленського.\n\n\"Для танго потрібні двоє. Зна",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-15T06:04:08+00:00",
-      "description": "❗️Путин и Трамп провели телефонный разговор  Владимир Путин согласился на прекращение огня на Украине с 31 декабря по 2 января и с 6 по 8 января включительно, сообщил Дональд Трамп. Оба перемирия начн",
+      "date": "2026-12-15T23:39:48+00:00",
+      "description": "Канцлер Німеччини Мерц:\n\nЗаява володимира путіна вчора про те, що Україна тепер має довести легітимність діючого керівництва та Конституційного Суду, навряд чи могла бути більш примітивною.\n\nЦього вже",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "readovkanews"
+        "exilenova_plus",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "US",
-      "date": "2026-12-15T06:00:25+00:00",
-      "description": "Під час зустрічі G20 на своєму курорті Трамп заявив, що не поважає деяких з присутніх на саміті лідерів🤷‍♂️\n\n\"Деякі з них мені не подобаються. Маю бути з вами чесний. Є кілька, до яких я не відчуваю ж",
+      "date": "2026-12-15T22:44:04+00:00",
+      "description": "😯 «Сердце Украины, которое омывают океаны»: Трамп сделал ряд заявлений о Крыме\n\n«Крым отдал Барак Хусейн Обама. Он сказал Украине, чтобы та сдалась. Крым – это сердце Украины».\n\n«Крым – это что-то вро",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Вашингтон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-15T22:20:03+00:00",
+      "description": "Оказывается, путин не только переписывает Конституцию под себя, но и гимн россии сочинял\n\nВо время недавнего выступления он заявил, что приложил руку к созданию гимна рф. Того самого, который забыл. \n",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
         "RVvoenkor",
+        "exilenova_plus",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-15T21:18:16+00:00",
+      "description": "Зеленський заявив, що готовий піти у відставку та не приймати участі у виборах, якщо путін зупинить війну, — Reuters \n\nСтосовно прямих переговорів з російським диктатором, то президент підкреслив, що ",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "operativnoZSU",
+        "uniannet",
+        "voenkorKotenok"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-15T21:13:55+00:00",
+      "description": "❗️Російським ударом пошкоджено багатоповерхівку в Запоріжжі, щонайменше 4 людини поранено, — Федоров  Upd: 1 людина загинула, ще 8 постраждали.  🫡https://t.me/operativnoZSU/\n\n❗️В Запоріжжі кількість п",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Дніпро",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
         "operativnoZSU",
         "ukrpravda_news"
       ],
@@ -96,41 +94,8 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-15T05:43:04+00:00",
-      "description": "Путин использовал выступление на саммите G20, чтобы сорвать мирные переговоры и усилить раскол между Зеленским и Трампом, – ISW\n\nКак отметили аналитики, требования кремлевского правителя относительно ",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-15T01:22:56+00:00",
-      "description": "Министр иностранных дел Украины Андрей Сибига назвал выступление Путина на саммите G20 в Майами «абсурдным потоком лжи» и выразил сочувствие лидерам, которым пришлось его выслушать  В официальном тг-к",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "epoddubny",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-14T22:17:55+00:00",
-      "description": "😓 рф вечером ударила по жилому сектору Сум и Запорожья – есть погибшие и раненные\n\nВ результате атаки по Шевченковскому и Космическому районам Запорожья были серьёзно повреждены жилые дома. На данный ",
+      "date": "2026-12-15T21:05:03+00:00",
+      "description": "❗️Кількість загиблих та постраждалих внаслідок обстрілу Києва зросли до 5 та 6 відповідно, — ДСНС  Upd: кількість постраждалих зросла до 7.  🫡https://t.me/operativnoZSU/\n\n❗️В Києві вже 7 загиблих та 1",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
@@ -139,45 +104,68 @@
       "sources": [
         "RVvoenkor",
         "astrapress",
+        "operativnoZSU"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-15T20:57:42+00:00",
+      "description": "На Почайной в Киеве горят автомобили после атаки рф, — местные паблики  УНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-14T21:59:56+00:00",
-      "description": "«Сколько еще российских солдат вы готовы пожертвовать?» Мерц обратился к Лаврову на саммите G20, тот в ответ рассмеялся  Канцлер Германии Фридрих Мерц во время заседания «Большой двадцатки» в Майами н",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-15T20:51:29+00:00",
+      "description": "❗️Ракети вдарили по звичайних цивільних обʼєктах – енергетиці, по торговельному центру, по звичайних машинах на дорогах в Києві та Дніпрі. Також в Дніпрі були удари по одному з підприємств. Ракетна за",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
+      "source_count": 2,
       "sources": [
         "astrapress",
-        "bazabazon",
-        "epoddubny",
-        "readovkanews",
-        "ukrpravda_news",
-        "wargonzo"
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-14T20:12:39+00:00",
-      "description": "Канцлер Німеччини Мерц, коментуючи виступ Путіна на саміті G20, заявив, що російський лідер вигадує виправдання, щоб уникнути мирних переговорів.\n\nНімецький лідер також зазначив, що російський правите",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-15T20:33:56+00:00",
+      "description": "❗️Нові удари балістикою по Павлограду та Дніпру  🫡https://t.me/operativnoZSU/\n\n❗️Внаслідок російського обстрілу загинула 37-річна жінка. Також горів автомобіль, — ОВА \n\nКрім цього, було вибито вікна у",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Павлоград",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
+      "source_count": 2,
       "sources": [
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-15T20:01:31+00:00",
+      "description": "❗️В Оболонському районі Києва сталось падіння уламків на проїжджу частину дороги, кіоски та автомобілі поруч. Попередньо, є постраждалі, — Кличко  🫡https://t.me/operativnoZSU/\n\nПопередньо, у Подільськ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
         "astrapress",
-        "bazabazon",
-        "epoddubny",
-        "readovkanews",
-        "ukrpravda_news",
-        "wargonzo"
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     }
@@ -186,45 +174,45 @@
   "country_counts": {
     "GB": 1,
     "RU": 9,
-    "UA": 21,
-    "US": 3
+    "UA": 29,
+    "US": 2
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 34,
+  "event_count": 41,
   "event_type_counts": {
-    "Military Offensive": 1,
-    "Military Operation": 4,
-    "Military Strike": 13,
-    "Political Development": 16
+    "Air Raid Alert": 1,
+    "Military Operation": 1,
+    "Military Strike": 28,
+    "Political Development": 11
   },
   "evidence_breakdown": {
     "cross_source_consistent_count": 16,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 18,
-    "rss_reports_not_independently_corroborated_count": 3
+    "not_independently_corroborated_count": 25,
+    "rss_reports_not_independently_corroborated_count": 6
   },
-  "generated_at": "2026-12-15T07:37:03Z",
+  "generated_at": "2026-12-16T03:12:45Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 34,
-  "not_verified_event_count": 18,
+  "new_since_previous_snapshot": 37,
+  "not_verified_event_count": 25,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 16,
-      "delta": 12,
-      "event_type": "Political Development",
+      "current_period": 28,
+      "delta": 15,
+      "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 4,
+      "previous_period": 13,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 3,
-    "telegram": 31
+    "rss": 6,
+    "telegram": 35
   },
   "top_locations": [
     {
@@ -234,54 +222,54 @@
     },
     {
       "country": "RU",
-      "events": 8,
+      "events": 7,
       "location": "Москва"
     },
     {
       "country": "UA",
-      "events": 5,
+      "events": 4,
       "location": "Запорожье"
     },
     {
+      "country": "UA",
+      "events": 4,
+      "location": "Днепр"
+    },
+    {
       "country": "US",
-      "events": 3,
+      "events": 2,
       "location": "Вашингтон"
     },
     {
       "country": "UA",
       "events": 2,
-      "location": "Днепр"
-    },
-    {
-      "country": "RU",
-      "events": 1,
-      "location": "Белгород"
+      "location": "Харьков"
     },
     {
       "country": "UA",
-      "events": 1,
-      "location": "Сумы"
-    },
-    {
-      "country": "UA",
-      "events": 1,
+      "events": 2,
       "location": "Дніпро"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Одесса"
     }
   ],
   "top_sources": {
     "RVvoenkor": 5,
     "astrapress": 7,
-    "bazabazon": 2,
-    "epoddubny": 2,
-    "kyivindependent_official": 4,
-    "operativnoZSU": 2,
-    "readovkanews": 2,
-    "rybar": 2,
-    "ukrpravda_news": 5,
-    "uniannet": 2,
-    "wargonzo": 3,
-    "Суспільне Новини": 2
+    "boris_rozhin": 2,
+    "exilenova_plus": 2,
+    "kyivindependent_official": 3,
+    "lost_armour": 2,
+    "odesa_typical": 1,
+    "operativnoZSU": 11,
+    "ukrpravda_news": 6,
+    "uniannet": 5,
+    "wargonzo": 2,
+    "Суспільне Новини": 6
   },
-  "window_end": "2026-12-15T07:37:03Z",
-  "window_start": "2026-12-14T07:37:03Z"
+  "window_end": "2026-12-16T03:12:45Z",
+  "window_start": "2026-12-15T03:12:45Z"
 }
