@@ -4,23 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 20,
-      "delta": 14,
+      "current_period": 28,
+      "delta": 17,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 6,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 12,
-      "delta": 9,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 11,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -28,228 +17,144 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-16T14:20:01+00:00",
-      "description": "РФ \"увязла\" и теряет 6–7 российских солдат в обмен на каждого погибшего украинского военного — Макрон\n \nЭммануэль Макрон на совместной пресс-конференции с Владимиром Зеленским подчеркнул, что оборона ",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "astrapress",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-16T14:05:22+00:00",
-      "description": "Путин признал «небольшой» дефицит топлива и заявил, что Россия продолжит закупать импортные нефтепродукты  «Дефицит топлива небольшой есть, но он не будет критическим», — сказал Путин на прямой линии,",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "astrapress",
-        "boris_rozhin",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-16T13:50:47+00:00",
-      "description": "Трамп призвал Зеленского приехать в Москву для переговоров с Путиным, — The Financial Times   Президент США Дональд Трамп во время 50-минутного телефонного разговора призвал Владимира Зеленского отпра",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "informnapalm",
-        "rybar",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-16T13:25:07+00:00",
-      "description": "Кокаиновый фюрер заявил, что готов провести трёхсторонние переговоры в Zoom с Владимиром Путиным и Дональдом Трампом после новогодних и рождественских праздников.\n\nТолько в Москве и только через нацио",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "astrapress",
-        "boris_rozhin",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-16T13:09:56+00:00",
-      "description": "❗️Постраждав водій: в Одесі вибухнула автівка.  Повідомлення про вибух автомобіля BMW на Люстдорфській дорозі в Київському районі Одеси надійшло на спецлінію 102 сьогодні вранці, — ЗМІ з посиланням на",
+      "date": "2026-12-16T22:14:58+00:00",
+      "description": "🤬 В Космическом районе Запорожья четверо пострадавших после российского удара, – местные каналы\n\nСреди пострадавших — 3-летний мальчик. Всем раненым оказывается необходимая медицинская помощь.\n\nУНИАН ",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Харьков",
+      "location": "Запорожье",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "astrapress",
-        "operativnoZSU"
+        "uniannet",
+        "wargonzo"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-16T12:30:01+00:00",
-      "description": "‼️🇷🇺🇺🇦 «Где угодно», только не в Москве: Зеленский предложил Путину и Трампу переговоры в Zoom\n\n▪️ Зеленский заявил о готовности к трёхсторонним переговорам с президентами России и США после новогодни",
+      "date": "2026-12-16T20:01:24+00:00",
+      "description": "У Лубенському районі Полтавської області російський безпілотник влучив в автомобіль, внаслідок чого загинули двоє людей\n\n📰 підписатися",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Бердянськ",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "exilenova_plus",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-16T19:45:24+00:00",
+      "description": "Зеленський прибув до Брюсселя, де упродовж двох днів проведе переговори з європейськими партнерами щодо подальшої підтримки України\n\n📰 підписатися",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 5,
+      "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-16T17:01:01+00:00",
+      "description": "Два человека погибли на трассе в Запорожской области\n\nПротивник ударил по гражданскому грузовому автомобилю в районе села Лиманское Запорожской области, сообщил губернатор. Два человека, которые были ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "uniannet",
+        "wargonzo"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-16T15:47:01+00:00",
+      "description": "Рашики відхилили пропозицію Зеленського провести тристоронню зустріч онлайн Зеленський -Трамп-путін\n\nНавіщо спілкуватися онлайн, якщо можна приїхати до москви й поговорити особисто, — пєсков\n\nhttps://",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
         "informnapalm",
+        "operativnoZSU",
         "rybar",
         "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-16T10:06:01+00:00",
-      "description": "🇵🇱 Президент Польщі Навроцький заявив, що відчував недовіру та демонстрував несхвалення під час виступу Путіна на саміті G20 у Флориді.\n\nВін зазначив, що фотографія, на якій під час пленарної сесії са",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "astrapress",
-        "boris_rozhin",
-        "readovkanews",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
       "country": "UA",
-      "date": "2026-12-16T09:56:01+00:00",
-      "description": "Зеленський повідомив, що у середу, 16 грудня, українська переговорна група вирушить до кордону із Білоруссю для зустрічі зі спецпосланцями президента США Віткоффом та Кушнером.\n\nЗа його словами, украї",
-      "event_type": "Political Development",
+      "date": "2026-12-16T15:10:05+00:00",
+      "description": "Автомобіль на російській реєстрації влетів у БПЛА в районі окупованого Бердянська.",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-16T08:47:15+00:00",
-      "description": "Військовий оглядач Ігаль Левін звернув увагу на заяву Зеленського про те, що американська адміністрація намагається зберегти обличчя Путіна не лише політично, а й перед історією.\n\nТа на нашу думку, Ва",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "informnapalm",
-        "rybar"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-16T06:19:27+00:00",
-      "description": "❗️Путин не будет оглашать послание Федеральному собранию до конца 2026 года\n\nОб этом сообщил Дмитрий Песков «Ведомостям». По словам пресс-секретаря президента, «оно будет тогда, когда примет решение г",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
+      "location": "Бердянськ",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "readovkanews",
+        "exilenova_plus",
         "ukrpravda_news"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 10,
+  "corroborated_event_count": 7,
   "country_counts": {
-    "RU": 6,
-    "UA": 25,
-    "US": 1
+    "BE": 1,
+    "RU": 1,
+    "UA": 30,
+    "US": 2
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 32,
+  "event_count": 34,
   "event_type_counts": {
-    "Military Strike": 20,
-    "Political Development": 12
+    "Military Strike": 28,
+    "Political Development": 6
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 10,
+    "cross_source_consistent_count": 7,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 22,
-    "rss_reports_not_independently_corroborated_count": 7
+    "not_independently_corroborated_count": 27,
+    "rss_reports_not_independently_corroborated_count": 5
   },
-  "generated_at": "2026-12-16T14:30:39Z",
+  "generated_at": "2026-12-16T22:21:51Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 24,
-  "not_verified_event_count": 22,
+  "new_since_previous_snapshot": 26,
+  "not_verified_event_count": 27,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 20,
-      "delta": 14,
+      "current_period": 28,
+      "delta": 17,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 6,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 12,
-      "delta": 9,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 11,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 7,
-    "telegram": 25
+    "rss": 5,
+    "telegram": 29
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 11,
-      "location": "Киев"
+      "events": 6,
+      "location": "Запорожье"
     },
     {
       "country": "UA",
@@ -257,50 +162,50 @@
       "location": "Харьков"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 5,
-      "location": "Москва"
+      "location": "Киев"
     },
     {
       "country": "UA",
       "events": 3,
-      "location": "Запорожье"
-    },
-    {
-      "country": "US",
-      "events": 1,
-      "location": "Вашингтон"
-    },
-    {
-      "country": "RU",
-      "events": 1,
-      "location": "Пермь"
+      "location": "Полтава"
     },
     {
       "country": "UA",
-      "events": 1,
+      "events": 2,
+      "location": "Kharkiv"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Бердянськ"
+    },
+    {
+      "country": "UA",
+      "events": 2,
       "location": "Одесса"
     },
     {
-      "country": "UA",
-      "events": 1,
-      "location": "Харків"
+      "country": "US",
+      "events": 2,
+      "location": "Вашингтон"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 2,
-    "astrapress": 3,
-    "boris_rozhin": 2,
-    "dva_majors": 1,
-    "kyivindependent_official": 3,
-    "lost_armour": 2,
-    "operativnoZSU": 2,
+    "RVvoenkor": 3,
+    "astrapress": 4,
+    "dva_majors": 2,
+    "kyivindependent_official": 5,
+    "operativnoZSU": 1,
     "rybar": 3,
-    "ukrpravda_news": 2,
-    "uniannet": 3,
-    "Суспільне Новини": 6,
-    "УНІАН": 1
+    "ukrpravda_news": 5,
+    "uniannet": 2,
+    "voenkorKotenok": 1,
+    "wargonzo": 1,
+    "Суспільне Новини": 3,
+    "Українська правда": 1
   },
-  "window_end": "2026-12-16T14:30:39Z",
-  "window_start": "2026-12-15T14:30:39Z"
+  "window_end": "2026-12-16T22:21:51Z",
+  "window_start": "2026-12-15T22:21:51Z"
 }
