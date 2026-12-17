@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 52,
-      "delta": 47,
+      "current_period": 49,
+      "delta": 49,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 5,
+      "previous_period": 0,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,132 +17,58 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-16T22:14:58+00:00",
-      "description": "🤬 В Космическом районе Запорожья четверо пострадавших после российского удара, – местные каналы\n\nСреди пострадавших — 3-летний мальчик. Всем раненым оказывается необходимая медицинская помощь.\n\nУНИАН ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "uniannet",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-16T20:01:24+00:00",
-      "description": "У Лубенському районі Полтавської області російський безпілотник влучив в автомобіль, внаслідок чого загинули двоє людей\n\n📰 підписатися",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Бердянськ",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "exilenova_plus",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-16T19:45:24+00:00",
-      "description": "Зеленський прибув до Брюсселя, де упродовж двох днів проведе переговори з європейськими партнерами щодо подальшої підтримки України\n\n📰 підписатися",
+      "date": "2026-12-16T23:15:01+00:00",
+      "description": "✈️ Украина в будущем может получить до 150 французских истребителей Rafale, – Зеленский\n\nОб этом президент заявил в интервью французскому телеканалу BFMTV, говоря о сотрудничестве с авиастроительной к",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
+        "astrapress",
         "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-16T17:01:01+00:00",
-      "description": "Два человека погибли на трассе в Запорожской области\n\nПротивник ударил по гражданскому грузовому автомобилю в районе села Лиманское Запорожской области, сообщил губернатор. Два человека, которые были ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "uniannet",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-16T15:47:01+00:00",
-      "description": "Рашики відхилили пропозицію Зеленського провести тристоронню зустріч онлайн Зеленський -Трамп-путін\n\nНавіщо спілкуватися онлайн, якщо можна приїхати до москви й поговорити особисто, — пєсков\n\nhttps://",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "informnapalm",
-        "operativnoZSU",
-        "rybar",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-16T15:10:05+00:00",
-      "description": "Автомобіль на російській реєстрації влетів у БПЛА в районі окупованого Бердянська.",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Бердянськ",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "exilenova_plus",
-        "ukrpravda_news"
+        "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 7,
+  "corroborated_event_count": 8,
   "country_counts": {
     "BE": 1,
-    "RU": 5,
-    "UA": 52,
+    "RU": 7,
+    "UA": 50,
     "US": 2
   },
   "editorially_fact_checked_count": 0,
   "event_count": 60,
   "event_type_counts": {
+    "Air Raid Alert": 1,
     "Military Offensive": 2,
-    "Military Strike": 52,
-    "Political Development": 6
+    "Military Operation": 1,
+    "Military Strike": 49,
+    "Political Development": 7
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 7,
+    "cross_source_consistent_count": 8,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 53,
+    "not_independently_corroborated_count": 52,
     "rss_reports_not_independently_corroborated_count": 28
   },
-  "generated_at": "2026-12-16T22:21:51Z",
+  "generated_at": "2026-12-17T02:40:06Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 26,
-  "not_verified_event_count": 53,
+  "new_since_previous_snapshot": 6,
+  "not_verified_event_count": 52,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 52,
-      "delta": 47,
+      "current_period": 49,
+      "delta": 49,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 5,
+      "previous_period": 0,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -154,12 +80,12 @@
   "top_locations": [
     {
       "country": "UA",
-      "events": 12,
+      "events": 11,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 10,
+      "events": 9,
       "location": "Запорожье"
     },
     {
@@ -178,6 +104,11 @@
       "location": "Полтава"
     },
     {
+      "country": "RU",
+      "events": 2,
+      "location": "Рязань"
+    },
+    {
       "country": "UA",
       "events": 2,
       "location": "Kharkiv"
@@ -186,27 +117,22 @@
       "country": "UA",
       "events": 2,
       "location": "Бердянськ"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Одесса"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 3,
-    "The Kyiv Independent": 2,
-    "astrapress": 4,
+    "RVvoenkor": 2,
+    "astrapress": 5,
+    "bazabazon": 2,
     "dva_majors": 2,
-    "kyivindependent_official": 5,
+    "kyivindependent_official": 4,
     "lost_armour": 2,
     "rybar": 3,
-    "ukrpravda_news": 5,
-    "uniannet": 2,
+    "ukrpravda_news": 4,
+    "uniannet": 3,
     "Суспільне Новини": 16,
     "УНІАН": 4,
     "Українська правда": 6
   },
-  "window_end": "2026-12-16T22:21:51Z",
-  "window_start": "2026-12-09T22:21:51Z"
+  "window_end": "2026-12-17T02:40:06Z",
+  "window_start": "2026-12-10T02:40:06Z"
 }
