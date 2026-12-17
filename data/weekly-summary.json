@@ -4,19 +4,19 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 49,
-      "delta": 47,
+      "current_period": 47,
+      "delta": 44,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
     {
       "classification": "analytical_signal",
-      "current_period": 9,
-      "delta": 9,
+      "current_period": 8,
+      "delta": 8,
       "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -28,170 +28,78 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-17T15:25:08+00:00",
-      "description": "Интенсивность ударов Киева по гражданским объектам в России увеличилась в 5 раз, заявил министр обороны Андрей Белоусов на расширенной Коллегии Минобороны РФ. Если в начале года ВСУ применяли в средне",
+      "date": "2026-12-17T19:53:42+00:00",
+      "description": "🗣️У новому випуску \"УП. Чат\" говоримо про діяльність так званої \"Партії миру\" у Відні та заяву Путіна про Тупицького, контроль за оборонними закупівлями й довгострокові контракти Fire Point, загальну ",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "readovkanews",
-        "voenkorKotenok"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-17T14:19:21+00:00",
-      "description": "В Запорожье из-за повреждений полностью перекрыли плотину ДнепроГЭС \n\nПлотина ДнепроГЭС в настоящее время полностью перекрыта из-за повреждений, нанесенных в результате российских атак. Когда ее восст",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-17T12:15:12+00:00",
-      "description": "Минимум четыре человека пострадали в результате российских атак в Запорожье, — ОВА  «Враг атаковал Вознесеновский район Запорожья. Один человек ранен. Снова циничный удар по людям. Жилой район. Повреж",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
+        "ukrpravda_news",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-17T11:01:03+00:00",
-      "description": "Европа нацелилась на Калининград  Европейские лидеры обсуждают планы дестабилизации обстановки вокруг Калининградской области - вплоть до её блокады и возможной аннексии, заявили в Минобороны РФ. По з",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "readovkanews",
-        "voenkorKotenok"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-17T10:31:01+00:00",
-      "description": "Новогоднее перемирие не предусматривает прекращения огня в Чёрном море\n\nРождественское и новогоднее перемирия не предусматривают отдельных условий для Чёрного моря, следует из заявления Дмитрия Песков",
+      "date": "2026-12-17T16:07:49+00:00",
+      "description": "СВО, НАТО, Третья мировая, стратегическое поражение и так далее: в рашке проходит расширенное заседание дурки коллегии Минобороны с участием Путина и Белоусова    Основные заявления и тезисы:  💩 НАТО ",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "dva_majors",
-        "epoddubny",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-17T10:02:03+00:00",
-      "description": "Удары и объективный контроль состояния Вантового моста в Запорожье.   \"Пеларгония\" перфорирует качественно, необходимо еще буквально несколько попаданий для окончательного вывода объекта из эксплуатац",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "lost_armour",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-17T07:23:52+00:00",
-      "description": "Рязань .. другой ракурс удара ,, предположительно по тяговой ж/д подстанции \"Лесок\"\n1🔥945👍122❤73🤬32💩15⚡12👎12👏9🤩6🤡6😡5\n  \n  \n    72.5K views07:23",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Рязань",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "exilenova_plus",
-        "supernova_plus"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-17T01:50:49+00:00",
-      "description": "Рязань, местные сообщают об атаке.\n1🔥4.86K👍479231❤122🎉70😍48🤗30🤣28🤬27🍌22😭8\n  \n  \n    139K views01:50",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Рязань",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "exilenova_plus",
-        "supernova_plus"
+        "ukrpravda_news",
+        "uniannet",
+        "voenkorKotenok"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 9,
+  "corroborated_event_count": 7,
   "country_counts": {
-    "GB": 1,
-    "PL": 1,
-    "RU": 11,
-    "UA": 49,
+    "RU": 13,
+    "UA": 46,
     "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 63,
+  "event_count": 60,
   "event_type_counts": {
     "Military Offensive": 3,
     "Military Operation": 2,
-    "Military Strike": 49,
-    "Political Development": 9
+    "Military Strike": 47,
+    "Political Development": 8
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 9,
+    "cross_source_consistent_count": 7,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 54,
-    "rss_reports_not_independently_corroborated_count": 33
+    "not_independently_corroborated_count": 53,
+    "rss_reports_not_independently_corroborated_count": 32
   },
-  "generated_at": "2026-12-17T15:41:02Z",
+  "generated_at": "2026-12-17T20:02:53Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 30,
-  "not_verified_event_count": 54,
+  "new_since_previous_snapshot": 15,
+  "not_verified_event_count": 53,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 49,
-      "delta": 47,
+      "current_period": 47,
+      "delta": 44,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
     {
       "classification": "analytical_signal",
-      "current_period": 9,
-      "delta": 9,
+      "current_period": 8,
+      "delta": 8,
       "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -201,13 +109,13 @@
     }
   ],
   "source_type_counts": {
-    "rss": 33,
-    "telegram": 30
+    "rss": 32,
+    "telegram": 28
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 14,
+      "events": 11,
       "location": "Киев"
     },
     {
@@ -216,24 +124,19 @@
       "location": "Запорожье"
     },
     {
-      "country": "UA",
-      "events": 6,
-      "location": "Харьков"
-    },
-    {
       "country": "RU",
-      "events": 4,
+      "events": 6,
       "location": "Москва"
     },
     {
-      "country": "RU",
-      "events": 4,
-      "location": "Рязань"
+      "country": "UA",
+      "events": 5,
+      "location": "Харьков"
     },
     {
       "country": "UA",
       "events": 3,
-      "location": "Kharkiv"
+      "location": "Славянск"
     },
     {
       "country": "UA",
@@ -241,25 +144,30 @@
       "location": "Полтава"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 2,
-      "location": "Бердянськ"
+      "location": "Липецьк"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Таганрог"
     }
   ],
   "top_sources": {
     "The Kyiv Independent": 5,
-    "astrapress": 2,
-    "boris_rozhin": 2,
+    "dva_majors": 2,
     "exilenova_plus": 4,
-    "kyivindependent_official": 5,
-    "lost_armour": 4,
-    "readovkanews": 3,
-    "supernova_plus": 2,
+    "kyivindependent_official": 3,
+    "lost_armour": 7,
+    "operativnoZSU": 2,
+    "readovkanews": 2,
+    "ukrpravda_news": 1,
     "wargonzo": 2,
-    "Суспільне Новини": 17,
+    "Суспільне Новини": 16,
     "УНІАН": 4,
     "Українська правда": 7
   },
-  "window_end": "2026-12-17T15:41:02Z",
-  "window_start": "2026-12-10T15:41:02Z"
+  "window_end": "2026-12-17T20:02:53Z",
+  "window_start": "2026-12-10T20:02:53Z"
 }
