@@ -1,11 +1,29 @@
 {
   "category_counts": {
-    "diplomacy": 24,
-    "economy": 5,
+    "diplomacy": 23,
+    "economy": 4,
     "humanitarian": 19
   },
-  "generated_at": "2026-12-17T02:30:58Z",
+  "generated_at": "2026-12-17T09:57:39Z",
   "items": [
+    {
+      "category": "humanitarian",
+      "date": "2026-12-17T08:57:23Z",
+      "id": "cb1039f42379635bac86",
+      "publisher": "Европейский парламент",
+      "source_id": "european_parliament",
+      "title": "Press release - Regional funds post-2028: MEPs want funding in housing, urban and rural areas",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49240/"
+    },
+    {
+      "category": "diplomacy",
+      "date": "2026-12-17T07:33:00Z",
+      "id": "0715fe4f0738b55f9806",
+      "publisher": "Европейский парламент",
+      "source_id": "european_parliament",
+      "title": "Press release - EP TODAY",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324/"
+    },
     {
       "category": "diplomacy",
       "date": "2026-12-16T22:33:00Z",
@@ -287,15 +305,6 @@
     },
     {
       "category": "diplomacy",
-      "date": "2026-12-14T14:03:00Z",
-      "id": "7c991b5ddd85f4b27f50",
-      "publisher": "Европейский парламент",
-      "source_id": "european_parliament",
-      "title": "Press release - EP TODAY",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49321/"
-    },
-    {
-      "category": "diplomacy",
       "date": "2026-12-14T12:00:00Z",
       "id": "7444556e2b19c871e03b",
       "publisher": "Новости ООН",
@@ -347,15 +356,6 @@
       "source_id": "un_global",
       "title": "Serbia: UN official calls for investigation after deadly blast",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168995"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-14T10:03:36Z",
-      "id": "2ebb97e9e80320eea531",
-      "publisher": "Европейский парламент",
-      "source_id": "european_parliament",
-      "title": "Press release - Press briefing on this week’s plenary session",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49320/"
     },
     {
       "category": "humanitarian",
@@ -419,24 +419,6 @@
       "source_id": "un_global",
       "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168984"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-10T12:00:00Z",
-      "id": "a18f7204673dd28c1152",
-      "publisher": "Новости ООН — устойчивое развитие",
-      "source_id": "un_sdg",
-      "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977"
-    },
-    {
-      "category": "economy",
-      "date": "2026-12-10T07:00:00Z",
-      "id": "9bdec589b5139cd0e5bb",
-      "publisher": "Европейский центральный банк",
-      "source_id": "ecb",
-      "title": "Frank Elderson: Interview with Milano Finanza",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
     }
   ],
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
@@ -453,7 +435,7 @@
       "id": "european_parliament",
       "items_included": 19,
       "items_seen": 20,
-      "latest_item_at": "2026-12-16T22:33:00Z",
+      "latest_item_at": "2026-12-17T08:57:23Z",
       "publisher": "Европейский парламент",
       "status": "ok"
     },
@@ -467,7 +449,7 @@
     },
     {
       "id": "ecb",
-      "items_included": 3,
+      "items_included": 2,
       "items_seen": 15,
       "latest_item_at": "2026-12-14T16:40:00Z",
       "publisher": "Европейский центральный банк",
@@ -482,12 +464,13 @@
       "status": "ok"
     },
     {
+      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
-      "items_included": 1,
-      "items_seen": 30,
-      "latest_item_at": "2026-12-10T12:00:00Z",
+      "items_included": 0,
+      "items_seen": 0,
+      "latest_item_at": null,
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "un_global",
