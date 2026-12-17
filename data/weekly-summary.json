@@ -4,23 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 47,
-      "delta": 44,
+      "current_period": 51,
+      "delta": 50,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -28,11 +17,41 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-17T19:53:42+00:00",
-      "description": "🗣️У новому випуску \"УП. Чат\" говоримо про діяльність так званої \"Партії миру\" у Відні та заяву Путіна про Тупицького, контроль за оборонними закупівлями й довгострокові контракти Fire Point, загальну ",
-      "event_type": "Political Development",
+      "date": "2026-12-17T22:31:01+00:00",
+      "description": "🔥 Дроны атаковали военный аэродром под Липецком, – osint-каналы\n\nНа авиабазе «Липецк-2» базируются боевые самолеты Су-34, Су-35, Су-30 и МиГ-31, которые россия использует для подготовки пилотов и удар",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Липецк",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-17T21:55:55+00:00",
+      "description": "Три человека пострадали при российской атаке по Днепру. Также повреждены лицей, ресторан и собор, — власти\n\n«По меньшей мере, три человека получили ранения во время атаки на Днепр. Мужчину и женщину г",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Днепр",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-17T21:18:35+00:00",
+      "description": "💥 У Липецькій області РФ зафіксували вибух в районі військового аеродрому \"Липецьк-2\". OSINT-аналітики Astra встановили, що БпЛА вибухнув у селі Косирівка за кілька кілометрів на південь від аеродрому",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Липецьк",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
@@ -43,89 +62,92 @@
     },
     {
       "country": "RU",
-      "date": "2026-12-17T16:07:49+00:00",
-      "description": "СВО, НАТО, Третья мировая, стратегическое поражение и так далее: в рашке проходит расширенное заседание дурки коллегии Минобороны с участием Путина и Белоусова    Основные заявления и тезисы:  💩 НАТО ",
-      "event_type": "Political Development",
+      "date": "2026-12-17T21:18:35+00:00",
+      "description": "💥 У Липецькій області РФ зафіксували вибух в районі військового аеродрому \"Липецьк-2\". OSINT-аналітики Astra встановили, що БпЛА вибухнув у селі Косирівка за кілька кілометрів на південь від аеродрому",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Липецк",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         "ukrpravda_news",
-        "uniannet",
-        "voenkorKotenok"
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-17T20:48:17+00:00",
+      "description": "Російська армія атакувала Дніпро БпЛА — відомо про трьох постраждалих, виникла пожежа на парковці, пошкоджений храм.\n\nМер Філатов додав, що росіяни вдарили поруч з центральним собором московського пат",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Днепр",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 7,
+  "corroborated_event_count": 10,
   "country_counts": {
-    "RU": 13,
-    "UA": 46,
+    "RU": 15,
+    "UA": 50,
     "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 60,
+  "event_count": 66,
   "event_type_counts": {
     "Military Offensive": 3,
-    "Military Operation": 2,
-    "Military Strike": 47,
-    "Political Development": 8
+    "Military Operation": 5,
+    "Military Strike": 51,
+    "Political Development": 7
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 7,
+    "cross_source_consistent_count": 10,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 53,
-    "rss_reports_not_independently_corroborated_count": 32
+    "not_independently_corroborated_count": 56,
+    "rss_reports_not_independently_corroborated_count": 31
   },
-  "generated_at": "2026-12-17T20:02:53Z",
+  "generated_at": "2026-12-17T23:35:02Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 15,
-  "not_verified_event_count": 53,
+  "new_since_previous_snapshot": 11,
+  "not_verified_event_count": 56,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 47,
-      "delta": 44,
+      "current_period": 51,
+      "delta": 50,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 32,
-    "telegram": 28
+    "rss": 31,
+    "telegram": 35
   },
   "top_locations": [
     {
       "country": "UA",
       "events": 11,
-      "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 9,
       "location": "Запорожье"
     },
     {
+      "country": "UA",
+      "events": 10,
+      "location": "Киев"
+    },
+    {
       "country": "RU",
-      "events": 6,
+      "events": 5,
       "location": "Москва"
     },
     {
@@ -135,39 +157,39 @@
     },
     {
       "country": "UA",
+      "events": 4,
+      "location": "Днепр"
+    },
+    {
+      "country": "RU",
       "events": 3,
-      "location": "Славянск"
+      "location": "Липецьк"
     },
     {
       "country": "UA",
       "events": 3,
-      "location": "Полтава"
+      "location": "Дніпро"
     },
     {
-      "country": "RU",
-      "events": 2,
-      "location": "Липецьк"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Таганрог"
+      "country": "UA",
+      "events": 3,
+      "location": "Славянск"
     }
   ],
   "top_sources": {
+    "RVvoenkor": 3,
     "The Kyiv Independent": 5,
+    "astrapress": 2,
     "dva_majors": 2,
     "exilenova_plus": 4,
     "kyivindependent_official": 3,
     "lost_armour": 7,
     "operativnoZSU": 2,
-    "readovkanews": 2,
-    "ukrpravda_news": 1,
-    "wargonzo": 2,
+    "ukrpravda_news": 5,
     "Суспільне Новини": 16,
     "УНІАН": 4,
-    "Українська правда": 7
+    "Українська правда": 6
   },
-  "window_end": "2026-12-17T20:02:53Z",
-  "window_start": "2026-12-10T20:02:53Z"
+  "window_end": "2026-12-17T23:35:02Z",
+  "window_start": "2026-12-10T23:35:02Z"
 }
