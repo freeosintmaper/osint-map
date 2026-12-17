@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-17T08:24:42Z",
+      "description": "Водій проїхав на червоне під час ракетної атаки в Києві: поліція вважає, що врятувала йому життя",
+      "event_type": "Military Strike",
+      "id": "rss-6e6281fa6496426469-524c8a",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "location": "Киев",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-12-17T08:24:42Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/kyiv/1466386-vodij-proihav-na-cervone-pid-cas-raketnoi-ataki-v-kievi-policia-vvazae-so-vratuvala-jomu-zitta/"
+        }
+      ],
+      "url": "https://suspilne.media/kyiv/1466386-vodij-proihav-na-cervone-pid-cas-raketnoi-ataki-v-kievi-policia-vvazae-so-vratuvala-jomu-zitta/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_ukrpravda",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -789,55 +817,55 @@
     "rss_bbc_ukrainian": {
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
-      "items_seen": 20,
-      "last_attempt": "2026-12-17T02:40:01Z",
+      "items_seen": 19,
+      "last_attempt": "2026-12-17T08:57:38Z",
       "last_error": null,
-      "last_success": "2026-12-17T02:40:01Z",
-      "latest_item_at": "2026-12-16T18:07:28Z",
+      "last_success": "2026-12-17T08:57:38Z",
+      "latest_item_at": "2026-12-17T07:18:53Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2026-12-17T02:40:01Z",
+      "last_attempt": "2026-12-17T08:57:38Z",
       "last_error": null,
-      "last_success": "2026-12-17T02:40:01Z",
-      "latest_item_at": "2026-12-17T01:03:47Z",
+      "last_success": "2026-12-17T08:57:38Z",
+      "latest_item_at": "2026-12-17T07:18:57Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 1,
+      "events_mapped": 2,
       "items_seen": 50,
-      "last_attempt": "2026-12-17T02:40:01Z",
+      "last_attempt": "2026-12-17T08:57:38Z",
       "last_error": null,
-      "last_success": "2026-12-17T02:40:01Z",
-      "latest_item_at": "2026-12-16T22:29:10Z",
+      "last_success": "2026-12-17T08:57:38Z",
+      "latest_item_at": "2026-12-17T08:55:00Z",
       "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 1,
       "items_seen": 20,
-      "last_attempt": "2026-12-17T02:40:01Z",
+      "last_attempt": "2026-12-17T08:57:38Z",
       "last_error": null,
-      "last_success": "2026-12-17T02:40:01Z",
-      "latest_item_at": "2026-12-17T00:38:00Z",
+      "last_success": "2026-12-17T08:57:38Z",
+      "latest_item_at": "2026-12-17T07:36:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
-      "events_mapped": 1,
+      "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-12-17T02:40:01Z",
+      "last_attempt": "2026-12-17T08:57:38Z",
       "last_error": null,
-      "last_success": "2026-12-17T02:40:01Z",
-      "latest_item_at": "2026-12-17T01:45:00Z",
+      "last_success": "2026-12-17T08:57:38Z",
+      "latest_item_at": "2026-12-17T08:50:59Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-17T02:40:01Z",
+  "generated_at": "2026-12-17T08:57:38Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }

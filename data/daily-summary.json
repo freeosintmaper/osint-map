@@ -12,52 +12,153 @@
       "previous_period": 9,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 8,
+      "delta": 7,
+      "event_type": "Political Development",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 1,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
     }
   ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-16T23:15:01+00:00",
-      "description": "✈️ Украина в будущем может получить до 150 французских истребителей Rafale, – Зеленский\n\nОб этом президент заявил в интервью французскому телеканалу BFMTV, говоря о сотрудничестве с авиастроительной к",
+      "country": "RU",
+      "date": "2026-12-17T05:40:18+00:00",
+      "description": "‼️🇷🇺🏴‍☠️ Враг ночью атаковал Рязанскую и Воронежскую области, а также Ставропольский край\n\n▪️ В Рязанской области в результате массированной атаки украинских БПЛА пострадали пять человек, среди них дв",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Воронеж",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "bazabazon"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-17T05:30:30+00:00",
+      "description": "Лидеры ЕС прямо возразили Трампу,  заявив, что он сильно заблуждается, считая Киев виновным в продолжении войны\n\nПредседатель Европейского совета Антониу Кошта заявил, что никто не хочет мира больше, ",
       "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "exilenova_plus",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-17T05:16:26+00:00",
+      "description": "В Запорожье до 17 возросло количество пострадавших от российских атак, — ОВА  И.о. главы Запорожской ОВА Михаил Семикин сообщил, что в Космическом районе пострадали 15 человек. Среди них один ребенок,",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-17T04:35:09+00:00",
+      "description": "Пять человек, в том числе двое детей, получили ранения при массированной атаке беспилотников на Рязанскую область. Повреждены квартиры в многоэтажном доме.\n\nСостояние пострадавших оценивается как удов",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Воронеж",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "bazabazon"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-17T04:05:26+00:00",
+      "description": "🤬 В Космическом районе Запорожья четверо пострадавших после российского удара, – местные каналы  Среди пострадавших — 3-летний мальчик. Всем раненым оказывается необходимая медицинская помощь.  УНИАН ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-16T22:14:58+00:00",
+      "description": "🤬 В Космическом районе Запорожья четверо пострадавших после российского удара, – местные каналы\n\nСреди пострадавших — 3-летний мальчик. Всем раненым оказывается необходимая медицинская помощь.\n\nУНИАН ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Харков",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-16T17:01:01+00:00",
+      "description": "Два человека погибли на трассе в Запорожской области\n\nПротивник ударил по гражданскому грузовому автомобилю в районе села Лиманское Запорожской области, сообщил губернатор. Два человека, которые были ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Бердянськ",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "astrapress",
-        "operativnoZSU",
-        "uniannet"
+        "exilenova_plus",
+        "ukrpravda_news",
+        "wargonzo"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 8,
+  "corroborated_event_count": 10,
   "country_counts": {
-    "BE": 1,
-    "RU": 4,
-    "UA": 28,
-    "US": 2
+    "GB": 1,
+    "RU": 7,
+    "UA": 24,
+    "US": 4
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 35,
+  "event_count": 36,
   "event_type_counts": {
     "Air Raid Alert": 1,
     "Military Operation": 1,
     "Military Strike": 26,
-    "Political Development": 7
+    "Political Development": 8
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 8,
+    "cross_source_consistent_count": 10,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 27,
-    "rss_reports_not_independently_corroborated_count": 5
+    "not_independently_corroborated_count": 26,
+    "rss_reports_not_independently_corroborated_count": 4
   },
-  "generated_at": "2026-12-17T02:40:06Z",
+  "generated_at": "2026-12-17T08:57:43Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 6,
-  "not_verified_event_count": 27,
+  "new_since_previous_snapshot": 18,
+  "not_verified_event_count": 26,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
@@ -70,11 +171,22 @@
       "previous_period": 9,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 8,
+      "delta": 7,
+      "event_type": "Political Development",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 1,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 5,
-    "telegram": 30
+    "rss": 4,
+    "telegram": 32
   },
   "top_locations": [
     {
@@ -84,54 +196,54 @@
     },
     {
       "country": "UA",
-      "events": 5,
+      "events": 4,
       "location": "Запорожье"
     },
     {
-      "country": "UA",
+      "country": "US",
       "events": 4,
-      "location": "Киев"
+      "location": "Вашингтон"
     },
     {
       "country": "UA",
       "events": 3,
-      "location": "Полтава"
+      "location": "Киев"
     },
     {
       "country": "RU",
-      "events": 2,
+      "events": 3,
       "location": "Рязань"
     },
     {
       "country": "UA",
+      "events": 3,
+      "location": "Бердянськ"
+    },
+    {
+      "country": "RU",
       "events": 2,
-      "location": "Kharkiv"
+      "location": "Воронеж"
     },
     {
       "country": "UA",
       "events": 2,
-      "location": "Бердянськ"
-    },
-    {
-      "country": "US",
-      "events": 2,
-      "location": "Вашингтон"
+      "location": "Харков"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 2,
-    "astrapress": 5,
+    "RVvoenkor": 3,
+    "astrapress": 3,
     "bazabazon": 2,
-    "boris_rozhin": 1,
-    "dva_majors": 2,
+    "exilenova_plus": 3,
     "kyivindependent_official": 4,
-    "rybar": 3,
+    "readovkanews": 1,
+    "rybar": 2,
     "supernova_plus": 1,
-    "ukrpravda_news": 4,
-    "uniannet": 3,
-    "Суспільне Новини": 3,
-    "Українська правда": 1
+    "ukrpravda_news": 6,
+    "uniannet": 5,
+    "wargonzo": 2,
+    "Суспільне Новини": 2
   },
-  "window_end": "2026-12-17T02:40:06Z",
-  "window_start": "2026-12-16T02:40:06Z"
+  "window_end": "2026-12-17T08:57:43Z",
+  "window_start": "2026-12-16T08:57:43Z"
 }
