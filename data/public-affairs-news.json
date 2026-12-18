@@ -1,55 +1,19 @@
 {
   "category_counts": {
-    "diplomacy": 27,
+    "diplomacy": 19,
     "economy": 5,
     "humanitarian": 1
   },
-  "generated_at": "2026-12-18T13:57:26Z",
+  "generated_at": "2026-12-18T18:58:16Z",
   "items": [
     {
       "category": "diplomacy",
-      "date": "2026-12-18T09:21:54Z",
-      "id": "090a5cef05abada16f80",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Happy holidays!",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972879/en"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-18T09:17:25Z",
-      "id": "0e3befbb7837512e9b47",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Europeans turn to the EU for stability, but the cost of living remains a concern",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972876/en"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-18T09:12:27Z",
-      "id": "0ba6c048907d331c8081",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Meet some of our Citizen Engagement Ambassadors",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972874/en"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-18T09:05:18Z",
-      "id": "8117ed28d56f5859f2da",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Youth Outreach Annual Meeting 2026",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972870/en"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-18T09:00:30Z",
-      "id": "3280b8c9a0a8e0695f93",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Relive the 6th Citizen Participation and Deliberative Democracy Festival",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972869/en"
+      "date": "2026-12-18T14:00:00Z",
+      "id": "10f4809a4a86bdd92a08",
+      "publisher": "Европейский центральный банк",
+      "source_id": "ecb",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
     },
     {
       "category": "economy",
@@ -59,42 +23,6 @@
       "source_id": "ecb",
       "title": "ECB wage tracker at 2.7% in 2027",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-17T15:35:59Z",
-      "id": "314af4491524c66cdf33",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Strengthening Europe's preparedness",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972776/en"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-17T15:29:12Z",
-      "id": "466c4dbfdaef6b035871",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Celebrating the first-ever Day of Intergenerational Fairness",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972768/en"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-17T14:50:13Z",
-      "id": "c4b0899d09cff78e7225",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Protect What Matters: Citizen participation in the Democracy Campaign",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972711/en"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-17T14:32:14Z",
-      "id": "f4b92d65e38f2b1b5a78",
-      "publisher": "Европейская комиссия",
-      "source_id": "eu_commission",
-      "title": "Citizens define the priorities for Europe’s democratic resilience",
-      "url": "https://ec.europa.eu/newsroom/comm/redirection/item/972689/en"
     },
     {
       "category": "diplomacy",
@@ -307,12 +235,13 @@
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
   "source_health": [
     {
+      "error": "HTTP 500",
       "id": "eu_commission",
-      "items_included": 9,
-      "items_seen": 23,
-      "latest_item_at": "2026-12-18T09:21:54Z",
+      "items_included": 0,
+      "items_seen": 0,
+      "latest_item_at": null,
       "publisher": "Европейская комиссия",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "european_parliament",
@@ -332,9 +261,9 @@
     },
     {
       "id": "ecb",
-      "items_included": 5,
+      "items_included": 6,
       "items_seen": 15,
-      "latest_item_at": "2026-12-18T09:00:00Z",
+      "latest_item_at": "2026-12-18T14:00:00Z",
       "publisher": "Европейский центральный банк",
       "status": "ok"
     },
@@ -347,13 +276,12 @@
       "status": "ok"
     },
     {
-      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
       "items_included": 0,
-      "items_seen": 0,
+      "items_seen": 30,
       "latest_item_at": null,
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "error"
+      "status": "ok"
     },
     {
       "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
