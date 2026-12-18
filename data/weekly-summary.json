@@ -4,49 +4,105 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 60,
-      "delta": 57,
+      "current_period": 57,
+      "delta": 56,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-18T08:47:13+00:00",
-      "description": "📝Атаки ВСУ по Луганску в час-пик📝\n\nБуквально вчера мы подробно рассказывали о налётах дронов на гражданский транспорт и объекты в ЛНР. Практически каждый день Республика находится под ударом, и сегодн",
+      "country": "RU",
+      "date": "2026-12-18T15:25:10+00:00",
+      "description": "Крымский мост после ночной атаки не получил «критического ущерба», заявил вице-премьер Марат Хуснуллин\n\n«Критического ущерба не нанесено. Мы провели обследование. Да, риски есть, но считаем, что мост ",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Луганск",
+      "location": "Крым",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
-        "bazabazon",
-        "boris_rozhin",
-        "dva_majors",
-        "rybar"
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-18T15:21:51+00:00",
+      "description": "🙅🏻‍♂️ Зеленський заявив, що інформація видання Politico про те, що держсекретар США Рубіо не приймає його дзвінків, не відповідає дійсності.\n\nПрезидент зазначив, що посада Рубіо — це рівень глави МЗС,",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "ukrpravda_news",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-18T08:17:55+00:00",
-      "description": "«Власти» аннексированного Крыма подтвердили атаку на Крымский мост и остановку движения транспорта  «Противник вновь атаковал Крымский мост. На данный момент движение транспорта приостановлено, на мес",
+      "date": "2026-12-18T14:51:01+00:00",
+      "description": "‼️🇷🇺Первые кадры после атаки на Крымский мост: движение поездов восстановлено  ▪️Враг публикует первые спутниковые снимки Крымского моста после ночного налёта. ВСУ снова пытались атаковать арку, она у",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Крым",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 8,
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-18T14:13:37+00:00",
+      "description": "Украина предложила США провести новый раунд переговоров в Абу-Даби после новогодних праздников, - Зеленский\n\nПо его словам, дальнейшее решение зависит от американской стороны, которая должна обсудить ",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-18T13:15:58+00:00",
+      "description": "Вдень російські військові атакували цивільну інфраструктуру в Одеській області, внаслідок чого згоріли кілька вантажівок, легкових авто та мікроавтобус.\n\nІнформація про постраждалих не надходила\n\n📰 пі",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Одесса",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-18T12:26:57+00:00",
+      "description": "‼️🇷🇺Первые кадры после атаки на Крымский мост: движение поездов восстановлено\n\n▪️Враг публикует первые спутниковые снимки Крымского моста после ночного налёта. ВСУ снова пытались атаковать арку, она у",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Крым",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 6,
       "sources": [
         "RVvoenkor",
         "astrapress",
         "bazabazon",
-        "boris_rozhin",
-        "dva_majors",
         "exilenova_plus",
         "rybar",
         "wargonzo"
@@ -55,241 +111,137 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-18T08:03:34+00:00",
-      "description": "😱На острове Хортица в Запорожье горит храм Покрова Пресвятой Богородицы\n\nОн расположен на территории историко-культурного комплекса «Запорізька Січ». Церковь построили в 2000-х годах как копию казацки",
-      "event_type": "Military Operation",
+      "date": "2026-12-18T12:19:17+00:00",
+      "description": "В Одесской области прилет по автостоянке: сгорели 8 грузовиков и два легковых авто, — ГСЧС\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Одесса",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "operativnoZSU",
+        "ukrpravda_news",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-18T07:03:01+00:00",
-      "description": "Крымский мост вновь подвергся атаке, сообщил глава республики Сергей Аксенов. Движение транспорта через мост временно приостановлено.\n\nПо словам Аксенова, на месте работают все необходимые службы.\n\nДв",
+      "date": "2026-12-18T10:44:22+00:00",
+      "description": "Опубликованы спутниковые снимки после атаки на Крымский мост, повреждена железнодорожная арка  Тг-канал «Абсолютно надійне джерело» опубликовал спутниковые снимки Крымского моста, как утверждается, сд",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Крым",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 7,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "bazabazon",
-        "boris_rozhin",
-        "dva_majors",
-        "rybar",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-18T06:45:03+00:00",
-      "description": "В течение прошедшей ночи дежурными силами ПВО перехвачен и уничтожен 341 украинский беспилотный летательный аппарат самолетного типа над территориями Белгородской, Брянской, Курской, Липецкой, Ростовс",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Крым",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-18T06:35:01+00:00",
-      "description": "Сегодня утром в час пик, когда люди массово едут на работу и учебу, неонацисты цинично атаковали городское маршрутное такси в Луганске.\n\nПо предварительным данным, погибли 3 человека, ещё восемь ранен",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Луганск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "bazabazon",
-        "boris_rozhin",
-        "dva_majors",
-        "rybar"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-18T06:34:41+00:00",
-      "description": "Крымский мост подвергся атаке ВСУ — движение транспорта приостановлено.\n\nОб этом сообщил глава региона Сергей Аксёнов. На месте работают экстренные службы. Информация о последствиях атаки уточняется.\n",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Крым",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 7,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "bazabazon",
-        "boris_rozhin",
-        "dva_majors",
-        "rybar",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-18T06:33:35+00:00",
-      "description": "В результате российского удара по Запорожью 16 декабря погибла балерина Наталья Коробочка\n\nОб этом в Facebook сообщил Театр танца театральной платформы «Дом актера».\n\n«Во время российского обстрела 16",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Луганск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "bazabazon",
-        "dva_majors"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-18T05:50:01+00:00",
-      "description": "341 украинский беспилотник сбит за ночь над регионами РФ, аннексированным Крымом, Черным и Азовским морями, — Минобороны России\n\n«В течение прошедшей ночи дежурными силами ПВО перехвачен и уничтожен 3",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Крым",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-18T05:48:25+00:00",
-      "description": "Три человека погибли, восемь ранены при атаке ВСУ на микроавтобус в Луганске.\n\nПрилёт произошёл прямо в центре города в утренний час пик, когда люди ехали на работу и учёбу, сообщил глава ЛНР Леонид П",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Луганск",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 6,
       "sources": [
         "RVvoenkor",
         "astrapress",
         "bazabazon",
-        "boris_rozhin",
-        "dva_majors",
-        "rybar"
+        "exilenova_plus",
+        "rybar",
+        "wargonzo"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 14,
+  "corroborated_event_count": 10,
   "country_counts": {
-    "RU": 20,
-    "UA": 51
+    "RU": 16,
+    "UA": 53
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 71,
+  "event_count": 69,
   "event_type_counts": {
-    "Military Offensive": 3,
-    "Military Operation": 4,
-    "Military Strike": 60,
-    "Political Development": 4
+    "Military Offensive": 5,
+    "Military Operation": 2,
+    "Military Strike": 57,
+    "Political Development": 5
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 14,
+    "cross_source_consistent_count": 10,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 57,
-    "rss_reports_not_independently_corroborated_count": 29
+    "not_independently_corroborated_count": 59,
+    "rss_reports_not_independently_corroborated_count": 33
   },
-  "generated_at": "2026-12-18T08:54:38Z",
+  "generated_at": "2026-12-18T15:33:24Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 23,
-  "not_verified_event_count": 57,
+  "new_since_previous_snapshot": 28,
+  "not_verified_event_count": 59,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 60,
-      "delta": 57,
+      "current_period": 57,
+      "delta": 56,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 29,
-    "telegram": 42
+    "rss": 33,
+    "telegram": 36
   },
   "top_locations": [
+    {
+      "country": "UA",
+      "events": 13,
+      "location": "Запорожье"
+    },
     {
       "country": "UA",
       "events": 10,
       "location": "Киев"
     },
     {
-      "country": "UA",
-      "events": 9,
-      "location": "Запорожье"
-    },
-    {
       "country": "RU",
-      "events": 7,
+      "events": 6,
       "location": "Крым"
     },
     {
       "country": "UA",
-      "events": 5,
-      "location": "Луганск"
-    },
-    {
-      "country": "UA",
-      "events": 5,
+      "events": 4,
       "location": "Харьков"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 3,
-      "location": "Керчь"
-    },
-    {
-      "country": "RU",
-      "events": 3,
-      "location": "Москва"
+      "location": "Кримський"
     },
     {
       "country": "UA",
       "events": 3,
-      "location": "Днепр"
+      "location": "Славянск"
+    },
+    {
+      "country": "UA",
+      "events": 3,
+      "location": "Полтава"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Брянск"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 4,
-    "The Kyiv Independent": 5,
-    "astrapress": 8,
-    "boris_rozhin": 5,
-    "dva_majors": 3,
-    "exilenova_plus": 3,
+    "RVvoenkor": 3,
+    "The Kyiv Independent": 6,
+    "astrapress": 4,
+    "exilenova_plus": 5,
+    "kyivindependent_official": 3,
     "lost_armour": 7,
     "supernova_plus": 3,
-    "ukrpravda_news": 6,
-    "Суспільне Новини": 13,
+    "ukrpravda_news": 4,
+    "uniannet": 4,
+    "Суспільне Новини": 14,
     "УНІАН": 4,
-    "Українська правда": 7
+    "Українська правда": 8
   },
-  "window_end": "2026-12-18T08:54:38Z",
-  "window_start": "2026-12-11T08:54:38Z"
+  "window_end": "2026-12-18T15:33:24Z",
+  "window_start": "2026-12-11T15:33:24Z"
 }
