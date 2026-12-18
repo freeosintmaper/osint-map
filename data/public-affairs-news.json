@@ -4,7 +4,7 @@
     "economy": 4,
     "humanitarian": 19
   },
-  "generated_at": "2026-12-17T21:16:32Z",
+  "generated_at": "2026-12-18T00:47:59Z",
   "items": [
     {
       "category": "diplomacy",
@@ -518,12 +518,13 @@
       "status": "ok"
     },
     {
+      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
       "items_included": 0,
-      "items_seen": 30,
+      "items_seen": 0,
       "latest_item_at": null,
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "un_global",
