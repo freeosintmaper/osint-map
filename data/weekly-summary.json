@@ -4,116 +4,86 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 53,
-      "delta": 53,
+      "current_period": 48,
+      "delta": 46,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "attention_candidates": [
     {
+      "country": "US",
+      "date": "2026-12-19T19:28:34+00:00",
+      "description": "‼️🇺🇸🇺🇦 Демократы намерены заблокировать необходимое Пентагону финансирование, если Трамп не изменит политику по Украине и Ирану\n\n▪️Об этом Reuters заявил будущий глава комитета Сената США по междунаро",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-19T19:22:50+00:00",
+      "description": "❗️Внаслідок удару по Дніпровському району Запоріжжя загинула людина, — ОВА \n\n🫡https://t.me/operativnoZSU/",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "boris_rozhin",
+        "operativnoZSU"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-19T19:00:00+00:00",
+      "description": "Ещё удары по объектам энергетики в Запорожье",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "boris_rozhin"
+      ],
+      "status": "requires_human_review"
+    },
+    {
       "country": "UA",
       "date": "2026-12-19T18:47:00+00:00",
       "description": "‼️🇺🇦💥 Идёт массированная атака на энергетику Запорожья\n\n▪️ Удары наносятся беспилотниками и управляемыми авиабомбами.\n▪️ В нескольких районах города фиксируются скачки напряжения в электросети.\n⚠️Подп",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Харьков",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-19T18:20:21+00:00",
-      "description": "ВСУ ударили по автобусу в Запорожской области \n\nПротивник совершил целенаправленную атаку по служебному транспорту, который следовал по маршруту «Мелитополь — Геническ». \n\nВ салоне находилось 11 челов",
-      "event_type": "Military Strike",
-      "fact_checked": false,
       "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "uniannet",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-19T18:16:10+00:00",
-      "description": "Противником продолжается террор в отношении мирного населения Запорожской области. В 16 часов 40 минут на трассе Р-280 \"Новороссия\" в районе н.п. Акимовка была атакована гражданская \"Газель\". В ней ех",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Херсон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "dva_majors",
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-19T17:47:04+00:00",
-      "description": "В Запорожье ночью пытались чинить Вантовый мост, кинув на пробоины металлический настил. По ремонтникам прилетело, уничтожив автокран бригады. Хохлы подтянули пикап МОГ прямо на мост. Фактически продо",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
+        "RVvoenkor",
         "boris_rozhin",
-        "lost_armour"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-19T17:31:27+00:00",
-      "description": "В Брянской области из-за атак беспилотников погибли два человека, пятеро ранены\n\nГубернатор Брянской области Егор Ковальчук сообщил о двух погибших и пятерых раненых после атак беспилотников. Подробно",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Брянск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-19T16:23:52+00:00",
-      "description": "Сили оборони уразили ворога на Херсонщині, Донеччині та в Ростовській області рф, — Генштаб\n\n💥На ТОТ Херсонщини знищено ремонтний підрозділ противника.\n\n💥У районі Катеринівки на ТОТ Донеччини уражено ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Херсон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "dva_majors",
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
       "date": "2026-12-19T16:03:23+00:00",
       "description": "🔥 Сили оборони уразили ворога на Херсонщині, Донеччині та в Ростовській області рф\n\nУ ніч на 19 грудня окупанти втратили три опори, на яких тримається їхній наступ. Удари влучили в тих, хто повертає т",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Ростов-на-Дону",
+      "location": "Херсон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
@@ -121,108 +91,71 @@
         "operativnoZSU"
       ],
       "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-19T15:19:11+00:00",
-      "description": "Русня ударила по центру Запорожья. Пострадали жилые дома, - местные власти\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "uniannet",
-        "wargonzo"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-19T12:30:01+00:00",
-      "description": "Російські війська атакували мобільну вогневу групу протиповітряної оборони в Запоріжжі безпілотником з автоматичним наведенням на ціль.\n\nБескрестнов закликав українські мобільні вогневі групи враховув",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Херсон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "dva_majors",
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 14,
+  "corroborated_event_count": 12,
   "country_counts": {
-    "GB": 1,
-    "RU": 10,
-    "UA": 55,
-    "US": 1
+    "RU": 9,
+    "UA": 50,
+    "US": 2
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 67,
+  "event_count": 61,
   "event_type_counts": {
     "Military Offensive": 7,
-    "Military Operation": 2,
-    "Military Strike": 53,
+    "Military Operation": 1,
+    "Military Strike": 48,
     "Political Development": 5
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 14,
+    "cross_source_consistent_count": 12,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 53,
-    "rss_reports_not_independently_corroborated_count": 39
+    "not_independently_corroborated_count": 49,
+    "rss_reports_not_independently_corroborated_count": 36
   },
-  "generated_at": "2026-12-19T18:56:52Z",
+  "generated_at": "2026-12-19T21:52:26Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 16,
-  "not_verified_event_count": 53,
+  "new_since_previous_snapshot": 7,
+  "not_verified_event_count": 49,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 53,
-      "delta": 53,
+      "current_period": 48,
+      "delta": 46,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 39,
-    "telegram": 28
+    "rss": 36,
+    "telegram": 25
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 16,
+      "events": 17,
       "location": "Запорожье"
     },
     {
       "country": "UA",
-      "events": 9,
+      "events": 8,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 7,
+      "events": 5,
       "location": "Харьков"
     },
     {
       "country": "UA",
-      "events": 4,
+      "events": 3,
       "location": "Херсон"
-    },
-    {
-      "country": "UA",
-      "events": 4,
-      "location": "Харків"
     },
     {
       "country": "UA",
@@ -235,25 +168,30 @@
       "location": "Полтава"
     },
     {
+      "country": "US",
+      "events": 2,
+      "location": "Вашингтон"
+    },
+    {
       "country": "RU",
       "events": 2,
       "location": "Брянск"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 2,
+    "GeneralStaffZSU": 2,
+    "RVvoenkor": 3,
     "The Kyiv Independent": 7,
-    "astrapress": 6,
+    "astrapress": 4,
     "boris_rozhin": 3,
-    "kyivindependent_official": 2,
     "lost_armour": 4,
-    "operativnoZSU": 3,
-    "ukrpravda_news": 4,
+    "operativnoZSU": 4,
+    "ukrpravda_news": 2,
     "wargonzo": 2,
     "Суспільне Новини": 15,
-    "УНІАН": 4,
-    "Українська правда": 12
+    "УНІАН": 3,
+    "Українська правда": 10
   },
-  "window_end": "2026-12-19T18:56:52Z",
-  "window_start": "2026-12-12T18:56:52Z"
+  "window_end": "2026-12-19T21:52:26Z",
+  "window_start": "2026-12-12T21:52:26Z"
 }
