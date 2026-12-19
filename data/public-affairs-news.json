@@ -2,9 +2,9 @@
   "category_counts": {
     "diplomacy": 29,
     "economy": 5,
-    "humanitarian": 1
+    "humanitarian": 2
   },
-  "generated_at": "2026-12-19T18:34:48Z",
+  "generated_at": "2026-12-19T22:13:42Z",
   "items": [
     {
       "category": "diplomacy",
@@ -23,6 +23,15 @@
       "source_id": "ecb",
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+    },
+    {
+      "category": "humanitarian",
+      "date": "2026-12-18T12:00:00Z",
+      "id": "069a06ad05adb456b6e4",
+      "publisher": "Новости ООН — устойчивое развитие",
+      "source_id": "un_sdg",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
     },
     {
       "category": "diplomacy",
@@ -365,13 +374,12 @@
       "status": "ok"
     },
     {
-      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
-      "items_included": 0,
-      "items_seen": 0,
-      "latest_item_at": null,
+      "items_included": 1,
+      "items_seen": 30,
+      "latest_item_at": "2026-12-18T12:00:00Z",
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "error"
+      "status": "ok"
     },
     {
       "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
