@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 31,
-      "delta": 23,
+      "current_period": 30,
+      "delta": 22,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -17,8 +17,23 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-19T01:14:49+00:00",
-      "description": "В Запорожье один человек погиб и четыре пострадали от российской ночной атаки. В числе пострадавших 5-летняя девочка, — ОВА\n\nНочью Россия атаковала Днепровский и Вознесеновский районы областного центр",
+      "date": "2026-12-19T08:20:01+00:00",
+      "description": "СБУ заочно повідомила про підозру виконавцю теракту у центрі Києва 11 грудня  Тоді внаслідок спланованого російським спецслужбістами вибуху загинули 4 людини, три з яких офіцери ЗСУ та водій, якого ви",
+      "event_type": "Military Operation",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "operativnoZSU",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-19T08:17:41+00:00",
+      "description": "Три человека пострадали в результате российской атаки в Запорожье, — ОВА\n\n«Первый вражеский удар пришелся по Вознесеновскому району. Уничтожен автомобиль, ранен мужчина 54 лет. Второй удар пришелся по",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Запорожье",
@@ -26,57 +41,88 @@
       "source_count": 2,
       "sources": [
         "astrapress",
-        "uniannet"
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-19T00:29:20+00:00",
-      "description": "Многоквартирный дом поврежден в Ростове-на-Дону в результате украинской ночной атаки, — OSINT-анализ ASTRA  В ночь на 19 декабря очевидцы из Ростова-на-Дону сообщали о масштабной атаке, публиковали ка",
+      "date": "2026-12-19T07:30:01+00:00",
+      "description": "В Ростове-на-Дону повреждены всего 6 многоквартирных домов в Железнодорожном и Ворошиловском районах, — власти   Об этом сообщил губернатор Ростовской области Юрий Слюсарь.  Ночью он заявлял о 3 много",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Ростов-на-Дону",
+      "location": "Крым",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "astrapress"
+        "astrapress",
+        "boris_rozhin"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-19T06:45:15+00:00",
+      "description": "Російські війська у ніч на 19 грудня атакували Харків, є влучання в декількох районах міста. Постраждали двоє людей, серед них – дитина.\n\nТакож росіяни завдали ударів по Вознесенівському району Запорі",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-19T06:43:38+00:00",
+      "description": "В течение прошедшей ночи дежурными силами ПВО уничтожены 180 украинских беспилотных летательных аппаратов самолетного типа над территориями Ростовской области, Краснодарского края, Республики Крым и н",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Крым",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "boris_rozhin"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 10,
+  "corroborated_event_count": 5,
   "country_counts": {
     "GB": 1,
-    "RU": 10,
-    "UA": 34
+    "RU": 8,
+    "UA": 31,
+    "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 45,
+  "event_count": 41,
   "event_type_counts": {
     "Military Offensive": 4,
     "Military Operation": 4,
-    "Military Strike": 31,
-    "Political Development": 6
+    "Military Strike": 30,
+    "Political Development": 3
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 10,
+    "cross_source_consistent_count": 5,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 35,
-    "rss_reports_not_independently_corroborated_count": 8
+    "not_independently_corroborated_count": 36,
+    "rss_reports_not_independently_corroborated_count": 9
   },
-  "generated_at": "2026-12-19T02:40:46Z",
+  "generated_at": "2026-12-19T08:42:04Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 8,
-  "not_verified_event_count": 35,
+  "new_since_previous_snapshot": 17,
+  "not_verified_event_count": 36,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 31,
-      "delta": 23,
+      "current_period": 30,
+      "delta": 22,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -86,24 +132,14 @@
     }
   ],
   "source_type_counts": {
-    "rss": 8,
-    "telegram": 37
+    "rss": 9,
+    "telegram": 32
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 9,
+      "events": 8,
       "location": "Запорожье"
-    },
-    {
-      "country": "RU",
-      "events": 4,
-      "location": "Ростов-на-Дону"
-    },
-    {
-      "country": "UA",
-      "events": 4,
-      "location": "Кримський"
     },
     {
       "country": "UA",
@@ -112,39 +148,49 @@
     },
     {
       "country": "UA",
-      "events": 3,
+      "events": 2,
       "location": "Киев"
     },
     {
       "country": "RU",
-      "events": 3,
-      "location": "Москва"
+      "events": 2,
+      "location": "Крым"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Харків"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Орехов"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Брянск"
     },
     {
       "country": "UA",
       "events": 2,
       "location": "Харьков"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Одесса"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 3,
+    "RVvoenkor": 2,
     "The Kyiv Independent": 2,
-    "astrapress": 7,
+    "astrapress": 4,
+    "boris_rozhin": 3,
     "dva_majors": 2,
-    "kyivindependent_official": 5,
+    "kyivindependent_official": 4,
     "lost_armour": 4,
-    "readovkanews": 2,
-    "rybar": 2,
-    "ukrpravda_news": 7,
-    "uniannet": 6,
+    "operativnoZSU": 2,
+    "ukrpravda_news": 8,
+    "uniannet": 2,
     "Суспільне Новини": 2,
-    "Українська правда": 3
+    "Українська правда": 4
   },
-  "window_end": "2026-12-19T02:40:46Z",
-  "window_start": "2026-12-18T02:40:46Z"
+  "window_end": "2026-12-19T08:42:04Z",
+  "window_start": "2026-12-18T08:42:04Z"
 }
