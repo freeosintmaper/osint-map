@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 51,
-      "delta": 51,
+      "current_period": 55,
+      "delta": 55,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -17,96 +17,66 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-18T23:09:41+00:00",
-      "description": "❗️ Два российских дрона ударили по Харькову, – мэр Терехов \n\nПопадания зафиксированы в Немышлянском и Киевском районах города. В частности, в Немышлянском районе дрон упал во дворе многоэтажных жилых ",
+      "date": "2026-12-19T01:14:49+00:00",
+      "description": "В Запорожье один человек погиб и четыре пострадали от российской ночной атаки. В числе пострадавших 5-летняя девочка, — ОВА\n\nНочью Россия атаковала Днепровский и Вознесеновский районы областного центр",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Харьков",
+      "location": "Запорожье",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "dva_majors",
+        "astrapress",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "UA",
-      "date": "2026-12-18T20:35:01+00:00",
-      "description": "‼️🇺🇦 Залужный заявил Зеленскому, что отказывается от любых должностей и намерен идти в президенты — Financial Times\n\n▪️ По данным издания, летом Зеленский предложил Залужному любую должность, включая ",
-      "event_type": "Political Development",
+      "country": "RU",
+      "date": "2026-12-19T00:29:20+00:00",
+      "description": "Многоквартирный дом поврежден в Ростове-на-Дону в результате украинской ночной атаки, — OSINT-анализ ASTRA  В ночь на 19 декабря очевидцы из Ростова-на-Дону сообщали о масштабной атаке, публиковали ка",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Ростов-на-Дону",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-18T17:52:15+00:00",
-      "description": "🇺🇦Харьковская область, кадры нашел  Диван \n\nТри поезда уничтожили наши 16 декабря утром.\n\nДва майора✨Два майора в МАХ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Харьков",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "dva_majors",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "GB",
-      "date": "2026-12-18T17:32:05+00:00",
-      "description": "❗️❗️Валерій Залужний написав заяву на звільнення з посади посла України у Великій Британії, — джерела УП \n\nЙого медіарадниця підтвердила це в коментарі УП. \n\nЗа словами Тороп, рішення має ще ухвалити ",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Лондон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "operativnoZSU",
-        "ukrpravda_news"
+        "astrapress"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 5,
+  "corroborated_event_count": 10,
   "country_counts": {
     "GB": 1,
     "RU": 13,
-    "UA": 53
+    "UA": 59
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 67,
+  "event_count": 73,
   "event_type_counts": {
-    "Military Offensive": 5,
+    "Military Offensive": 7,
     "Military Operation": 4,
-    "Military Strike": 51,
+    "Military Strike": 55,
     "Political Development": 7
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 5,
+    "cross_source_consistent_count": 10,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 62,
-    "rss_reports_not_independently_corroborated_count": 33
+    "not_independently_corroborated_count": 63,
+    "rss_reports_not_independently_corroborated_count": 35
   },
-  "generated_at": "2026-12-18T23:38:43Z",
+  "generated_at": "2026-12-19T02:40:46Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 29,
-  "not_verified_event_count": 62,
+  "new_since_previous_snapshot": 8,
+  "not_verified_event_count": 63,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 51,
-      "delta": 51,
+      "current_period": 55,
+      "delta": 55,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -116,10 +86,15 @@
     }
   ],
   "source_type_counts": {
-    "rss": 33,
-    "telegram": 34
+    "rss": 35,
+    "telegram": 38
   },
   "top_locations": [
+    {
+      "country": "UA",
+      "events": 11,
+      "location": "Запорожье"
+    },
     {
       "country": "UA",
       "events": 11,
@@ -127,13 +102,13 @@
     },
     {
       "country": "UA",
-      "events": 8,
-      "location": "Запорожье"
-    },
-    {
-      "country": "UA",
       "events": 6,
       "location": "Харьков"
+    },
+    {
+      "country": "RU",
+      "events": 4,
+      "location": "Ростов-на-Дону"
     },
     {
       "country": "UA",
@@ -141,9 +116,9 @@
       "location": "Днепр"
     },
     {
-      "country": "RU",
-      "events": 3,
-      "location": "Ростов-на-Дону"
+      "country": "UA",
+      "events": 4,
+      "location": "Кримський"
     },
     {
       "country": "RU",
@@ -153,28 +128,23 @@
     {
       "country": "UA",
       "events": 3,
-      "location": "Кримський"
-    },
-    {
-      "country": "UA",
-      "events": 3,
       "location": "Полтава"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 2,
-    "The Kyiv Independent": 6,
-    "astrapress": 3,
+    "RVvoenkor": 3,
+    "The Kyiv Independent": 7,
+    "astrapress": 7,
     "dva_majors": 2,
-    "kyivindependent_official": 4,
+    "kyivindependent_official": 5,
     "lost_armour": 4,
     "rybar": 2,
     "ukrpravda_news": 7,
     "uniannet": 6,
-    "Суспільне Новини": 14,
+    "Суспільне Новини": 15,
     "УНІАН": 4,
     "Українська правда": 8
   },
-  "window_end": "2026-12-18T23:38:43Z",
-  "window_start": "2026-12-11T23:38:43Z"
+  "window_end": "2026-12-19T02:40:46Z",
+  "window_start": "2026-12-12T02:40:46Z"
 }

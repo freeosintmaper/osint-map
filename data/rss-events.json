@@ -5,6 +5,62 @@
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
       "country": "UA",
+      "date": "2026-12-19T01:00:38Z",
+      "description": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child",
+      "event_type": "Military Offensive",
+      "id": "rss-45d65eca8d58050a96-fe13d6",
+      "lat": 47.8388,
+      "lng": 35.1396,
+      "location": "Запорожье",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_kyivindependent",
+          "date": "2026-12-19T01:00:38Z",
+          "publisher": "The Kyiv Independent",
+          "source_type": "rss",
+          "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/"
+        }
+      ],
+      "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-18T18:35:08Z",
+      "description": "Атака на Кримський міст, скарги кримчан до Путіна, «націоналізація» майна: головні новини тижня (Відео)",
+      "event_type": "Military Offensive",
+      "id": "rss-3efc7bd7018ad1a9e6-afb45b",
+      "lat": 45.05418,
+      "lng": 35.37374,
+      "location": "Кримський",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-12-18T18:35:08Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/crimea/1467416-ataka-na-krimskij-mist-skargi-krimcan-do-putina-nacionalizacia-majna-golovni-novini-tizna-video/"
+        }
+      ],
+      "url": "https://suspilne.media/crimea/1467416-ataka-na-krimskij-mist-skargi-krimcan-do-putina-nacionalizacia-majna-golovni-novini-tizna-video/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_kyivindependent",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
       "date": "2026-12-18T14:53:02Z",
       "description": "Russian attack on Zaporizhzhia kills ballerina Nataliia Korobochka",
       "event_type": "Military Offensive",
@@ -930,9 +986,9 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
       "items_seen": 20,
-      "last_attempt": "2026-12-18T23:38:39Z",
+      "last_attempt": "2026-12-19T02:40:42Z",
       "last_error": null,
-      "last_success": "2026-12-18T23:38:39Z",
+      "last_success": "2026-12-19T02:40:42Z",
       "latest_item_at": "2026-12-18T21:52:43Z",
       "status": "ok"
     },
@@ -940,29 +996,29 @@
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 1,
       "items_seen": 15,
-      "last_attempt": "2026-12-18T23:38:39Z",
+      "last_attempt": "2026-12-19T02:40:42Z",
       "last_error": null,
-      "last_success": "2026-12-18T23:38:39Z",
-      "latest_item_at": "2026-12-18T21:05:14Z",
+      "last_success": "2026-12-19T02:40:42Z",
+      "latest_item_at": "2026-12-19T02:21:24Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 14,
+      "events_mapped": 1,
       "items_seen": 50,
-      "last_attempt": "2026-12-18T23:38:39Z",
-      "last_error": "HTTP 403",
-      "last_success": "2026-12-18T15:33:20Z",
-      "latest_item_at": "2026-12-18T15:30:33Z",
-      "status": "error"
+      "last_attempt": "2026-12-19T02:40:42Z",
+      "last_error": null,
+      "last_success": "2026-12-19T02:40:42Z",
+      "latest_item_at": "2026-12-18T23:26:56Z",
+      "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 1,
       "items_seen": 20,
-      "last_attempt": "2026-12-18T23:38:39Z",
+      "last_attempt": "2026-12-19T02:40:42Z",
       "last_error": null,
-      "last_success": "2026-12-18T23:38:39Z",
+      "last_success": "2026-12-19T02:40:42Z",
       "latest_item_at": "2026-12-18T22:27:00Z",
       "status": "ok"
     },
@@ -970,14 +1026,14 @@
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-12-18T23:38:39Z",
+      "last_attempt": "2026-12-19T02:40:42Z",
       "last_error": null,
-      "last_success": "2026-12-18T23:38:39Z",
-      "latest_item_at": "2026-12-18T23:10:00Z",
+      "last_success": "2026-12-19T02:40:42Z",
+      "latest_item_at": "2026-12-19T02:17:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-18T23:38:39Z",
+  "generated_at": "2026-12-19T02:40:42Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
