@@ -1,11 +1,20 @@
 {
   "category_counts": {
-    "diplomacy": 36,
+    "diplomacy": 37,
     "economy": 5,
-    "humanitarian": 21
+    "humanitarian": 20
   },
-  "generated_at": "2026-12-20T13:26:39Z",
+  "generated_at": "2026-12-20T18:29:48Z",
   "items": [
+    {
+      "category": "diplomacy",
+      "date": "2026-12-20T12:00:00Z",
+      "id": "1c415c2a0bc38a092cec",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "The courage to speak out and defend human rights",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026"
+    },
     {
       "category": "humanitarian",
       "date": "2026-12-19T12:00:00Z",
@@ -36,6 +45,15 @@
     {
       "category": "humanitarian",
       "date": "2026-12-18T12:00:00Z",
+      "id": "0d85139f7413f7277dfa",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
+    },
+    {
+      "category": "humanitarian",
+      "date": "2026-12-18T12:00:00Z",
       "id": "0d47785a1bc282dd7c2a",
       "publisher": "Новости ООН",
       "source_id": "un_global",
@@ -50,15 +68,6 @@
       "source_id": "un_global",
       "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169034"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-18T12:00:00Z",
-      "id": "0d85139f7413f7277dfa",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
     },
     {
       "category": "humanitarian",
@@ -554,15 +563,6 @@
       "source_id": "un_global",
       "title": "Security Council LIVE: Ukraine under fire",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168998"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-14T12:00:00Z",
-      "id": "6f208b78e1049f5015b5",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997"
     }
   ],
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
@@ -608,19 +608,18 @@
       "status": "ok"
     },
     {
-      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
-      "items_included": 0,
-      "items_seen": 0,
-      "latest_item_at": null,
+      "items_included": 1,
+      "items_seen": 30,
+      "latest_item_at": "2026-12-18T12:00:00Z",
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "error"
+      "status": "ok"
     },
     {
       "id": "un_global",
       "items_included": 27,
       "items_seen": 30,
-      "latest_item_at": "2026-12-19T12:00:00Z",
+      "latest_item_at": "2026-12-20T12:00:00Z",
       "publisher": "Новости ООН",
       "status": "ok"
     }
