@@ -4,7 +4,7 @@
     "economy": 5,
     "humanitarian": 21
   },
-  "generated_at": "2026-12-20T01:04:13Z",
+  "generated_at": "2026-12-20T06:27:46Z",
   "items": [
     {
       "category": "humanitarian",
@@ -36,15 +36,6 @@
     {
       "category": "humanitarian",
       "date": "2026-12-18T12:00:00Z",
-      "id": "0d85139f7413f7277dfa",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-18T12:00:00Z",
       "id": "0d47785a1bc282dd7c2a",
       "publisher": "Новости ООН",
       "source_id": "un_global",
@@ -59,6 +50,15 @@
       "source_id": "un_global",
       "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169034"
+    },
+    {
+      "category": "humanitarian",
+      "date": "2026-12-18T12:00:00Z",
+      "id": "0d85139f7413f7277dfa",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
     },
     {
       "category": "humanitarian",
@@ -608,12 +608,13 @@
       "status": "ok"
     },
     {
+      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
-      "items_included": 1,
-      "items_seen": 30,
-      "latest_item_at": "2026-12-18T12:00:00Z",
+      "items_included": 0,
+      "items_seen": 0,
+      "latest_item_at": null,
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "un_global",
