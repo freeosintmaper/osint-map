@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 46,
-      "delta": 46,
+      "current_period": 50,
+      "delta": 50,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -16,54 +16,52 @@
   ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-19T12:30:01+00:00",
-      "description": "Російські війська атакували мобільну вогневу групу протиповітряної оборони в Запоріжжі безпілотником з автоматичним наведенням на ціль.\n\nБескрестнов закликав українські мобільні вогневі групи враховув",
+      "country": "RU",
+      "date": "2026-12-20T05:11:17+00:00",
+      "description": "Ночью вновь был атакован Крымский мост\n\nСирена воздушной тревоги звучала по всему полуострову. Сообщается об уничтожении 350 целей, среди которых множество дронов различного типа и несколько ракет. \n\n",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Крым",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "dva_majors",
-        "ukrpravda_news",
+        "RVvoenkor",
         "wargonzo"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 5,
+  "corroborated_event_count": 6,
   "country_counts": {
-    "RU": 9,
-    "UA": 49,
+    "RU": 11,
+    "UA": 50,
     "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 59,
+  "event_count": 62,
   "event_type_counts": {
     "Air Raid Alert": 1,
     "Military Offensive": 7,
-    "Military Operation": 1,
-    "Military Strike": 46,
+    "Military Strike": 50,
     "Political Development": 4
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 5,
+    "cross_source_consistent_count": 6,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 54,
-    "rss_reports_not_independently_corroborated_count": 37
+    "not_independently_corroborated_count": 56,
+    "rss_reports_not_independently_corroborated_count": 39
   },
-  "generated_at": "2026-12-20T00:20:18Z",
+  "generated_at": "2026-12-20T05:28:29Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 6,
-  "not_verified_event_count": 54,
+  "new_since_previous_snapshot": 8,
+  "not_verified_event_count": 56,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 46,
-      "delta": 46,
+      "current_period": 50,
+      "delta": 50,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -73,13 +71,13 @@
     }
   ],
   "source_type_counts": {
-    "rss": 37,
-    "telegram": 22
+    "rss": 39,
+    "telegram": 23
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 17,
+      "events": 15,
       "location": "Запорожье"
     },
     {
@@ -89,8 +87,13 @@
     },
     {
       "country": "UA",
-      "events": 5,
+      "events": 8,
       "location": "Харьков"
+    },
+    {
+      "country": "UA",
+      "events": 3,
+      "location": "Харків"
     },
     {
       "country": "UA",
@@ -105,33 +108,28 @@
     {
       "country": "RU",
       "events": 2,
+      "location": "Крым"
+    },
+    {
+      "country": "RU",
+      "events": 2,
       "location": "Брянск"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Харків"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Днепр"
     }
   ],
   "top_sources": {
-    "GeneralStaffZSU": 2,
     "RVvoenkor": 4,
     "The Kyiv Independent": 7,
-    "astrapress": 3,
-    "boris_rozhin": 1,
-    "lost_armour": 4,
+    "astrapress": 2,
+    "exilenova_plus": 2,
+    "kyivindependent_official": 2,
+    "lost_armour": 2,
     "operativnoZSU": 2,
     "ukrpravda_news": 2,
-    "wargonzo": 2,
-    "Суспільне Новини": 15,
+    "wargonzo": 3,
+    "Суспільне Новини": 17,
     "УНІАН": 3,
     "Українська правда": 11
   },
-  "window_end": "2026-12-20T00:20:18Z",
-  "window_start": "2026-12-13T00:20:18Z"
+  "window_end": "2026-12-20T05:28:29Z",
+  "window_start": "2026-12-13T05:28:29Z"
 }

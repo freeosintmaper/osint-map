@@ -1,5 +1,5 @@
 {
-  "current_event_count": 63,
+  "current_event_count": 66,
   "date_utc": "2026-12-20",
   "events_added": [
     {
@@ -125,36 +125,6 @@
     },
     {
       "event": {
-        "channel": "boris_rozhin",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-19T20:25:03+00:00",
-        "description": "Прилет ФАБ с УМПК в районе подстанции в Запорожье. В городе блэкаут.\n2👍332🔥159💯18❤17🤬3\n  \n  \n    27.9K views20:25",
-        "event_type": "Military Strike",
-        "id": 23,
-        "lat": 47.8388,
-        "lng": 35.1396,
-        "location": "Запорожье",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "boris_rozhin",
-            "date": "2026-12-19T20:25:03+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/boris_rozhin/237504"
-          }
-        ],
-        "url": "https://t.me/boris_rozhin/237504",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "328de4d8c49b5112e1fc456f4bd8f018927a96bd7a45dd028b07299b2a7f4d1c"
-    },
-    {
-      "event": {
         "channel": "ukrpravda_news",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -186,6 +156,257 @@
         "verification_status": "corroborated"
       },
       "fingerprint": "6f8702b784154fd81f114901de1799ff9b97614333011b7ab5d87ba575038bda"
+    },
+    {
+      "event": {
+        "channel": "wargonzo",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-20T05:11:17+00:00",
+        "description": "Ночью вновь был атакован Крымский мост\n\nСирена воздушной тревоги звучала по всему полуострову. Сообщается об уничтожении 350 целей, среди которых множество дронов различного типа и несколько ракет. \n\n",
+        "event_type": "Military Strike",
+        "id": 21,
+        "lat": 45.3453,
+        "lng": 34.4997,
+        "location": "Крым",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "wargonzo",
+            "date": "2026-12-20T05:11:17+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/wargonzo/39155"
+          }
+        ],
+        "url": "https://t.me/wargonzo/39155",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "wargonzo"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "e77dc7dc552bc14796d4f541d0955de9644be3ce58599262879ae707789c0609"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T04:55:09+00:00",
+        "description": "Харьков атакован беспилотниками ВС РФ, 12 людей пострадали, — власти\n\nПо сообщению мэра Харькова Игоря Терехова, среди пострадавших пятеро детей. Медики оказывают всем необходимую помощь.\n\nДроны атако",
+        "event_type": "Military Strike",
+        "id": 17,
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-20T04:55:09+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134429"
+          }
+        ],
+        "url": "https://t.me/astrapress/134429",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "864647d2498c0283753749f44341972d65def305dea2b0e71d3e9a1fba306a03"
+    },
+    {
+      "event": {
+        "channel": "boris_rozhin",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T04:30:25+00:00",
+        "description": "Прилёт по пункту временной дислокации ВСУ в харьковской области н.п. Дергачи.",
+        "event_type": "Military Strike",
+        "id": 24,
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "boris_rozhin",
+            "date": "2026-12-20T04:30:25+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/boris_rozhin/237524"
+          }
+        ],
+        "url": "https://t.me/boris_rozhin/237524",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "2cf43d1520e2a1753461b1da4744cccacd2fe9a78aebb1227a19a0d5513af022"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T02:39:29Z",
+        "description": "Масована атака дронів на Харків: у місті було чути серію вибухів уночі 20 грудня",
+        "event_type": "Military Strike",
+        "id": "rss-ff87e8fc534329468d-7ef15f",
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-12-20T02:39:29Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/"
+          }
+        ],
+        "url": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "e3aad43106b8f5b6fb03c520d2f434a6ffb074bdcd2d8a3bcee961939fe1c76f"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T02:39:29Z",
+        "description": "Масована атака дронів на Харків: у місті було чути серію вибухів уночі 20 грудня",
+        "event_type": "Military Strike",
+        "id": "rss-ff87e8fc534329468d-96cfbe",
+        "lat": 49.98177,
+        "lng": 36.25475,
+        "location": "Харків",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-12-20T02:39:29Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/"
+          }
+        ],
+        "url": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "256247b68f6b5480c284633b7c6dec12d19ec7574b099f8b290a1909a3e1fc2c"
+    },
+    {
+      "event": {
+        "channel": "exilenova_plus",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-20T02:35:50+00:00",
+        "description": "Керчь. Сегодня снова массированный налёт дронов и ракет на Крымский мост. Надеемся на хорошие новости утром.\n\n\n\n\n  \n\n\n0:02\n\n  \n    This media is not supported in your browser\n    VIEW IN TELEGRAM",
+        "event_type": "Military Strike",
+        "id": 15,
+        "lat": 45.3453,
+        "lng": 36.4686,
+        "location": "Керчь",
+        "source_count": 2,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "exilenova_plus",
+            "date": "2026-12-20T02:22:13+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/exilenova_plus/36200"
+          },
+          {
+            "channel": "exilenova_plus",
+            "date": "2026-12-20T02:35:50+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/exilenova_plus/36204"
+          }
+        ],
+        "url": "https://t.me/exilenova_plus/36204",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "8657b5638adbc1d980abcbe6d905cd4af94d2258b162708af618d3208a19727d"
+    },
+    {
+      "event": {
+        "channel": "kyivindependent_official",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T01:56:56+00:00",
+        "description": "⚡️Russian airstrikes kill 3, injure 20 in Zaporizhzhia. \n\nRussian airstrikes on the southeastern Ukrainian city of Zaporizhzhia killed three people and injured 20 on Dec. 19, Ukraine's Interior Minist",
+        "event_type": "Military Strike",
+        "id": 12,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "kyivindependent_official",
+            "date": "2026-12-20T01:56:56+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/KyivIndependent_official/57773"
+          }
+        ],
+        "url": "https://t.me/KyivIndependent_official/57773",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "2da558d3b1f94c75bdddbada647ef0894f97e1cd93507b52d50f1e21c5a06935"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-19T17:38:52+00:00",
+        "description": "‼️🇷🇺🏴‍☠ «Враг снова наносит удары по мирным жителям Брянской области, есть жертвы», — губернатор \n\nУкраинские террористы направили дрон-камикадзе на с. Кистер Погарского района. С множественными ранен",
+        "event_type": "Military Strike",
+        "id": 25,
+        "lat": 53.2435,
+        "lng": 34.3639,
+        "location": "Брянск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-19T17:38:52+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/129529"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/129529",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "c52a6cc10214241ba97d0d6a13d8bab3b959d5bb9564ce4bd83f8e13a1956850"
     }
   ],
   "events_removed": [
@@ -443,8 +664,137 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "89e8bd0fa17595d982a2ab91b64750e2b7a5d31e8a756913f38504cddfe4801f"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-19T19:40:25+00:00",
+        "description": "3 человека пострадали в результате удара по многоквартирному дому в Запорожье, — ОВА   Удар был нанесен днем, сообщили в областной военной администрации.   Также ранее в результате другого авиаудара п",
+        "event_type": "Military Strike",
+        "id": 14,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-19T19:40:25+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134398"
+          }
+        ],
+        "url": "https://t.me/astrapress/134398",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "040ec7a80633ab69a142a8bbd394b50f106348c8b72a9b0c9f1dbca162bd649d"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor,astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-19T17:31:27+00:00",
+        "description": "В Брянской области из-за атак беспилотников погибли два человека, пятеро ранены\n\nГубернатор Брянской области Егор Ковальчук сообщил о двух погибших и пятерых раненых после атак беспилотников. Подробно",
+        "event_type": "Military Strike",
+        "id": 13,
+        "lat": 53.2435,
+        "lng": 34.3639,
+        "location": "Брянск",
+        "source_count": 2,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-19T17:31:27+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134394"
+          },
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-19T17:38:52+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/129529"
+          }
+        ],
+        "url": "https://t.me/astrapress/134394",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "astrapress"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "5d25427fb018879d71ae1746b69c4a3865da5620689610b5dae34b85db423d35"
+    },
+    {
+      "event": {
+        "channel": "lost_armour",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-18T19:00:15+00:00",
+        "description": "Дружковка на сегодняшний день наиболее насыщенный бронетехникой и артиллерией ВСУ участок ЛБС. Противник постоянно перебрасывает технику из Краматорска, ротируя гарнизон Дружковки. \n\nСегодня добычей о",
+        "event_type": "Military Operation",
+        "id": 20,
+        "lat": 48.6167,
+        "lng": 37.5333,
+        "location": "Дружковка",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "lost_armour",
+            "date": "2026-12-18T19:00:15+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/lost_armour/12754"
+          }
+        ],
+        "url": "https://t.me/lost_armour/12754",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "295d1aa86eb05b6f47b27e5368639f71a9807fd404dd3a1c5e05504047168328"
+    },
+    {
+      "event": {
+        "channel": "lost_armour",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-18T18:27:24+00:00",
+        "description": "Уничтожение \"Геранями\" мобильных огневых групп (МОГ) ВСУ, прикрывающих мосты через р. Днепр в Запорожье  00:01 - Геопривязка  00:11 - Геопривязка 00:21 - Геопривязка   Видео: @The_Wrong_Side  🔹 Мы в M",
+        "event_type": "Military Strike",
+        "id": 19,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "lost_armour",
+            "date": "2026-12-18T18:27:24+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/lost_armour/12749"
+          }
+        ],
+        "url": "https://t.me/lost_armour/12749",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "431bfb2235028e28dbbde9f80c79e9cf9eafb8105171b2e047b195ff43b352cf"
     }
   ],
-  "generated_at": "2026-12-20T00:20:18Z",
+  "generated_at": "2026-12-20T05:28:29Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }
