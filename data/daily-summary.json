@@ -5,11 +5,11 @@
     {
       "classification": "analytical_signal",
       "current_period": 29,
-      "delta": 21,
+      "delta": 23,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 8,
+      "previous_period": 6,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,11 +17,26 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-20T09:10:20+00:00",
-      "description": "‼️🇷🇺💪 Армия России освободила Бережное в Харьковской области\n\n▪️Подразделения российской группировки войск «Север» в результате решительных действий установили контроль над населённым пунктом Бережное",
-      "event_type": "Military Operation",
+      "date": "2026-12-20T16:00:36+00:00",
+      "description": "Россияне методично уничтожают Запорожье: только за сегодня трое погибших и восемь раненых, - ГСЧС\n\nРоссийские войска уже несколько дней непрерывно терроризируют город, атакуя мосты, жилые многоэтажки,",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Харьков",
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-20T15:33:56+00:00",
+      "description": "‼️🇷🇺🇺🇸 Келлог недоволен сближением Трампа с Путиным и призывает передать переговоры по Украине в руки Рубио\n\n▪️ Спецпредставитель президента США по Украине Кит Келлог заявил, что именно госсекретарь М",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
@@ -32,23 +47,85 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-20T09:04:01+00:00",
-      "description": "Два человека погибли, еще четверо пострадали, более 40 тыс. семей остались без света в результате российских ударов по Запорожью, — власти\n\n«Два человека – мужчина и женщина – погибли в результате рос",
+      "date": "2026-12-20T14:59:01+00:00",
+      "description": "В Киеве в результате российской атаки пострадали два человека, включая 15-летнюю девушку. Об этом сообщил мэр украинской столицы Виталий Кличко.\n\n  \n  \n    21.8K views14:59",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "operativnoZSU"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-20T14:50:24+00:00",
+      "description": "ВС РФ ударили по Запорожью — есть погибшие и раненые\n\nВ результате комбинированного удара вооруженных сил России по Запорожью. Погибли три человека, еще шесть пострадали, сообщили в ГСЧС Украины. \n\nЕс",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Запорожье",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "RVvoenkor",
         "astrapress",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
+      "country": "RU",
+      "date": "2026-12-20T13:33:01+00:00",
+      "description": "Франция и Британия требуют включить перемирие на Черном море в праздничные перемирия. Ранее Россия заявила, что перемирие на Черное море не распространяется.\n\nЭто хороший показатель, что стратегия про",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "boris_rozhin"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-20T13:10:40+00:00",
+      "description": "Крымскому мосту немного поплохело. Фюрер, помоги  УНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads\n\nЕдинственное место для Крымского моста — на дне Черного моря, — министр обороны Хмара анонсирует продолж",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Крым",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "astrapress",
+        "bazabazon",
+        "uniannet",
+        "wargonzo"
+      ],
+      "status": "requires_human_review"
+    },
+    {
       "country": "UA",
-      "date": "2026-12-20T08:52:54+00:00",
+      "date": "2026-12-20T12:13:01+00:00",
+      "description": "Три человека получили ранения в результате российских ударов по частному сектору в Днепровском районе Запорожья, — ОВА\n\nСреди пострадавших — 20-летний мужчина, он госпитализирован, сообщил и.о. главы ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-20T11:33:10+00:00",
       "description": "Незаконна споруда Кримський міст тимчасово не працює: окупаційна влада звітує про понад 200 дронів і ракеті, які летіли атакувати міст.  Також за словами моніторів, в Керчі відсутній мобільний зв'язок",
       "event_type": "Military Strike",
       "fact_checked": false,
@@ -63,197 +140,112 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-20T08:44:12+00:00",
-      "description": "российские террористы повредили подстанцию в Запорожье. Без света остались 40 тысяч семей, — Зеленский\n\nТакже были удары по жилым домам, железной дороге в Никополе, мобильной связи на Ривненщине и эне",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-20T08:34:47+00:00",
-      "description": "В Крыму жалуются на камни с неба 200 дронов и ракет по Крымскому мосту. Движение остановлено  Покажи!  УНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads\n\n\n\n\n  \n\n\n0:22\n\n  \n    This media is not supported in",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Крым",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "bazabazon",
-        "dva_majors",
-        "supernova_plus",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-20T08:04:01+00:00",
-      "description": "Штурмовые подразделения ГрВ «Север» выбили ВСУ из Бережного Харьковской области.\n\nврезки: @divgen",
-      "event_type": "Military Operation",
-      "fact_checked": false,
-      "location": "Харьков",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-20T08:00:01+00:00",
-      "description": "Один человек пострадал в результате российской атаки в Киеве, — мэр\n\n«В Голосеевском районе обломки БПЛА упали на проезжую часть. Поврежден автомобиль. Предварительно, один пострадавший», — написал в ",
+      "date": "2026-12-20T11:26:16+00:00",
+      "description": "У Подільському районі Києва уламки БпЛА впали у річку, постраждалих немає, — Кличко \n\nhttps://t.me/operativnoZSU/\n🙏646🤬192👍96❤86🔥68😱7😢5\n  \n  \n    48.5K views11:26",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-20T07:36:09+00:00",
-      "description": "За сутки россияне убили в Запорожье четырех человек, еще 65 пострадали, — ГСЧС\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "RVvoenkor",
         "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-20T06:41:48+00:00",
-      "description": "Російська окупаційна влада Криму заявила, що Кримський міст атакували понад 200 безпілотників та ракет, рух транспорту переправою призупинено. Крім того, під удар могла потрапити нафтобаза в Керчі\n\n📰 ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Кримський",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
         "operativnoZSU",
         "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-20T06:00:01+00:00",
-      "description": "‼️🇷🇺🏴‍☠️ ВСУ вновь атаковали Крымский мост: противник задействовал более 200 беспилотников и ракет\n\n▪️ Глава Республики Крым Сергей Аксёнов сообщил о новой атаке на Крымский мост. Движение автомобильн",
+      "country": "UA",
+      "date": "2026-12-20T08:02:54+00:00",
+      "description": "У Голосіївському районі Києва вранці внаслідок падіння уламків безпілотника пошкоджено автомобіль, за попередніми даними, постраждала одна людина\n\n📰 підписатися",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Крым",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
+      "source_count": 3,
       "sources": [
-        "RVvoenkor",
         "astrapress",
-        "bazabazon",
-        "dva_majors",
-        "supernova_plus",
-        "uniannet"
+        "operativnoZSU",
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 12,
+  "corroborated_event_count": 13,
   "country_counts": {
-    "FR": 1,
-    "RU": 9,
-    "UA": 24
+    "RU": 5,
+    "UA": 26
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 34,
+  "event_count": 31,
   "event_type_counts": {
-    "Military Operation": 2,
     "Military Strike": 29,
-    "Political Development": 3
+    "Political Development": 2
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 12,
+    "cross_source_consistent_count": 13,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 22,
-    "rss_reports_not_independently_corroborated_count": 8
+    "not_independently_corroborated_count": 18,
+    "rss_reports_not_independently_corroborated_count": 9
   },
-  "generated_at": "2026-12-20T11:04:19Z",
+  "generated_at": "2026-12-20T16:07:09Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 24,
-  "not_verified_event_count": 22,
+  "new_since_previous_snapshot": 16,
+  "not_verified_event_count": 18,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
       "current_period": 29,
-      "delta": 21,
+      "delta": 23,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 8,
+      "previous_period": 6,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 8,
-    "telegram": 26
+    "rss": 9,
+    "telegram": 22
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 8,
+      "events": 9,
       "location": "Запорожье"
     },
     {
       "country": "UA",
-      "events": 4,
-      "location": "Кримський"
-    },
-    {
-      "country": "UA",
-      "events": 3,
-      "location": "Херсон"
-    },
-    {
-      "country": "UA",
-      "events": 3,
-      "location": "Харьков"
-    },
-    {
-      "country": "RU",
-      "events": 3,
-      "location": "Крым"
-    },
-    {
-      "country": "UA",
-      "events": 3,
+      "events": 6,
       "location": "Киев"
+    },
+    {
+      "country": "UA",
+      "events": 5,
+      "location": "Кримський"
     },
     {
       "country": "RU",
       "events": 2,
-      "location": "Керчь"
+      "location": "Москва"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Крым"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Херсон"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Черноморск"
     },
     {
       "country": "UA",
@@ -262,19 +254,19 @@
     }
   ],
   "top_sources": {
-    "GeneralStaffZSU": 2,
-    "RVvoenkor": 4,
-    "astrapress": 6,
+    "RVvoenkor": 3,
+    "astrapress": 4,
     "boris_rozhin": 2,
-    "dva_majors": 2,
     "exilenova_plus": 2,
-    "operativnoZSU": 2,
-    "supernova_plus": 2,
-    "ukrpravda_news": 3,
-    "uniannet": 4,
-    "Суспільне Новини": 4,
+    "lost_armour": 2,
+    "odesa_typical": 1,
+    "operativnoZSU": 3,
+    "ukrpravda_news": 2,
+    "uniannet": 2,
+    "wargonzo": 2,
+    "Суспільне Новини": 5,
     "Українська правда": 3
   },
-  "window_end": "2026-12-20T11:04:19Z",
-  "window_start": "2026-12-19T11:04:19Z"
+  "window_end": "2026-12-20T16:07:09Z",
+  "window_start": "2026-12-19T16:07:09Z"
 }
