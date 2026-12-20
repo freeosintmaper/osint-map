@@ -1,5 +1,5 @@
 {
-  "current_event_count": 81,
+  "current_event_count": 77,
   "date_utc": "2026-12-20",
   "events_added": [
     {
@@ -191,39 +191,6 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "9d084898d90912bdc6139c8a4087e7c545c8b6825a5d071d9e13981cbbb2a96e"
-    },
-    {
-      "event": {
-        "channel": "operativnoZSU",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-20T08:52:54+00:00",
-        "description": "Незаконна споруда Кримський міст тимчасово не працює: окупаційна влада звітує про понад 200 дронів і ракеті, які летіли атакувати міст.  Також за словами моніторів, в Керчі відсутній мобільний зв'язок",
-        "event_type": "Military Strike",
-        "id": 4,
-        "lat": 45.05418,
-        "lng": 35.37374,
-        "location": "Кримський",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "operativnoZSU",
-            "date": "2026-12-20T08:52:54+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/operativnoZSU/228950"
-          }
-        ],
-        "url": "https://t.me/operativnoZSU/228950",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "operativnoZSU",
-          "ukrpravda_news"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "138da43be1286b11969257840b4076020519c0c117a8f828c7d7219babccf1da"
     },
     {
       "event": {
@@ -584,47 +551,6 @@
     },
     {
       "event": {
-        "channel": "astrapress,uniannet",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-20T13:10:40+00:00",
-        "description": "Крымскому мосту немного поплохело. Фюрер, помоги  УНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads\n\nЕдинственное место для Крымского моста — на дне Черного моря, — министр обороны Хмара анонсирует продолж",
-        "event_type": "Military Strike",
-        "id": 8,
-        "lat": 45.3453,
-        "lng": 34.4997,
-        "location": "Крым",
-        "source_count": 2,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "uniannet",
-            "date": "2026-12-20T13:10:40+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/uniannet/210264"
-          },
-          {
-            "channel": "astrapress",
-            "date": "2026-12-20T13:31:21+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/astrapress/134470"
-          }
-        ],
-        "url": "https://t.me/uniannet/210264",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "astrapress",
-          "bazabazon",
-          "uniannet",
-          "wargonzo"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "97f2ebe75b914fdcfb2f1ac8928347ca8ca9fd3ee5b7794bd72205998eb56cba"
-    },
-    {
-      "event": {
         "channel": "operativnoZSU",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -655,70 +581,6 @@
         "verification_status": "corroborated"
       },
       "fingerprint": "71e4a757febe34699cb1e8b90cec37a31630652de0f24714870cdca5db5a6ae0"
-    },
-    {
-      "event": {
-        "channel": "ukrpravda_news",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-20T08:02:54+00:00",
-        "description": "У Голосіївському районі Києва вранці внаслідок падіння уламків безпілотника пошкоджено автомобіль, за попередніми даними, постраждала одна людина\n\n📰 підписатися",
-        "event_type": "Military Strike",
-        "id": 7,
-        "lat": 50.4501,
-        "lng": 30.5234,
-        "location": "Киев",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "ukrpravda_news",
-            "date": "2026-12-20T08:02:54+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/ukrpravda_news/88211"
-          }
-        ],
-        "url": "https://t.me/ukrpravda_news/88211",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "astrapress",
-          "operativnoZSU",
-          "ukrpravda_news"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "2c49de457933742ffe4564f6f43c7e1db82741ba9bcfaef9893ac1d6225dab3c"
-    },
-    {
-      "event": {
-        "channel": "boris_rozhin",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-20T19:20:20+00:00",
-        "description": "Гауляйтер оккупированного Славянска призвал местное население с детьми срочно покинуть оккупированный город в связи с приближением фронта. Предлагает воспользоваться коротким перемирием под Новый Год,",
-        "event_type": "Military Operation",
-        "id": 32,
-        "lat": 48.8531,
-        "lng": 37.6126,
-        "location": "Славянск",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "boris_rozhin",
-            "date": "2026-12-20T19:20:20+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/boris_rozhin/237593"
-          }
-        ],
-        "url": "https://t.me/boris_rozhin/237593",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "45364167c9374d0ceb0f689ce544ca939290ee4459715dad30e9b1ba9a828d4d"
     },
     {
       "event": {
@@ -783,66 +645,6 @@
         "verification_status": "corroborated"
       },
       "fingerprint": "93b2fa6686f26cb316357792825672e3c5ac513f161683cbd64145d5f9d7a6c9"
-    },
-    {
-      "event": {
-        "channel": "boris_rozhin",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-20T18:40:04+00:00",
-        "description": "Местные заявляют, что эстакаду Днепровской ГЭС добивали \"Герань-5\".\n👍431🔥198👌41❤17😁7\n  \n  \n    32.4K views18:40",
-        "event_type": "Military Strike",
-        "id": 30,
-        "lat": 48.4647,
-        "lng": 35.0462,
-        "location": "Днепр",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "boris_rozhin",
-            "date": "2026-12-20T18:40:04+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/boris_rozhin/237588"
-          }
-        ],
-        "url": "https://t.me/boris_rozhin/237588",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "1a74d997ea3f01fdc9fe0bd3f4f3a2eab8ed0c40743a3ac3a53d398602da0bbc"
-    },
-    {
-      "event": {
-        "channel": "boris_rozhin",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-20T18:35:01+00:00",
-        "description": "1. Сумы - Мирополье\nПозиционные боевые действия в Сумской зоне безопасности.\nОбстрел со стороны ВС РФ позиции ВСУ в Мирополье и окрестностях. Уточнение зоны контроля ВСУ в Сумской области.\n\n2. Славянс",
-        "event_type": "Military Operation",
-        "id": 29,
-        "lat": 50.9077,
-        "lng": 34.7981,
-        "location": "Сумы",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "boris_rozhin",
-            "date": "2026-12-20T18:35:01+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/boris_rozhin/237586"
-          }
-        ],
-        "url": "https://t.me/boris_rozhin/237586",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "ebd9cd857f2081062887fab7c0a5c2b507f595d7e38033767d07929f5eeb70b3"
     },
     {
       "event": {
@@ -913,36 +715,6 @@
     },
     {
       "event": {
-        "channel": "voenkorKotenok",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-20T18:00:10+00:00",
-        "description": "Тем временем укры потеряли уже три моста на единственной плюс-минус безопасной дороге по снабжению Славянска.\n👍231🔥65🤔9😢8😎3❤2\n  \n  \n    13.2K views18:00",
-        "event_type": "Military Operation",
-        "id": 23,
-        "lat": 48.8531,
-        "lng": 37.6126,
-        "location": "Славянск",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "voenkorKotenok",
-            "date": "2026-12-20T18:00:10+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/voenkorKotenok/79060"
-          }
-        ],
-        "url": "https://t.me/voenkorKotenok/79060",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "10ceec308d7980597da7d5891ae8e5976a5f96bfcf015aaef79ef3c99006f20f"
-    },
-    {
-      "event": {
         "channel": "uniannet",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -1003,40 +775,6 @@
         "verification_status": "corroborated"
       },
       "fingerprint": "b7b9050d13e3a8f8adee06a4ba06f433564743551c56b687fc927390d732e7a9"
-    },
-    {
-      "event": {
-        "channel": "boris_rozhin",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-20T17:32:09+00:00",
-        "description": "В течение дня, в период с 8.00 до 20.00 мск, дежурными силами ПВО перехвачены и уничтожены 49 украинских беспилотных летательных аппаратов самолетного типа над территориями Архангельской, Белгородской",
-        "event_type": "Military Strike",
-        "id": 28,
-        "lat": 50.5952,
-        "lng": 36.5873,
-        "location": "Белгород",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "boris_rozhin",
-            "date": "2026-12-20T17:32:09+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/boris_rozhin/237579"
-          }
-        ],
-        "url": "https://t.me/boris_rozhin/237579",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "RVvoenkor",
-          "astrapress",
-          "boris_rozhin"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "e92f882057e46d7271fd833dbcb7447d32cfd21bb263ebf5f6d1ecd6c354da45"
     },
     {
       "event": {
@@ -1102,14 +840,108 @@
     },
     {
       "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T22:15:12+00:00",
+        "description": "В результате российской атаки серьезно повреждено бывшее здание почетного консульства Болгарии в Запорожье. Посол заявил, что «историю невозможно разрушить бомбами»\n\nСейчас в здании на острове Хортица",
+        "event_type": "Military Strike",
+        "id": 19,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-20T22:15:12+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134488"
+          }
+        ],
+        "url": "https://t.me/astrapress/134488",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "astrapress"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "d4b95c7a2db12745094f98a6e2a45a1d977e392f9879bcda80fac5fd3798278c"
+    },
+    {
+      "event": {
+        "channel": "rss_unian",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T22:02:00Z",
+        "description": "Як відбувалася нічна атака на Кримський міст: аналітики відтворили події",
+        "event_type": "Military Offensive",
+        "id": "rss-f43d0609aef25ddfdf-afb45b",
+        "lat": 45.05418,
+        "lng": 35.37374,
+        "location": "Кримський",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_unian",
+            "date": "2026-12-20T22:02:00Z",
+            "publisher": "УНІАН",
+            "source_type": "rss",
+            "url": "https://www.unian.ua/war/krimskiy-mist-osint-analitiki-pokazali-yak-vse-vidbuvalosya-13597638.html"
+          }
+        ],
+        "url": "https://www.unian.ua/war/krimskiy-mist-osint-analitiki-pokazali-yak-vse-vidbuvalosya-13597638.html",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "b1b41e679e370b90e793564ac9c9fa5c6ab4f5399213dcb1c2e60c1cf027436b"
+    },
+    {
+      "event": {
+        "channel": "voenkorKotenok",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T18:00:10+00:00",
+        "description": "Тем временем укры потеряли уже три моста на единственной плюс-минус безопасной дороге по снабжению Славянска.\n👍298🔥89🤔12😢9😎4❤3👌2😱1\n  \n  \n    17.5K views18:00",
+        "event_type": "Military Operation",
+        "id": 21,
+        "lat": 48.8531,
+        "lng": 37.6126,
+        "location": "Славянск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "voenkorKotenok",
+            "date": "2026-12-20T18:00:10+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/voenkorKotenok/79060"
+          }
+        ],
+        "url": "https://t.me/voenkorKotenok/79060",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "537d0ff3244be7e2a6ec1290898c64a37885e6b5bfec1f1bff8190b85bef4c1f"
+    },
+    {
+      "event": {
         "channel": "odesa_typical",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
         "country": "UA",
         "date": "2026-12-20T16:42:55+00:00",
-        "description": "Черноморский Порт, падает\n\n🌪 Одесса без цензуры | Резерв\nПоддержать | Связь.\n🤬1\n  \n  \n    65 views16:42",
+        "description": "Черноморский Порт, падает\n\n🌪 Одесса без цензуры | Резерв\nПоддержать | Связь.\n🤬1\n  \n  \n    77 views16:42",
         "event_type": "Military Strike",
-        "id": 12,
+        "id": 10,
         "lat": 46.3,
         "lng": 30.65,
         "location": "Черноморск",
@@ -1128,7 +960,7 @@
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "dbf0cd95fca8933f7548b396512a6ebc82d66dd291ba761048b54269f1be1f07"
+      "fingerprint": "6914b44804be24e8f1768325fc98a91bb4222af1da985dc2464a6acbbafe661c"
     },
     {
       "event": {
@@ -1137,9 +969,9 @@
         "coordinate_precision": "settlement_center",
         "country": "UA",
         "date": "2026-12-20T14:59:01+00:00",
-        "description": "В Киеве в результате российской атаки пострадали два человека, включая 15-летнюю девушку. Об этом сообщил мэр украинской столицы Виталий Кличко.\n\n  \n  \n    47.6K views14:59",
+        "description": "В Киеве в результате российской атаки пострадали два человека, включая 15-летнюю девушку. Об этом сообщил мэр украинской столицы Виталий Кличко.\n\n  \n  \n    55.4K views14:59",
         "event_type": "Military Strike",
-        "id": 20,
+        "id": 17,
         "lat": 50.4501,
         "lng": 30.5234,
         "location": "Киев",
@@ -1161,7 +993,7 @@
         ],
         "verification_status": "corroborated"
       },
-      "fingerprint": "e835411b954bf8bac32b175e5de36a24b3616c932bb365354bb212bc863aa9ff"
+      "fingerprint": "014b4c65e82e5b48073a62f4c200ef2f9f5de0d5867e245aa336c0a770230f0a"
     },
     {
       "event": {
@@ -1170,7 +1002,7 @@
         "coordinate_precision": "settlement_center",
         "country": "UA",
         "date": "2026-12-20T11:26:16+00:00",
-        "description": "У Подільському районі Києва уламки БпЛА впали у річку, постраждалих немає, — Кличко \n\nhttps://t.me/operativnoZSU/\n🙏775🤬231👍102❤88🔥68😱9😢8\n  \n  \n    57.8K views11:26",
+        "description": "У Подільському районі Києва уламки БпЛА впали у річку, постраждалих немає, — Кличко \n\nhttps://t.me/operativnoZSU/\n🙏825🤬249👍107❤88🔥68😱10😢8\n  \n  \n    61.4K views11:26",
         "event_type": "Military Strike",
         "id": 3,
         "lat": 50.4501,
@@ -1190,12 +1022,11 @@
         "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
         "verification_sources": [
           "astrapress",
-          "operativnoZSU",
-          "ukrpravda_news"
+          "operativnoZSU"
         ],
         "verification_status": "corroborated"
       },
-      "fingerprint": "0b2cf7e7e7187c6868deb79350b6ae2f80ea370356599097b33e434c658412d8"
+      "fingerprint": "5a63e5fc2d4c8fc0b5487a755f99577beabf5cab86f79f01c8b1d91aad12d748"
     }
   ],
   "events_removed": [
@@ -1828,38 +1659,8 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "18bc93c0db057e249ea50c8540ba294d94aa4839b179b69a2f423c43c915fbc5"
-    },
-    {
-      "event": {
-        "channel": "GeneralStaffZSU",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-19T16:03:23+00:00",
-        "description": "🔥 Сили оборони уразили ворога на Херсонщині, Донеччині та в Ростовській області рф\n\nУ ніч на 19 грудня окупанти втратили три опори, на яких тримається їхній наступ. Удари влучили в тих, хто повертає т",
-        "event_type": "Military Strike",
-        "id": 1,
-        "lat": 46.63695,
-        "lng": 32.61458,
-        "location": "Херсон",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "GeneralStaffZSU",
-            "date": "2026-12-19T16:03:23+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/GeneralStaffZSU/43236"
-          }
-        ],
-        "url": "https://t.me/GeneralStaffZSU/43236",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "8dd22421e49ca4cbc01e6b0b617f782192d6075a27ffdb08d61ec36a3b4065be"
     }
   ],
-  "generated_at": "2026-12-20T20:00:31Z",
+  "generated_at": "2026-12-20T23:26:31Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }
