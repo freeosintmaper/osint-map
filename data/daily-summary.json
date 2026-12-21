@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 23,
-      "delta": 15,
+      "current_period": 30,
+      "delta": 16,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 8,
+      "previous_period": 14,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,8 +17,40 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-20T17:50:40+00:00",
-      "description": "‼️🇷🇺🇺🇦 Последствия ударов по эстакаде ДнепроГЭС в Запорожье крупным планом\n\n▪️На видео видны масштабные разрушения дорожного полотна и мостовых конструкций.\n⚠️Подписаться на RV: MAX | t.me/RVvoenkor\n4",
+      "date": "2026-12-21T08:38:59+00:00",
+      "description": "❗️МЗС отримало заяву Залужного про звільнення з посади посла України у Великій Британії, — Новини.LIVE з посиланням на Сибігу\n\nГлава МЗС додав\nПро подальші кроки я буду доповідати президенту Зеленсько",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-21T07:03:12+00:00",
+      "description": "Русская армия ударила по мосту в Запорожье\n\nЭтой ночью Вооруженные силы России нанесли беспилотный удар по автодорожному мосту «Вантовый» в Запорожье, по которому шла техника и груз для ВСУ. В порту «",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "bazabazon",
+        "wargonzo"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-21T07:00:41+00:00",
+      "description": "Сводка ударов по объектам за 17.12.2026 — 20.12.2026\nЧасть 2\n\nЖД инфраструктура\n• Последствия удара по железнодорожной инфраструктуре в Синельниково Днепропетровской области\n📍 48.32, 35.53\n• Удар БПЛА",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Запорожье",
@@ -32,133 +64,168 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-20T14:59:01+00:00",
-      "description": "В Киеве в результате российской атаки пострадали два человека, включая 15-летнюю девушку. Об этом сообщил мэр украинской столицы Виталий Кличко.\n\n  \n  \n    58.3K views14:59",
+      "date": "2026-12-21T07:00:33+00:00",
+      "description": "Сводка ударов по объектам за 17.12.2026 — 20.12.2026\nЧасть 1\n\nИнфраструктура\n• Последствия удара по автотранспортному предприятию в н.п Барвенково Харьковской области\n📍 48.90, 37.02\n\nЭнергетика\n• Посл",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Чернигов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
         "astrapress",
-        "operativnoZSU"
+        "lost_armour"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-20T11:26:16+00:00",
-      "description": "У Подільському районі Києва уламки БпЛА впали у річку, постраждалих немає, — Кличко \n\nhttps://t.me/operativnoZSU/\n🙏836🤬252👍107❤88🔥68😱10😢8\n  \n  \n    61.9K views11:26",
+      "date": "2026-12-21T06:54:15+00:00",
+      "description": "Из-за российских ударов более 124 000 абонентов остались без света в Черниговской области Украины\n\nСвет пропал в Нежинском и Прилукском районах после российского удара по энергообъекту, сообщило «Черн",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Чернигов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
         "astrapress",
-        "operativnoZSU"
+        "lost_armour"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-21T06:20:16+00:00",
+      "description": "‼️🇷🇺🇺🇦 Армия России продолжает сносить мосты через Днепр и порты врага — Минобороны   ▪️ В результате ночных ударов поражены: ➖ Вантовый мост в Запорожье, использовавшийся для перевозки военной техник",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "bazabazon",
+        "lost_armour",
+        "wargonzo"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-21T05:47:35+00:00",
+      "description": "В Запорожье поражён вантовый мост через плотину ДнепроГЭС.\n\nПо заявлению Минобороны РФ, он использовался для транзита военной техники и грузов ВСУ. Это один из прямых путей между берегами Днепра в обх",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "bazabazon",
+        "wargonzo"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 11,
+  "corroborated_event_count": 7,
   "country_counts": {
-    "RU": 6,
-    "UA": 21
+    "GB": 1,
+    "RU": 10,
+    "UA": 28,
+    "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 27,
+  "event_count": 40,
   "event_type_counts": {
     "Military Offensive": 1,
-    "Military Operation": 1,
-    "Military Strike": 23,
-    "Political Development": 2
+    "Military Operation": 5,
+    "Military Strike": 30,
+    "Political Development": 4
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 11,
+    "cross_source_consistent_count": 7,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 16,
-    "rss_reports_not_independently_corroborated_count": 11
+    "not_independently_corroborated_count": 33,
+    "rss_reports_not_independently_corroborated_count": 9
   },
-  "generated_at": "2026-12-21T02:29:20Z",
+  "generated_at": "2026-12-21T09:31:07Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 5,
-  "not_verified_event_count": 16,
+  "new_since_previous_snapshot": 33,
+  "not_verified_event_count": 33,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 23,
-      "delta": 15,
+      "current_period": 30,
+      "delta": 16,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 8,
+      "previous_period": 14,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 11,
-    "telegram": 16
+    "rss": 9,
+    "telegram": 31
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 6,
+      "events": 11,
       "location": "Запорожье"
     },
     {
       "country": "UA",
-      "events": 4,
-      "location": "Кримський"
-    },
-    {
-      "country": "UA",
-      "events": 4,
-      "location": "Киев"
+      "events": 3,
+      "location": "Харьков"
     },
     {
       "country": "RU",
-      "events": 3,
+      "events": 2,
       "location": "Москва"
     },
     {
+      "country": "UA",
+      "events": 2,
+      "location": "Краматорск"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Киев"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Красноармейск"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Чернигов"
+    },
+    {
       "country": "RU",
       "events": 2,
-      "location": "Белгород"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Херсон"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Славянск"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Мариуполь"
+      "location": "Крым"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 3,
-    "astrapress": 4,
-    "bazabazon": 1,
-    "lost_armour": 1,
-    "odesa_typical": 1,
-    "operativnoZSU": 2,
-    "uniannet": 2,
-    "voenkorKotenok": 2,
+    "RVvoenkor": 5,
+    "astrapress": 8,
+    "boris_rozhin": 4,
+    "kyivindependent_official": 2,
+    "lost_armour": 5,
+    "operativnoZSU": 3,
+    "ukrpravda_news": 2,
+    "uniannet": 1,
+    "voenkorKotenok": 1,
     "wargonzo": 1,
-    "Суспільне Новини": 7,
-    "УНІАН": 2,
-    "Українська правда": 2
+    "Суспільне Новини": 6,
+    "УНІАН": 3
   },
-  "window_end": "2026-12-21T02:29:20Z",
-  "window_start": "2026-12-20T02:29:20Z"
+  "window_end": "2026-12-21T09:31:07Z",
+  "window_start": "2026-12-20T09:31:07Z"
 }
