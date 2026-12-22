@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Military Operation",
+      "current_period": 22,
+      "delta": 14,
+      "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 8,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,164 +17,262 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-22T07:05:38+00:00",
-      "description": "До 36 выросло количество пострадавших в результате удара ВС РФ по Запорожью вечером 21 декабря. Среди раненых двое детей. Еще один человек погиб, сообщили в МВД Украины.",
+      "date": "2026-12-22T15:10:19+00:00",
+      "description": "Момент удара крылатых ракет \"Дань-Т\" по автожелезнодорожному мосту \"Крюковский\" в Кременчуге и последствия.\n\n📍Геопривязка\n\nВидео: @divannyevoini\nФото: @voenacher\n\n🔹 Мы в MAX",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Кременчуг",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
-        "astrapress",
+        "RVvoenkor",
+        "boris_rozhin",
+        "lost_armour",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-22T05:03:57+00:00",
-      "description": "Один человек погиб, еще 36, в том числе двое детей, ранены в результате атак на Запорожье и Запорожский район\n\nВсего за сутки оккупанты нанесли 756 ударов по 43 населенным пунктам Запорожской области.",
+      "date": "2026-12-22T15:05:18+00:00",
+      "description": "Операторы 50-й отдельной бригады \"Варяг\" уничтожили польскую 155-мм САУ AHS \"Krab\" ВСУ в районе н.п. Кушугум в Запорожской области\n\n📍Геопривязка\n\n🫡 Статистика \"Варяга\": https://lostarmour.info/tags/va",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Энергодар",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "dva_majors",
+        "lost_armour"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-22T14:20:43+00:00",
+      "description": "🇷🇺💥🇺🇦«Варяги» наносят массированные удары по мостам врага \n\n▪️ Бригада «Варяг» десятками «Гераней» атакует автомобильные мосты в оккупированной Киевом части ДНР.\n▪️На видео попадания по мостам в Славя",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Запорожье",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "astrapress",
+        "RVvoenkor",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-22T04:31:05+00:00",
-      "description": "ВСУ выпустили более 10 дронов по мосту в Херсонской области \n\nСегодня ночью Геническ вновь оказался под ударом. Украинские террористы предприняли очередную попытку атаковать мост на Арабатской стрелке",
+      "date": "2026-12-22T13:36:09+00:00",
+      "description": "В сети появилось видео атаки на Крюковский мост в Кременчуге, снятое камерами МОГа\n\nНа кадрах видно, что прилет пришелся не в опору, а рядом с ней, в воду. То есть вряд ли это тот самый удар, после ко",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Херсон",
+      "location": "Кременчуг",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
-        "dva_majors",
-        "wargonzo"
+        "RVvoenkor",
+        "boris_rozhin",
+        "lost_armour",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-22T03:55:33+00:00",
-      "description": "Херсонская область, губернатор: ночью противник вновь атаковал мост на Арабатской стрелке в Геническе\n\nВсего было выпущено более десяти беспилотников. В настоящее время движение транспорта по мосту вр",
+      "date": "2026-12-22T13:25:25+00:00",
+      "description": "‼️🇺🇦 «А что нам с того, что вы бомбите Россию?» — Кулеба признал разочарование украинцев в стратегии Зеленского\n\n▪️ Бывший глава МИД Украины Дмитрий Кулеба в интервью BBC заявил, что удары по России у",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "uniannet",
+        "voenkorKotenok"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-22T12:25:29+00:00",
+      "description": "‼️🇬🇧🇺🇦 Лондон готовит замену Зеленскому: Дмитриев прокомментировал версию о британском сценарии смены власти на Украине\n\n▪️ Украинская журналистка Диана Панченко предположила, что Великобритания намер",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 5,
+      "sources": [
+        "RVvoenkor",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet",
+        "voenkorKotenok"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-22T12:17:43+00:00",
+      "description": "РФ атакувала міст через Дніпро у Кременчуці: рух тимчасово зупинили\n\nМер додав, що готують альтернативні варіанти переправлення людей через Дніпро\n\n📰 підписатися",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Херсон",
+      "location": "Дніпро",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "dva_majors",
-        "wargonzo"
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-22T12:05:01+00:00",
+      "description": "‼️🇷🇺🇺🇦 В Кременчуге нанесён удар по мосту через Днепр\n\n▪️ Мэр города Виталий Малецкий сообщил, что движение по мосту после удара полностью остановлено.\n▪️ Городская администрация готовит альтернативны",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Кременчуг",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "boris_rozhin",
+        "lost_armour",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-22T11:52:48+00:00",
+      "description": "Украинские каналы пишут, что Генштаб ВСУ сообщил о внедрении модуля TargetHub боевой системы DELTA для цифрового управления целями.\n\nТеперь разведка, подразделения беспилотных систем и артиллерия рабо",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "voenkorKotenok"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-22T11:48:01+00:00",
+      "description": "Русня атаковала мост через Днепр в Кременчуге, движение приостановлено\n\nПо словам мэра Виталия Малецкого, обошлось без жертв и раненых. Сейчас службы оценивают повреждения и готовят альтернативные пер",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Кременчуг",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 6,
+  "corroborated_event_count": 14,
   "country_counts": {
-    "GB": 1,
-    "RU": 4,
-    "UA": 23,
-    "US": 2
+    "UA": 31,
+    "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 30,
+  "event_count": 32,
   "event_type_counts": {
-    "Military Operation": 8,
-    "Military Strike": 15,
+    "Military Operation": 3,
+    "Military Strike": 22,
     "Political Development": 7
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 6,
+    "cross_source_consistent_count": 14,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 24,
-    "rss_reports_not_independently_corroborated_count": 3
+    "not_independently_corroborated_count": 18,
+    "rss_reports_not_independently_corroborated_count": 2
   },
-  "generated_at": "2026-12-22T08:01:48Z",
+  "generated_at": "2026-12-22T15:50:42Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 14,
-  "not_verified_event_count": 24,
+  "new_since_previous_snapshot": 29,
+  "not_verified_event_count": 18,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Military Operation",
+      "current_period": 22,
+      "delta": 14,
+      "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 8,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 3,
-    "telegram": 27
+    "rss": 2,
+    "telegram": 30
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 11,
+      "events": 7,
       "location": "Запорожье"
     },
     {
       "country": "UA",
-      "events": 2,
-      "location": "Львов"
-    },
-    {
-      "country": "US",
-      "events": 2,
-      "location": "Вашингтон"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Геническ"
-    },
-    {
-      "country": "UA",
-      "events": 2,
+      "events": 6,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 2,
+      "events": 4,
+      "location": "Кременчуг"
+    },
+    {
+      "country": "UA",
+      "events": 3,
       "location": "Херсон"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 2,
-      "location": "Москва"
+      "location": "Kherson"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Дніпро"
     },
     {
       "country": "UA",
       "events": 1,
-      "location": "Кримський"
+      "location": "Энергодар"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Керчь"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 5,
-    "astrapress": 2,
-    "dva_majors": 2,
-    "exilenova_plus": 1,
-    "informnapalm": 1,
-    "kyivindependent_official": 2,
+    "RVvoenkor": 7,
+    "astrapress": 1,
+    "boris_rozhin": 2,
+    "dva_majors": 1,
+    "kyivindependent_official": 6,
     "lost_armour": 2,
-    "operativnoZSU": 2,
+    "operativnoZSU": 3,
+    "supernova_plus": 1,
     "ukrpravda_news": 2,
-    "uniannet": 4,
-    "wargonzo": 1,
-    "УНІАН": 2
+    "uniannet": 6,
+    "voenkorKotenok": 1,
+    "Суспільне Новини": 1
   },
-  "window_end": "2026-12-22T08:01:48Z",
-  "window_start": "2026-12-21T08:01:48Z"
+  "window_end": "2026-12-22T15:50:42Z",
+  "window_start": "2026-12-21T15:50:42Z"
 }
