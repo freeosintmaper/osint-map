@@ -4,12 +4,23 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 22,
-      "delta": 9,
+      "current_period": 8,
+      "delta": 8,
+      "event_type": "Military Operation",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 0,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 21,
+      "delta": 11,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 13,
+      "previous_period": 10,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,176 +28,111 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-21T18:50:01+00:00",
-      "description": "📱 📱 Після удару РФ у Запоріжжі проблеми зі звʼязком в операторів «Київстар» та Vodafone\n\nФахівці працюють над усуненням пошкоджень та відновленням стабільного зв’язку, додали у повідомленні\n\n📰 підписа",
-      "event_type": "Military Strike",
+      "date": "2026-12-21T23:42:01+00:00",
+      "description": "‼️🇺🇦🏴‍☠ Из-за ударов по мостам Запорожье фактически разделяется на два города\n\n▪️Город на неопределённый период времени будет существовать в режиме двух отдельных частей — левобережной и правобережной",
+      "event_type": "Military Operation",
       "fact_checked": false,
       "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 5,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "GB",
-      "date": "2026-12-21T18:41:26+00:00",
-      "description": "Посол України у Великій Британії Валерій Залужний, який написав заяву про звільнення, не братиме участі в нараді послів 22 грудня — УП. \n\nЯк додало джерело, «Залужний готується до остаточного повернен",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Лондон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
         "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-21T22:09:46+00:00",
+      "description": "Власти Запорожья не исключают сценарий, при котором город будет функционировать в режиме двух отдельных берегов из-за постоянных атак на мосты\n\n«Мы можем оказаться тогда, когда мосты будут работать в ",
+      "event_type": "Military Operation",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-21T19:47:16+00:00",
+      "description": "❗️Вантовий міст та гребля ДніпроГЕС в Запоріжжі закриті внаслідок російських ударів по них. Розробляється план за яким обласний центр деякий час функціонуватиме в режимі двох міст: Запоріжжя-Ліве та З",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "operativnoZSU",
         "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-21T17:27:34+00:00",
-      "description": "❗️В Запорожье из-за российских ударов начались перебои с мобильной связью. Повреждены линии связи, — ОВА\n\nНестабильно работают сети операторов «Киевстар» и Vodafone.\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube",
+      "date": "2026-12-21T15:49:01+00:00",
+      "description": "Унаслідок російських ударів по чотирьох районах Запоріжжя загинули двоє людей, ще щонайменше 14 дістали поранення. Росіяни пошкодили гуртожиток та навчальний корпус університету\n\n📰 підписатися",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 5,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-21T16:02:24+00:00",
-      "description": "Масштабы российского террора Запорожья просто сумасшедшие — в городе поврежден каждый второй (!) многоквартирный дом  В результате российских обстрелов в Запорожье пострадали более 2 тысяч многоэтажек",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "astrapress",
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-21T15:32:57+00:00",
-      "description": "❗️Ворожим ударом пошкоджено гуртожиток та скління в університеті в Запоріжжі, — ОВА \n\nВнаслідок цієї атаки постраждали 8 людей.\n\nЩе дві жінки поранено в результаті удару по Заводському району міста.\n\n",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 6,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "lost_armour",
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "GB",
-      "date": "2026-12-21T14:20:26+00:00",
-      "description": "‼️🇷🇺🇬🇧 Британия пригласила Россию к участию в мероприятиях G20 в 2027 году\n\n▪️ Об этом сообщил посол по особым поручениям МИД России Марат Бердыев.\n▪️ Российские представители смогут участвовать во вс",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Лондон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "RVvoenkor",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-21T12:40:01+00:00",
-      "description": "‼️🇷🇺🇺🇸 У Трампа предложили вернуть Европе дешёвый российский газ\n\n▪️ Спецпредставитель США и зять Трампа Джаред Кушнер считает, что изоляция России от европейского рынка не может продолжаться бесконеч",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Вашингтон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "voenkorKotenok"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-21T11:54:17+00:00",
-      "description": "На видео - результаты нанесения повторных ударов реактивными БПЛА «Герань-4» и «Герань-5» по эстакаде Днепровской ГЭС в г. Запорожье по состоянию на 21 (видео № 1) и 20 декабря (видео № 2). \n\n📍Локация",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "astrapress",
-        "lost_armour",
         "operativnoZSU",
         "ukrpravda_news"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 11,
+  "corroborated_event_count": 7,
   "country_counts": {
-    "GB": 2,
-    "RU": 4,
-    "UA": 26,
-    "US": 2
+    "GB": 1,
+    "RU": 3,
+    "UA": 29,
+    "US": 1
   },
   "editorially_fact_checked_count": 0,
   "event_count": 34,
   "event_type_counts": {
-    "Air Raid Alert": 1,
-    "Military Offensive": 1,
-    "Military Operation": 3,
-    "Military Strike": 22,
-    "Political Development": 7
+    "Military Operation": 8,
+    "Military Strike": 21,
+    "Political Development": 5
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 11,
+    "cross_source_consistent_count": 7,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 23,
+    "not_independently_corroborated_count": 27,
     "rss_reports_not_independently_corroborated_count": 5
   },
-  "generated_at": "2026-12-21T19:27:13Z",
+  "generated_at": "2026-12-22T01:45:13Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 22,
-  "not_verified_event_count": 23,
+  "new_since_previous_snapshot": 13,
+  "not_verified_event_count": 27,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 22,
-      "delta": 9,
+      "current_period": 8,
+      "delta": 8,
+      "event_type": "Military Operation",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 0,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 21,
+      "delta": 11,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 13,
+      "previous_period": 10,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -198,13 +144,8 @@
   "top_locations": [
     {
       "country": "UA",
-      "events": 13,
+      "events": 17,
       "location": "Запорожье"
-    },
-    {
-      "country": "RU",
-      "events": 3,
-      "location": "Москва"
     },
     {
       "country": "UA",
@@ -212,45 +153,50 @@
       "location": "Харьков"
     },
     {
-      "country": "GB",
+      "country": "RU",
       "events": 2,
-      "location": "Лондон"
+      "location": "Москва"
     },
     {
       "country": "UA",
       "events": 2,
+      "location": "Полтава"
+    },
+    {
+      "country": "RU",
+      "events": 1,
+      "location": "Краснодар"
+    },
+    {
+      "country": "UA",
+      "events": 1,
       "location": "Киев"
     },
     {
-      "country": "US",
-      "events": 2,
-      "location": "Вашингтон"
-    },
-    {
       "country": "UA",
       "events": 1,
-      "location": "Краматорск"
+      "location": "Славянск"
     },
     {
-      "country": "UA",
+      "country": "GB",
       "events": 1,
-      "location": "Тернополь"
+      "location": "Лондон"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 3,
-    "astrapress": 2,
-    "boris_rozhin": 1,
-    "dva_majors": 2,
+    "RVvoenkor": 4,
+    "astrapress": 1,
+    "boris_rozhin": 2,
+    "dva_majors": 1,
     "kyivindependent_official": 2,
     "lost_armour": 10,
     "operativnoZSU": 1,
     "readovkanews": 1,
-    "ukrpravda_news": 4,
-    "uniannet": 3,
-    "Суспільне Новини": 2,
-    "УНІАН": 3
+    "ukrpravda_news": 3,
+    "uniannet": 1,
+    "Суспільне Новини": 3,
+    "УНІАН": 2
   },
-  "window_end": "2026-12-21T19:27:13Z",
-  "window_start": "2026-12-20T19:27:13Z"
+  "window_end": "2026-12-22T01:45:13Z",
+  "window_start": "2026-12-21T01:45:13Z"
 }
