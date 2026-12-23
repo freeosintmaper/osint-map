@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 41,
-      "delta": 37,
+      "current_period": 39,
+      "delta": 31,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 4,
+      "previous_period": 8,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,33 +17,31 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-23T07:35:02+00:00",
-      "description": "До двух возросло число погибших в результате российской атаки в Киеве, еще 18 пострадали, — ГСЧС  «Количество погибших увеличилось до 2 человек, еще 18 пострадали в результате российской атаки. В наст",
+      "date": "2026-12-23T15:05:17+00:00",
+      "description": "В результате российской атаки на Днепр погибли два человека, еще шестеро пострадали, — власти\n\nОдин из ударов пришелся по гражданскому автомобилю в Синельниковском районе. От полученных ранений на мес",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Днепр",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
         "astrapress",
-        "boris_rozhin",
-        "dva_majors",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-23T07:31:16+00:00",
-      "description": "❗️Попередньо, четверо людей постраждали внаслідок падіння уламків ракети на проїжджу частину в Оболонському районі Києва, — Кличко\n\n🫡https://t.me/operativnoZSU/",
+      "date": "2026-12-23T15:00:31+00:00",
+      "description": "В Шевченковском районе Киева российский дрон упал на трехэтажное здание международной организации, — мэр\n\nМестные каналы пишут, что попадание пришлось на офис Международного комитета Красного Креста.",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 4,
       "sources": [
+        "RVvoenkor",
         "astrapress",
-        "operativnoZSU",
         "ukrpravda_news",
         "uniannet"
       ],
@@ -51,39 +49,39 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-23T07:16:06+00:00",
-      "description": "‼️ В Киеве полиция перекрыла все мосты \n\nКак сообщил глава МВД Выговский, в связи с ракетной угрозой, движение по всем мостам Киева будет перекрыто патрульными полицейскими.\n\n«Просим водителей учитыва",
-      "event_type": "Air Raid Alert",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-23T07:05:33+00:00",
-      "description": "В Киеве очередной прилет баллистики после объявления красной угрозы, виден дым \n\nУНИАН в🕸Google | 👥X | 📺YouTube |🧵Threads",
-      "event_type": "Air Raid Alert",
+      "date": "2026-12-23T14:54:48+00:00",
+      "description": "❗️В центре Киева после падения БпЛА загорелось здание, – местные каналы\n\nПрилет пришёлся неподалёку от Бессарабского рынка. Предварительно, здание нежилое. На месте действуют оперативные службы.\n\nКром",
+      "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "ukrpravda_news",
+        "astrapress",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-23T06:54:41+00:00",
-      "description": "❗️Червоний рівень тривоги для Києва через ракетну загрозу  🫡https://t.me/operativnoZSU/\n\n❗️Здійснено пуски балістики з півночі на Київщину \n\n🫡https://t.me/operativnoZSU/",
+      "date": "2026-12-23T14:45:19+00:00",
+      "description": "В Киевской области в результате утренней атаки РФ на территории Вышгородского района три человека получили травмы, — ГСЧС\n\nКроме того, повреждены 15 жилых домов, таунхаус и легковой автомобиль. Продол",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-23T14:30:41+00:00",
+      "description": "❗️Наразі відомо про трьох постраждалих внаслідок удару по багатоповерхівці в Запоріжжі, — ОВА   🫡https://t.me/operativnoZSU/\n\n❗️Кількість постраждалих внаслідок удару по багатоповерхівці в Запоріжжі з",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
@@ -97,31 +95,47 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-23T06:52:55+00:00",
-      "description": "❗️Червоний рівень тривоги для Києва через ракетну загрозу\n\n🫡https://t.me/operativnoZSU/",
-      "event_type": "Air Raid Alert",
+      "date": "2026-12-23T14:22:31+00:00",
+      "description": "В Днепре также горят автомобили после ударов по городу  Орков корежит от скорого наступления перемирия, стремятся убить как можно больше людей, чтобы насытиться.  УНИАН в🕸Google | 👥X | 📺YouTube |🧵Thre",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Днепр",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "operativnoZSU",
-        "ukrpravda_news",
+        "astrapress",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-23T06:26:56+00:00",
-      "description": "Один человек погиб, еще один ранен в результате ударов БПЛА в «Приазовском муниципальном округе» оккупированной части Запорожской области, — «губернатор» \n\n«В результате попадания одного БпЛА поврежде",
+      "date": "2026-12-23T13:13:30+00:00",
+      "description": "❗️Пʼятеро людей загинули внаслідок російського удару по проїжджій частині у Подільському районі Києва — горіли 14 автомобілів, повідомляє столична влада.\n\nВсього з вечора 22 грудня армія РФ атакувала ",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-23T13:03:23+00:00",
+      "description": "⚡️ Движение по Подольскому мосту в Киев перекрыто в обоих направлениях, – сообщает полиция  УНИАН в🕸Google | 👥X | 📺YouTube |🧵Threads\n\n‼️В результате удара по Подольскому мосту в Киеве предварительно п",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "astrapress",
+        "RVvoenkor",
         "dva_majors",
         "uniannet"
       ],
@@ -129,113 +143,101 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-23T06:25:36+00:00",
-      "description": "У Києві через російську атаку в ніч на 23 грудня загинули двоє людей, ще 18 — постраждали.\n\nУ Дарницькому районі на місці ворожого удару по території приватного сектору, де горіли житлові будинки, вия",
+      "date": "2026-12-23T12:35:49+00:00",
+      "description": "‼️🇺🇦🔥На одном из мостов Киева после массированной атаки пылают машины.\n\n▪️В результате российских ударов следом за Северным мостом в Киеве закрыли и Подольский мост.\n▪️Об остановке движения по Подольс",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "astrapress",
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-23T06:14:49+00:00",
-      "description": "Москва и Подмосковье под атакой БПЛА, в аэропортах введены ограничения на использование воздушного пространства, — власти  Мэр Сергей Собянин сообщил, что 23 декабря уничтожены уже 42 БПЛА, летевших н",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "RVvoenkor",
-        "astrapress"
+        "dva_majors",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-23T05:51:56+00:00",
-      "description": "❗️Ворог завдав удару по приватному сектору в Дніпровському районі Запоріжжя. Постраждала жінка, — ОВА \n\nНа місці виникла пожежа, пошкоджено фасади сусідніх будівель.\n\nUpd: 1 людина загинула та 1 постр",
+      "date": "2026-12-23T12:13:54+00:00",
+      "description": "У Подільському районі Києва внаслідок російської атаки палають автівки на проїжджій частині — є постраждалі, повідомили у КМВА\n\n📰 підписатися",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "astrapress",
         "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 17,
+  "corroborated_event_count": 12,
   "country_counts": {
     "RU": 2,
-    "UA": 46,
+    "UA": 40,
     "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 49,
+  "event_count": 43,
   "event_type_counts": {
-    "Air Raid Alert": 3,
+    "Air Raid Alert": 1,
     "Military Offensive": 1,
-    "Military Operation": 2,
-    "Military Strike": 41,
-    "Political Development": 2
+    "Military Operation": 1,
+    "Military Strike": 39,
+    "Political Development": 1
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 17,
+    "cross_source_consistent_count": 12,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 32,
-    "rss_reports_not_independently_corroborated_count": 9
+    "not_independently_corroborated_count": 31,
+    "rss_reports_not_independently_corroborated_count": 6
   },
-  "generated_at": "2026-12-23T07:42:58Z",
+  "generated_at": "2026-12-23T15:18:16Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 28,
-  "not_verified_event_count": 32,
+  "new_since_previous_snapshot": 30,
+  "not_verified_event_count": 31,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 41,
-      "delta": 37,
+      "current_period": 39,
+      "delta": 31,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 4,
+      "previous_period": 8,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 9,
-    "telegram": 40
+    "rss": 6,
+    "telegram": 37
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 30,
+      "events": 25,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 6,
+      "events": 7,
       "location": "Запорожье"
     },
     {
-      "country": "RU",
+      "country": "UA",
+      "events": 3,
+      "location": "Днепр"
+    },
+    {
+      "country": "UA",
       "events": 2,
-      "location": "Москва"
+      "location": "Подольск"
     },
     {
       "country": "US",
@@ -243,40 +245,35 @@
       "location": "Вашингтон"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 1,
-      "location": "Красноармейск"
+      "location": "Белгород"
+    },
+    {
+      "country": "RU",
+      "events": 1,
+      "location": "Санкт-Петербург"
     },
     {
       "country": "UA",
       "events": 1,
-      "location": "Генічеськ"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Краматорск"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Кременчуг"
+      "location": "Киеву"
     }
   ],
   "top_sources": {
-    "BBC News Україна": 2,
-    "RVvoenkor": 9,
-    "The Kyiv Independent": 2,
-    "astrapress": 6,
+    "BBC News Україна": 1,
+    "RVvoenkor": 7,
+    "astrapress": 3,
     "boris_rozhin": 2,
-    "dva_majors": 4,
-    "kyivindependent_official": 8,
-    "lost_armour": 2,
-    "operativnoZSU": 4,
-    "ukrpravda_news": 6,
-    "uniannet": 5,
-    "Суспільне Новини": 3
+    "dva_majors": 1,
+    "kyivindependent_official": 7,
+    "operativnoZSU": 2,
+    "rybar": 2,
+    "ukrpravda_news": 4,
+    "uniannet": 8,
+    "Суспільне Новини": 2,
+    "Українська правда": 2
   },
-  "window_end": "2026-12-23T07:42:58Z",
-  "window_start": "2026-12-22T07:42:58Z"
+  "window_end": "2026-12-23T15:18:16Z",
+  "window_start": "2026-12-22T15:18:16Z"
 }
