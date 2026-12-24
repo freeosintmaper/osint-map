@@ -5,33 +5,22 @@
     {
       "classification": "analytical_signal",
       "current_period": 8,
-      "delta": 6,
+      "delta": 8,
       "event_type": "Military Offensive",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
+      "previous_period": 0,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
     {
       "classification": "analytical_signal",
-      "current_period": 44,
+      "current_period": 40,
       "delta": 38,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 6,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 9,
-      "delta": 9,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -39,25 +28,23 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-24T13:44:14+00:00",
-      "description": "В Кремле заявили, что планов продлевать перемирие с Киевом нет  Пресс-секретарь Путина Дмитрий Песков заявил, что продление рождественского перемирия до 8 января не обсуждалось.   «Таких обсуждений не",
+      "date": "2026-12-24T17:22:01+00:00",
+      "description": "😳 Хиллари Клинтон рассказала, как они с мужем, экс-президентом США Биллом Клинтоном, забыли дочь в Кремле\n\nЭто произошло во время визита в Москву в 1990-е годы. После встречи с Борисом Ельциным супруг",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
-        "astrapress",
-        "boris_rozhin",
-        "readovkanews",
-        "ukrpravda_news"
+        "ukrpravda_news",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-24T11:45:13+00:00",
-      "description": "Голова фракції «Слуга народу» Арахамія заявив, що США запустили механізм контролю за дотриманням різдвяного перемир’я за участі України та Росії, натомість речник Кремля Пєсков заявив, що Москві про т",
+      "date": "2026-12-24T16:11:48+00:00",
+      "description": "Путин снова усомнился в праве украинских властей подписывать мирный договор и заявил, что по оккупированным территориям нужен референдум\n\nВладимир Путин 24 декабря ответил на вопросы журналиста «Весте",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Москва",
@@ -66,120 +53,89 @@
       "sources": [
         "astrapress",
         "boris_rozhin",
-        "readovkanews",
-        "ukrpravda_news"
+        "epoddubny",
+        "readovkanews"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-24T10:26:20+00:00",
-      "description": "Минобороны РФ заявило, что соблюдает перемирие, а ВСУ нарушили режим тишины 346 раз  При этом в российском военном ведомстве отметили, что с начала режима прекращения огня в целом наблюдалось снижение",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-24T15:46:01+00:00",
+      "description": "‼️🇺🇦🏴‍☠ Киевская энергетика получила крупнейшие повреждения за всю историю — заявили в Раде\n\n▪️ По словам депутата Верховной рады Алексея Кучеренко, в результате последней массированной российской ата",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
-        "astrapress",
-        "boris_rozhin",
-        "readovkanews",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-24T09:05:10+00:00",
-      "description": "Рождественское перемирие началось  С полуночи 24 декабря до нуля часов 26 декабря в зоне СВО на Украине начал действовать режим прекращения огня, сообщили в Минобороны РФ. Войскам приказали остановить",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "astrapress",
-        "boris_rozhin",
-        "readovkanews",
-        "ukrpravda_news"
+        "RVvoenkor",
+        "astrapress"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 5,
+  "corroborated_event_count": 7,
   "country_counts": {
     "RU": 7,
-    "UA": 55,
-    "US": 1
+    "UA": 49
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 63,
+  "event_count": 56,
   "event_type_counts": {
     "Military Offensive": 8,
     "Military Operation": 2,
-    "Military Strike": 44,
-    "Political Development": 9
+    "Military Strike": 40,
+    "Political Development": 6
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 5,
+    "cross_source_consistent_count": 7,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 58,
-    "rss_reports_not_independently_corroborated_count": 42
+    "not_independently_corroborated_count": 49,
+    "rss_reports_not_independently_corroborated_count": 40
   },
-  "generated_at": "2026-12-24T14:55:20Z",
+  "generated_at": "2026-12-24T20:26:46Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 18,
-  "not_verified_event_count": 58,
+  "new_since_previous_snapshot": 5,
+  "not_verified_event_count": 49,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
       "current_period": 8,
-      "delta": 6,
+      "delta": 8,
       "event_type": "Military Offensive",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 2,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 44,
-      "delta": 38,
-      "event_type": "Military Strike",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 6,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 9,
-      "delta": 9,
-      "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
       "previous_period": 0,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 40,
+      "delta": 38,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 2,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 42,
-    "telegram": 21
+    "rss": 40,
+    "telegram": 16
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 16,
+      "events": 13,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 14,
+      "events": 13,
       "location": "Запорожье"
     },
     {
@@ -195,17 +151,17 @@
     {
       "country": "UA",
       "events": 4,
+      "location": "Херсон"
+    },
+    {
+      "country": "UA",
+      "events": 4,
       "location": "Харьков"
     },
     {
       "country": "UA",
-      "events": 3,
+      "events": 2,
       "location": "Краматорск"
-    },
-    {
-      "country": "UA",
-      "events": 3,
-      "location": "Херсон"
     },
     {
       "country": "UA",
@@ -217,16 +173,16 @@
     "BBC News Україна": 2,
     "The Kyiv Independent": 4,
     "astrapress": 3,
+    "bazabazon": 1,
+    "boris_rozhin": 1,
     "kyivindependent_official": 3,
     "lost_armour": 3,
-    "operativnoZSU": 2,
     "readovkanews": 2,
-    "ukrpravda_news": 4,
-    "uniannet": 3,
+    "uniannet": 2,
     "Суспільне Новини": 16,
-    "УНІАН": 9,
+    "УНІАН": 7,
     "Українська правда": 11
   },
-  "window_end": "2026-12-24T14:55:20Z",
-  "window_start": "2026-12-17T14:55:20Z"
+  "window_end": "2026-12-24T20:26:46Z",
+  "window_start": "2026-12-17T20:26:46Z"
 }

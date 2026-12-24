@@ -1,160 +1,7 @@
 {
-  "current_event_count": 63,
+  "current_event_count": 56,
   "date_utc": "2026-12-24",
   "events_added": [
-    {
-      "event": {
-        "channel": "ukrpravda_news",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-23T21:59:30+00:00",
-        "description": "Зеленський в інтерв’ю Axios заявив, що 22 грудня попередив Трампа про те, що Росія планує масштабну атаку на Україну напередодні різдвяного перемир’я, та закликав його втрутитися.\n\n«Трамп сказав: «Так",
-        "event_type": "Political Development",
-        "id": 6,
-        "lat": 50.4501,
-        "lng": 30.5234,
-        "location": "Киев",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "ukrpravda_news",
-            "date": "2026-12-23T21:59:30+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/ukrpravda_news/88367"
-          }
-        ],
-        "url": "https://t.me/ukrpravda_news/88367",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "20d934404e0dbdfe3d56f74ecaed54e7c2f81b32a2aca0bf0b3b315f781f32f8"
-    },
-    {
-      "event": {
-        "channel": "ukrpravda_news",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "US",
-        "date": "2026-12-24T06:33:26+00:00",
-        "description": "Трамп заявив, що різдвяне перемир’я між Україною та Росією є важливим кроком на шляху до миру.\n\nКрім того, глава Білого дому згадав про найбільший за час війни обмін полоненими, який відбувся минулого",
-        "event_type": "Political Development",
-        "id": 8,
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "location": "Вашингтон",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "ukrpravda_news",
-            "date": "2026-12-24T06:33:26+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/ukrpravda_news/88368"
-          }
-        ],
-        "url": "https://t.me/ukrpravda_news/88368",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "ukrpravda_news",
-          "uniannet"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "42afb837aa14a47e503f35cc4989b46b41970563b0b47c3b1cc02bdb0fe765d9"
-    },
-    {
-      "event": {
-        "channel": "readovkanews",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-24T04:24:24+00:00",
-        "description": "Рождественское перемирие началось\n\nС полуночи 24 декабря до нуля часов 26 декабря в зоне СВО на Украине начал действовать режим прекращения огня, сообщили в Минобороны РФ. Войскам приказали остановить",
-        "event_type": "Political Development",
-        "id": 30,
-        "lat": 55.7558,
-        "lng": 37.6173,
-        "location": "Москва",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "readovkanews",
-            "date": "2026-12-24T04:24:24+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/readovkanews/118189"
-          }
-        ],
-        "url": "https://t.me/readovkanews/118189",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "b0ca5ba73b6ce953fc0c674d3870606bb8fa9d6a65f97c122c728daa35f1387c"
-    },
-    {
-      "event": {
-        "channel": "uniannet",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-24T14:50:09+00:00",
-        "description": "🤬 Российские удары 22-23 декабря нанесли крупнейший за всю войну ущерб энергетической инфраструктуре Киева, – нардеп\n\nПо словам народного депутата Алексея Кучеренко, около 5% столицы остаются без элек",
-        "event_type": "Military Strike",
-        "id": 9,
-        "lat": 50.4501,
-        "lng": 30.5234,
-        "location": "Киев",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "uniannet",
-            "date": "2026-12-24T14:50:09+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/uniannet/210640"
-          }
-        ],
-        "url": "https://t.me/uniannet/210640",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "4384ce790f00998d2447f6f1a22aa59f52911052cdb6833deb60a6278742afc5"
-    },
-    {
-      "event": {
-        "channel": "uniannet",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-24T14:39:19+00:00",
-        "description": "❗️В Днепре прозвучал взрыв, – местные каналы\n\nЧто именно взорвалось пока не ясно.\n🤬163👍117😁53🙏30😢17😱15👀7❤5🤨4\n  \n  \n    20.1K views14:39",
-        "event_type": "Military Strike",
-        "id": 8,
-        "lat": 48.4647,
-        "lng": 35.0462,
-        "location": "Днепр",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "uniannet",
-            "date": "2026-12-24T14:39:19+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/uniannet/210639"
-          }
-        ],
-        "url": "https://t.me/uniannet/210639",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "74ce582bfbeab850bfc1096bc6dfe7a40dcd31ad48bfcf5e1d115b19f5d2c473"
-    },
     {
       "event": {
         "channel": "rss_unian",
@@ -264,66 +111,6 @@
     },
     {
       "event": {
-        "channel": "operativnoZSU",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-24T11:42:11+00:00",
-        "description": "Путінське \"перемир'я\": рашисти атакували Краматорськ, місто без світла, газу та води\n\nhttps://t.me/operativnoZSU/\n🤬1.94K😢248😁18😱16🙏12❤7👍2\n  \n  \n    40.1K views11:42",
-        "event_type": "Military Strike",
-        "id": 2,
-        "lat": 48.73106,
-        "lng": 37.56779,
-        "location": "Краматорськ",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "operativnoZSU",
-            "date": "2026-12-24T11:42:11+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/operativnoZSU/229266"
-          }
-        ],
-        "url": "https://t.me/operativnoZSU/229266",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "58d9dc39740e4dcf36482f66308f6945e6cfbe707afc368e3cd590e918719c00"
-    },
-    {
-      "event": {
-        "channel": "uniannet",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-24T11:33:12+00:00",
-        "description": "🤬 В первый же день “перемирия” россияне ударили по критической инфраструктуре Краматорска, - горсовет\n\nГород обесточен.\n\nРанее сообщалось об ударах дронами по Запорожью.\n\nУНИАН в 🕸Google | 👥 X | 📺 You",
-        "event_type": "Military Strike",
-        "id": 7,
-        "lat": 48.7389,
-        "lng": 37.5848,
-        "location": "Краматорск",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "uniannet",
-            "date": "2026-12-24T11:33:12+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/uniannet/210623"
-          }
-        ],
-        "url": "https://t.me/uniannet/210623",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "52912e5ae98a5cea3f93516e6bd31a584ae1200e6181be4f5ef1b6b15d4e26a6"
-    },
-    {
-      "event": {
         "channel": "astrapress",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -351,41 +138,6 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "044678ce6b3074045924138d4b57630034880f1439ac454b1d9c88915ff2ea4c"
-    },
-    {
-      "event": {
-        "channel": "astrapress",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-24T10:26:20+00:00",
-        "description": "Минобороны РФ заявило, что соблюдает перемирие, а ВСУ нарушили режим тишины 346 раз  При этом в российском военном ведомстве отметили, что с начала режима прекращения огня в целом наблюдалось снижение",
-        "event_type": "Political Development",
-        "id": 14,
-        "lat": 55.7558,
-        "lng": 37.6173,
-        "location": "Москва",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "astrapress",
-            "date": "2026-12-24T10:26:20+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/astrapress/134826"
-          }
-        ],
-        "url": "https://t.me/astrapress/134826",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "astrapress",
-          "boris_rozhin",
-          "readovkanews",
-          "ukrpravda_news"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "5a5725b2276607b634634159368675362e80217a3071cb9c62928dcd3cadd95f"
     },
     {
       "event": {
@@ -516,66 +268,6 @@
     },
     {
       "event": {
-        "channel": "ukrpravda_news",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-24T08:08:22+00:00",
-        "description": "Глава фракції «Слуга народу» у Верховній Раді Давид Арахамія заявив, що США запустили механізм моніторингу дотримання різдвяного перемир’я за участі представників ГУР та російської ГРУ.\n\nЗеленський до",
-        "event_type": "Political Development",
-        "id": 5,
-        "lat": 50.4501,
-        "lng": 30.5234,
-        "location": "Киев",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "ukrpravda_news",
-            "date": "2026-12-24T08:08:22+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/ukrpravda_news/88372"
-          }
-        ],
-        "url": "https://t.me/ukrpravda_news/88372",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "e50f32fc6b472d0cf1beb384dc8b58b957da11f8a0b6395a6e2abd6e24efffb0"
-    },
-    {
-      "event": {
-        "channel": "operativnoZSU",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-24T07:31:44+00:00",
-        "description": "Ще кадри відбиття сьогоднішнього російського накату на Оріхівському напрямку\n\n\n\n\n  \n\n\n1:16\n\n  \n    This media is not supported in your browser\n    VIEW IN TELEGRAM",
-        "event_type": "Military Operation",
-        "id": 1,
-        "lat": 47.57613,
-        "lng": 35.78333,
-        "location": "Оріхів",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "operativnoZSU",
-            "date": "2026-12-24T07:31:44+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/operativnoZSU/229254"
-          }
-        ],
-        "url": "https://t.me/operativnoZSU/229254",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "25164c480a24ec53e9d004a8b667d706e00afc84f34568d1bce8b431ed1b2469"
-    },
-    {
-      "event": {
         "channel": "lost_armour",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -663,6 +355,185 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "89abcb4b296590e600e30fe1b3abd16c5abfb48f7055a1716245398c90c294a7"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-24T19:20:20+00:00",
+        "description": "❗️Русня ранила трех человек на Херсонщине за время «рождественского перемирия»\n\nВ районе Берислава российский FPV-дрон атаковал автомобили, в результате чего пострадали два человека. Еще один беспилот",
+        "event_type": "Military Strike",
+        "id": 3,
+        "lat": 46.6354,
+        "lng": 32.6169,
+        "location": "Херсон",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-24T19:20:20+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210668"
+          }
+        ],
+        "url": "https://t.me/uniannet/210668",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "935ffae5f04aba728f01d44c201af1cad4bc69ae278e2e583e01771d47008c51"
+    },
+    {
+      "event": {
+        "channel": "bazabazon",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-24T19:08:10+00:00",
+        "description": "В Новомосковске обрушилась часть здания школы № 18. Стена рухнула сразу с первого по четвёртый этаж — на месте образовалась груда строительных обломков.\n\nПосле происшествия школьники начали делиться в",
+        "event_type": "Military Operation",
+        "id": 11,
+        "lat": 48.62893,
+        "lng": 35.2589,
+        "location": "Новомосковск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "bazabazon",
+            "date": "2026-12-24T19:08:10+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/bazabazon/51984"
+          }
+        ],
+        "url": "https://t.me/bazabazon/51984",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "a6bc1318e627e48ac00236a7b975afeab99a8291f8f78523568fda68fbf18430"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T17:22:01+00:00",
+        "description": "😳 Хиллари Клинтон рассказала, как они с мужем, экс-президентом США Биллом Клинтоном, забыли дочь в Кремле\n\nЭто произошло во время визита в Москву в 1990-е годы. После встречи с Борисом Ельциным супруг",
+        "event_type": "Political Development",
+        "id": 2,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-24T17:22:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210662"
+          }
+        ],
+        "url": "https://t.me/uniannet/210662",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "d148ba5c75c1a110cf4b9e254359a341c1e7c71d0b925b022e35814cfffda417"
+    },
+    {
+      "event": {
+        "channel": "astrapress,boris_rozhin,epoddubny,readovkanews",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T16:11:48+00:00",
+        "description": "Путин снова усомнился в праве украинских властей подписывать мирный договор и заявил, что по оккупированным территориям нужен референдум\n\nВладимир Путин 24 декабря ответил на вопросы журналиста «Весте",
+        "event_type": "Political Development",
+        "id": 10,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 4,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-24T16:11:48+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134842"
+          },
+          {
+            "channel": "readovkanews",
+            "date": "2026-12-24T16:23:19+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/readovkanews/118206"
+          },
+          {
+            "channel": "boris_rozhin",
+            "date": "2026-12-24T16:40:43+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/boris_rozhin/237996"
+          },
+          {
+            "channel": "epoddubny",
+            "date": "2026-12-24T16:49:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/epoddubny/30534"
+          }
+        ],
+        "url": "https://t.me/astrapress/134842",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "boris_rozhin",
+          "epoddubny",
+          "readovkanews"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "aac6e9dfe46f49a48f5b4b69a5c17b7ec751c2834b8ffea145551665d5aaf084"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-24T15:46:01+00:00",
+        "description": "‼️🇺🇦🏴‍☠ Киевская энергетика получила крупнейшие повреждения за всю историю — заявили в Раде\n\n▪️ По словам депутата Верховной рады Алексея Кучеренко, в результате последней массированной российской ата",
+        "event_type": "Military Strike",
+        "id": 19,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-24T15:46:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/129843"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/129843",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "astrapress"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "6094a66f445c9e5180cbe49f602f6f0d36e2dd78fc43784d906efc8082f990a0"
     }
   ],
   "events_removed": [
@@ -1906,8 +1777,70 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "0af2a6495e40e4e17732efcc9a145230adb957259ca92de3b44f1695f37a1b88"
+    },
+    {
+      "event": {
+        "channel": "rss_unian",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-17T19:38:45Z",
+        "description": "Росія атакувала Запоріжжя дронами незвичайної форми: Флеш розповів про їхню особливість",
+        "event_type": "Military Strike",
+        "id": "rss-ed159609f78953773f-fe13d6",
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_unian",
+            "date": "2026-12-17T19:38:45Z",
+            "publisher": "УНІАН",
+            "source_type": "rss",
+            "url": "https://www.unian.ua/weapons/zaporizhzhya-atakuvali-droni-nezvichnoji-formi-shcho-vidomo-pro-tihi-bezpilotniki-13594827.html"
+          }
+        ],
+        "url": "https://www.unian.ua/weapons/zaporizhzhya-atakuvali-droni-nezvichnoji-formi-shcho-vidomo-pro-tihi-bezpilotniki-13594827.html",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "7b4b7cc7fd257a1c2b22d555ae3c36c98d1a45e8d096f3f3ca147f1fe0a29278"
+    },
+    {
+      "event": {
+        "channel": "rss_unian",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-17T19:32:00Z",
+        "description": "Майже 60 тонн вибухівки, 200 ракет і не тільки: ЗМІ дізнались, що вибухало на складах у Київській області",
+        "event_type": "Military Strike",
+        "id": "rss-66cf23c4217f17d9ca-524c8a",
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_unian",
+            "date": "2026-12-17T19:32:00Z",
+            "publisher": "УНІАН",
+            "source_type": "rss",
+            "url": "https://www.unian.ua/incidents/zmi-diznalis-shcho-vibuhalo-na-skladah-u-kijivskiy-oblasti-13594803.html"
+          }
+        ],
+        "url": "https://www.unian.ua/incidents/zmi-diznalis-shcho-vibuhalo-na-skladah-u-kijivskiy-oblasti-13594803.html",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "e83b8d8bb6c41635f20d060185b8030c80abc33bc353ef312d219f2d1a3e6ec9"
     }
   ],
-  "generated_at": "2026-12-24T14:55:20Z",
+  "generated_at": "2026-12-24T20:26:46Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }
