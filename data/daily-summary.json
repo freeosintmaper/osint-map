@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 25,
-      "delta": 14,
+      "current_period": 22,
+      "delta": 11,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -17,23 +17,8 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-23T20:39:05+00:00",
-      "description": "Силы ПВО отражают воздушную атаку беспилотников в Ростове-на-Дону и Аксае, — губернатор Ростовской области  В настоящее время действует беспилотная опасность по Ростовской области.  Мэр Ростова-на-Дон",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Ростов-на-Дону",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "dva_majors"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-23T19:39:28+00:00",
-      "description": "Силы ПВО отражают воздушную атаку беспилотников в Ростове-на-Дону и Аксае, — губернатор Ростовской области\n\nВ настоящее время действует беспилотная опасность по Ростовской области.\n\nМэр Ростова-на-Дон",
+      "date": "2026-12-23T22:35:38+00:00",
+      "description": "В Ростове-на-Дону во время атаки БПЛА загорелась заправка «Донрегионгаз», — OSINT-анализ ASTRA   Губернатор Ростовской области об отражении воздушной атаки объявил около 22:00. Жители Ростова-на-Дону ",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Ростов-на-Дону",
@@ -47,8 +32,8 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-23T15:42:59+00:00",
-      "description": "В Киеве прилеты баллистических ракет по Подольскому мосту. Посреди бела дня. Без массированной атаки и перегрузки ПВО.   Движение по Подольскому мосту закрыто с левого берега на правый, сообщает Киевп",
+      "date": "2026-12-23T22:22:07+00:00",
+      "description": "‼️🇺🇦🏴‍☠В Киеве мощный блэкаут: 75% города без света и воды \n\n▪️В Киеве ночью продолжаются перебои с электричеством: произошла авария на одном из энергообъектов.\n▪️Без света остались 75% киевлян. Также",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
@@ -59,39 +44,67 @@
         "dva_majors"
       ],
       "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-23T21:54:43+00:00",
+      "description": "В результате атаки на Ростовскую область есть пострадавшие, — губернатор региона  «Продолжается массированная вражеская атака на наш регион. Работают силы ПВО. Действует ракетная и беспилотная опаснос",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Ростов-на-Дону",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "dva_majors"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-23T19:19:48+00:00",
+      "description": "Налет на Ростовскую область. Губернатор:\n\n‼️Прямо сейчас идет отражение воздушной атаки в городах Ростове-на-Дону и Аксае. Работают силы ПВО.\n\nПоследствия будут уточняться.\n\n‼️ В настоящее время дейст",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Ростов-на-Дону",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "dva_majors"
+      ],
+      "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 4,
+  "corroborated_event_count": 6,
   "country_counts": {
     "RU": 5,
-    "UA": 28
+    "UA": 23
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 33,
+  "event_count": 28,
   "event_type_counts": {
-    "Air Raid Alert": 1,
     "Military Offensive": 2,
-    "Military Operation": 2,
-    "Military Strike": 25,
-    "Political Development": 3
+    "Military Strike": 22,
+    "Political Development": 4
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 4,
+    "cross_source_consistent_count": 6,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 29,
+    "not_independently_corroborated_count": 22,
     "rss_reports_not_independently_corroborated_count": 3
   },
-  "generated_at": "2026-12-23T20:48:05Z",
+  "generated_at": "2026-12-24T00:58:19Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 24,
-  "not_verified_event_count": 29,
+  "new_since_previous_snapshot": 8,
+  "not_verified_event_count": 22,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 25,
-      "delta": 14,
+      "current_period": 22,
+      "delta": 11,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -102,33 +115,33 @@
   ],
   "source_type_counts": {
     "rss": 3,
-    "telegram": 30
+    "telegram": 25
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 17,
+      "events": 13,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 8,
+      "events": 6,
       "location": "Запорожье"
     },
     {
       "country": "RU",
-      "events": 4,
+      "events": 5,
       "location": "Ростов-на-Дону"
     },
     {
       "country": "UA",
       "events": 1,
-      "location": "Мелитополь"
+      "location": "Чернигов"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 1,
-      "location": "Майкоп"
+      "location": "Мелитополь"
     },
     {
       "country": "UA",
@@ -143,18 +156,18 @@
   ],
   "top_sources": {
     "BBC News Україна": 1,
-    "RVvoenkor": 3,
-    "astrapress": 5,
+    "RVvoenkor": 2,
+    "astrapress": 3,
     "boris_rozhin": 1,
     "dva_majors": 3,
-    "exilenova_plus": 1,
-    "kyivindependent_official": 9,
+    "kyivindependent_official": 7,
     "operativnoZSU": 1,
     "ukrpravda_news": 5,
-    "uniannet": 3,
+    "uniannet": 4,
+    "wargonzo": 1,
     "УНІАН": 1,
     "Українська правда": 1
   },
-  "window_end": "2026-12-23T20:48:05Z",
-  "window_start": "2026-12-22T20:48:05Z"
+  "window_end": "2026-12-24T00:58:19Z",
+  "window_start": "2026-12-23T00:58:19Z"
 }
