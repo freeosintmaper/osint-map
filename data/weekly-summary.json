@@ -15,9 +15,20 @@
     },
     {
       "classification": "analytical_signal",
-      "current_period": 62,
-      "delta": 62,
+      "current_period": 60,
+      "delta": 60,
       "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 0,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 11,
+      "delta": 11,
+      "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
       "previous_period": 0,
@@ -27,24 +38,9 @@
   ],
   "attention_candidates": [
     {
-      "country": "RU",
-      "date": "2026-12-23T22:35:38+00:00",
-      "description": "В Ростове-на-Дону во время атаки БПЛА загорелась заправка «Донрегионгаз», — OSINT-анализ ASTRA   Губернатор Ростовской области об отражении воздушной атаки объявил около 22:00. Жители Ростова-на-Дону ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Ростов-на-Дону",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "dva_majors"
-      ],
-      "status": "requires_human_review"
-    },
-    {
       "country": "UA",
-      "date": "2026-12-23T22:22:07+00:00",
-      "description": "‼️🇺🇦🏴‍☠В Киеве мощный блэкаут: 75% города без света и воды \n\n▪️В Киеве ночью продолжаются перебои с электричеством: произошла авария на одном из энергообъектов.\n▪️Без света остались 75% киевлян. Также",
+      "date": "2026-12-24T07:04:02+00:00",
+      "description": "Сводка ударов по объектам за 21.12.2026 — 23.12.2026\n\nЭнергетика\n• Последствия удара БПЛА-камикадзе \"Герань\" по опоре ЛЭП в Запорожье\n 📍47.89, 35.08\n• Последствия ракетного удара по ПС 330/110/6 кВ в ",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
@@ -52,29 +48,127 @@
       "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "dva_majors"
+        "lost_armour"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-23T21:54:43+00:00",
-      "description": "В результате атаки на Ростовскую область есть пострадавшие, — губернатор региона  «Продолжается массированная вражеская атака на наш регион. Работают силы ПВО. Действует ракетная и беспилотная опаснос",
-      "event_type": "Military Strike",
+      "country": "US",
+      "date": "2026-12-24T06:33:26+00:00",
+      "description": "Трамп заявив, що різдвяне перемир’я між Україною та Росією є важливим кроком на шляху до миру.\n\nКрім того, глава Білого дому згадав про найбільший за час війни обмін полоненими, який відбувся минулого",
+      "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Ростов-на-Дону",
+      "location": "Вашингтон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-24T06:09:10+00:00",
+      "description": "Зеленський заявив, що на переговорах з адміністрацією Трампа Україна запропонувала продовжити режим припинення вогню після 8 січня, — Axios\n\nросійська ескалація напередодні свят викликає сумнів чи під",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
         "astrapress",
-        "dva_majors"
+        "operativnoZSU",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-24T05:55:14+00:00",
+      "description": "🇺🇸 Трамп похвастался, что выполнил больше обещаний, чем дал\n\n«Нравится вам Трамп или нет, но на самом деле он выполнил больше обещаний, чем дал. Это правда», – сказал американский лидер.\n\nВ то же врем",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-24T05:40:07+00:00",
+      "description": "Зеленский предупреждал Трампа о том, что РФ готовит массированный ракетный удар по Украине и призвал его вмешаться, — Axios  Президент Украины Владимир Зеленский в интервью Axios рассказал, что общалс",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-24T04:55:08+00:00",
+      "description": "\"Шаг вперед на пути к миру\": Трамп прокомментировал начало рождественского перемирия\n\nПрезидент США заявил, что прекращение огня до 26 декабря является важным шагом на пути к миру и длинной празднично",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-24T04:25:08+00:00",
+      "description": "🇺🇦 Украина предложила США продолжить перемирие с россией после 7 января, – Зеленский\n\nКиев частно обратился в администрацию Дональда Трампа с предложением продолжить прекращение огня после рождественс",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-24T01:27:17+00:00",
+      "description": "Зеленский предупреждал Трампа о том, что РФ готовит массированный ракетный удар по Украине и призвал его вмешаться, — Axios\n\nПрезидент Украины Владимир Зеленский в интервью Axios рассказал, что общалс",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-23T19:19:48+00:00",
-      "description": "Налет на Ростовскую область. Губернатор:\n\n‼️Прямо сейчас идет отражение воздушной атаки в городах Ростове-на-Дону и Аксае. Работают силы ПВО.\n\nПоследствия будут уточняться.\n\n‼️ В настоящее время дейст",
+      "date": "2026-12-23T20:28:48+00:00",
+      "description": "Налет на Ростовскую область. Губернатор:  ‼️Прямо сейчас идет отражение воздушной атаки в городах Ростове-на-Дону и Аксае. Работают силы ПВО.  Последствия будут уточняться.  ‼️ В настоящее время дейст",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Ростов-на-Дону",
@@ -87,29 +181,32 @@
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 6,
+  "corroborated_event_count": 14,
   "country_counts": {
-    "RU": 7,
-    "UA": 68
+    "RU": 10,
+    "UA": 69,
+    "US": 3
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 75,
+  "event_count": 82,
   "event_type_counts": {
+    "Air Raid Alert": 1,
     "Military Offensive": 9,
-    "Military Strike": 62,
-    "Political Development": 4
+    "Military Operation": 1,
+    "Military Strike": 60,
+    "Political Development": 11
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 6,
+    "cross_source_consistent_count": 14,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 69,
+    "not_independently_corroborated_count": 68,
     "rss_reports_not_independently_corroborated_count": 47
   },
-  "generated_at": "2026-12-24T00:58:19Z",
+  "generated_at": "2026-12-24T07:09:49Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 8,
-  "not_verified_event_count": 69,
+  "new_since_previous_snapshot": 15,
+  "not_verified_event_count": 68,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
@@ -125,9 +222,20 @@
     },
     {
       "classification": "analytical_signal",
-      "current_period": 62,
-      "delta": 62,
+      "current_period": 60,
+      "delta": 60,
       "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 0,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 11,
+      "delta": 11,
+      "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
       "previous_period": 0,
@@ -137,17 +245,17 @@
   ],
   "source_type_counts": {
     "rss": 47,
-    "telegram": 28
+    "telegram": 35
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 23,
+      "events": 27,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 19,
+      "events": 17,
       "location": "Запорожье"
     },
     {
@@ -157,7 +265,7 @@
     },
     {
       "country": "RU",
-      "events": 5,
+      "events": 6,
       "location": "Ростов-на-Дону"
     },
     {
@@ -166,35 +274,35 @@
       "location": "Харьков"
     },
     {
+      "country": "US",
+      "events": 3,
+      "location": "Вашингтон"
+    },
+    {
       "country": "UA",
       "events": 3,
       "location": "Полтава"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 2,
-      "location": "Херсон"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Харків"
+      "location": "Брянск"
     }
   ],
   "top_sources": {
-    "BBC News Україна": 2,
-    "RVvoenkor": 2,
+    "RVvoenkor": 4,
     "The Kyiv Independent": 6,
-    "astrapress": 3,
-    "dva_majors": 3,
+    "astrapress": 7,
+    "dva_majors": 2,
     "kyivindependent_official": 7,
     "lost_armour": 2,
-    "ukrpravda_news": 5,
-    "uniannet": 4,
+    "operativnoZSU": 2,
+    "ukrpravda_news": 6,
+    "uniannet": 5,
     "Суспільне Новини": 19,
     "УНІАН": 8,
     "Українська правда": 12
   },
-  "window_end": "2026-12-24T00:58:19Z",
-  "window_start": "2026-12-17T00:58:19Z"
+  "window_end": "2026-12-24T07:09:49Z",
+  "window_start": "2026-12-17T07:09:49Z"
 }

@@ -1,5 +1,5 @@
 {
-  "current_event_count": 75,
+  "current_event_count": 82,
   "date_utc": "2026-12-24",
   "events_added": [
     {
@@ -133,36 +133,6 @@
     },
     {
       "event": {
-        "channel": "boris_rozhin",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-23T19:45:12+00:00",
-        "description": "Кадры пролёта одной из ракет над Черниговом.\n🔥389👍139❤20👌12🤬6\n  \n  \n    38.3K views19:45",
-        "event_type": "Military Strike",
-        "id": 25,
-        "lat": 51.4982,
-        "lng": 31.2893,
-        "location": "Чернигов",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "boris_rozhin",
-            "date": "2026-12-23T19:45:12+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/boris_rozhin/237917"
-          }
-        ],
-        "url": "https://t.me/boris_rozhin/237917",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "c43bcb52bfb6b3358db86468c11669dd85749937991cae53e3978c3ccc468950"
-    },
-    {
-      "event": {
         "channel": "dva_majors",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -196,44 +166,116 @@
     },
     {
       "event": {
-        "channel": "kyivindependent_official",
+        "channel": "RVvoenkor,lost_armour",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
         "country": "UA",
-        "date": "2026-12-23T16:27:34+00:00",
-        "description": "⚡️Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues. \n\nThe announcement comes just hours before the first of three U.S.-brokered holiday ceasefires is due to take ",
-        "event_type": "Political Development",
-        "id": 15,
+        "date": "2026-12-24T07:04:02+00:00",
+        "description": "Сводка ударов по объектам за 21.12.2026 — 23.12.2026\n\nЭнергетика\n• Последствия удара БПЛА-камикадзе \"Герань\" по опоре ЛЭП в Запорожье\n 📍47.89, 35.08\n• Последствия ракетного удара по ПС 330/110/6 кВ в ",
+        "event_type": "Military Strike",
+        "id": 32,
         "lat": 50.4501,
         "lng": 30.5234,
         "location": "Киев",
-        "source_count": 1,
+        "source_count": 2,
         "source_type": "telegram",
         "sources": [
           {
-            "channel": "kyivindependent_official",
-            "date": "2026-12-23T16:27:34+00:00",
+            "channel": "lost_armour",
+            "date": "2026-12-24T07:04:02+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/KyivIndependent_official/57849"
+            "url": "https://t.me/lost_armour/12841"
+          },
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-24T07:00:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/129812"
           }
         ],
-        "url": "https://t.me/KyivIndependent_official/57849",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
+        "url": "https://t.me/lost_armour/12841",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "lost_armour"
+        ],
+        "verification_status": "corroborated"
       },
-      "fingerprint": "9807f855d6c71d111a5e48fa703b0c1b4b6780d5dea3fb66c4db94cd75a7ba5d"
+      "fingerprint": "9c7f842c7705f83cd4d9f3440ce3df59636e7db7517083b9037aceabafc9ac84"
     },
     {
       "event": {
-        "channel": "kyivindependent_official",
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T06:46:20+00:00",
+        "description": "Один человек погиб, шестеро получили ранения в результате украинской атаки на Ростовскую область, — губернатор  «Трое пострадавших госпитализированы в больницы и находятся под наблюдением врачей. Трои",
+        "event_type": "Military Strike",
+        "id": 28,
+        "lat": 47.2225,
+        "lng": 39.7188,
+        "location": "Ростов-на-Дону",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-24T06:46:20+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134815"
+          }
+        ],
+        "url": "https://t.me/astrapress/134815",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "e9b468ebad8a84c0cf1f593111b6fb1fa5725749abddee5065f49b2e2e86731b"
+    },
+    {
+      "event": {
+        "channel": "ukrpravda_news",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "US",
+        "date": "2026-12-24T06:33:26+00:00",
+        "description": "Трамп заявив, що різдвяне перемир’я між Україною та Росією є важливим кроком на шляху до миру.\n\nКрім того, глава Білого дому згадав про найбільший за час війни обмін полоненими, який відбувся минулого",
+        "event_type": "Political Development",
+        "id": 8,
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "location": "Вашингтон",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "ukrpravda_news",
+            "date": "2026-12-24T06:33:26+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/ukrpravda_news/88368"
+          }
+        ],
+        "url": "https://t.me/ukrpravda_news/88368",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "42afb837aa14a47e503f35cc4989b46b41970563b0b47c3b1cc02bdb0fe765d9"
+    },
+    {
+      "event": {
+        "channel": "operativnoZSU",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
         "country": "UA",
-        "date": "2026-12-23T07:01:14+00:00",
-        "description": "⚡️Explosions heard in Kyiv amid renewed ballistic missile attack.\n\nExplosions were heard in Kyiv just before 9 a.m. local time, according to Kyiv Independent journalists on the ground. \n\nThe latest ai",
-        "event_type": "Military Strike",
-        "id": 13,
+        "date": "2026-12-24T06:09:10+00:00",
+        "description": "Зеленський заявив, що на переговорах з адміністрацією Трампа Україна запропонувала продовжити режим припинення вогню після 8 січня, — Axios\n\nросійська ескалація напередодні свят викликає сумнів чи під",
+        "event_type": "Political Development",
+        "id": 2,
         "lat": 50.4501,
         "lng": 30.5234,
         "location": "Киев",
@@ -241,18 +283,323 @@
         "source_type": "telegram",
         "sources": [
           {
-            "channel": "kyivindependent_official",
-            "date": "2026-12-23T07:01:14+00:00",
+            "channel": "operativnoZSU",
+            "date": "2026-12-24T06:09:10+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/KyivIndependent_official/57842"
+            "url": "https://t.me/operativnoZSU/229250"
           }
         ],
-        "url": "https://t.me/KyivIndependent_official/57842",
+        "url": "https://t.me/operativnoZSU/229250",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "operativnoZSU",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "be5b630e29751e26eda2d159edd4a3c24f1d1d58687afcc212a73092606f4c1b"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T06:08:54+00:00",
+        "description": "В Брянской области в результате удара ВСУ погиб пенсионер, — власти\n\nПо словам губернатора Брянской области Егора Ковальчука, из-за атаки украинского БПЛА по жилому дому в селе Воронок погиб 77-летний",
+        "event_type": "Military Strike",
+        "id": 27,
+        "lat": 53.2435,
+        "lng": 34.3639,
+        "location": "Брянск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-24T06:08:54+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134814"
+          }
+        ],
+        "url": "https://t.me/astrapress/134814",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "488138ee828e2107ed27bfbf5244e6357dea93dc5ec204184faa3bf809a221a5"
+      "fingerprint": "6a62cea6a87ae6820cf339a0a9edf7d13cd0f81f443eea601ea7473b35c9ad75"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor,uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "US",
+        "date": "2026-12-24T05:55:14+00:00",
+        "description": "🇺🇸 Трамп похвастался, что выполнил больше обещаний, чем дал\n\n«Нравится вам Трамп или нет, но на самом деле он выполнил больше обещаний, чем дал. Это правда», – сказал американский лидер.\n\nВ то же врем",
+        "event_type": "Political Development",
+        "id": 13,
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "location": "Вашингтон",
+        "source_count": 2,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-24T05:55:14+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210609"
+          },
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-24T05:37:23+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/129808"
+          }
+        ],
+        "url": "https://t.me/uniannet/210609",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "a2e1c8dde7bb59e6fc60474bf7d867e5c4e0766b426297c2b793f8ea4cddd4a9"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-24T05:40:07+00:00",
+        "description": "Зеленский предупреждал Трампа о том, что РФ готовит массированный ракетный удар по Украине и призвал его вмешаться, — Axios  Президент Украины Владимир Зеленский в интервью Axios рассказал, что общалс",
+        "event_type": "Political Development",
+        "id": 26,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-24T05:40:07+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134813"
+          }
+        ],
+        "url": "https://t.me/astrapress/134813",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "operativnoZSU",
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "3f0d9cc6812f86e89e91de5e77f825711d999ce705a1fe4ae8908ebaa3f9962d"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "US",
+        "date": "2026-12-24T04:55:08+00:00",
+        "description": "\"Шаг вперед на пути к миру\": Трамп прокомментировал начало рождественского перемирия\n\nПрезидент США заявил, что прекращение огня до 26 декабря является важным шагом на пути к миру и длинной празднично",
+        "event_type": "Political Development",
+        "id": 12,
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "location": "Вашингтон",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-24T04:55:08+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210605"
+          }
+        ],
+        "url": "https://t.me/uniannet/210605",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "1d2e023bb4204879ef2e3ae5e0bf906e226640451608f50ee2536cfa03aa804b"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T04:31:25+00:00",
+        "description": "Во время украинской атаки на Ростов-на-Дону был поврежден многоэтажный дом, — OSINT-анализ ASTRA   Изучив фото, присланное читателями, OSINT-аналитик ASTRA пришел к выводу, что повреждения на уровне 9",
+        "event_type": "Military Strike",
+        "id": 25,
+        "lat": 47.2225,
+        "lng": 39.7188,
+        "location": "Ростов-на-Дону",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-24T04:31:25+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134812"
+          }
+        ],
+        "url": "https://t.me/astrapress/134812",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "5f37da746136467e44ec47fa2250a5fa34e078205f9180f256f7c72ea003e555"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-24T04:25:08+00:00",
+        "description": "🇺🇦 Украина предложила США продолжить перемирие с россией после 7 января, – Зеленский\n\nКиев частно обратился в администрацию Дональда Трампа с предложением продолжить прекращение огня после рождественс",
+        "event_type": "Political Development",
+        "id": 11,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-24T04:25:08+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210603"
+          }
+        ],
+        "url": "https://t.me/uniannet/210603",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "operativnoZSU",
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "913a830bf2e8f0cc4225400f5351ab8b5ad337e24f5f3332f9401717c8897e8a"
+    },
+    {
+      "event": {
+        "channel": "readovkanews",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T04:24:24+00:00",
+        "description": "Рождественское перемирие началось\n\nС полуночи 24 декабря до нуля часов 26 декабря в зоне СВО на Украине начал действовать режим прекращения огня, сообщили в Минобороны РФ. Войскам приказали остановить",
+        "event_type": "Political Development",
+        "id": 30,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "readovkanews",
+            "date": "2026-12-24T04:24:24+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/readovkanews/118189"
+          }
+        ],
+        "url": "https://t.me/readovkanews/118189",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "b0ca5ba73b6ce953fc0c674d3870606bb8fa9d6a65f97c122c728daa35f1387c"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-24T01:27:17+00:00",
+        "description": "Зеленский предупреждал Трампа о том, что РФ готовит массированный ракетный удар по Украине и призвал его вмешаться, — Axios\n\nПрезидент Украины Владимир Зеленский в интервью Axios рассказал, что общалс",
+        "event_type": "Political Development",
+        "id": 24,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-24T01:27:17+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134809"
+          }
+        ],
+        "url": "https://t.me/astrapress/134809",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "operativnoZSU",
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "652362c966e840f55df6480d58b5767d511a467a392ae4ffc314795b88570c5b"
+    },
+    {
+      "event": {
+        "channel": "dva_majors",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-23T20:28:48+00:00",
+        "description": "Налет на Ростовскую область. Губернатор:  ‼️Прямо сейчас идет отражение воздушной атаки в городах Ростове-на-Дону и Аксае. Работают силы ПВО.  Последствия будут уточняться.  ‼️ В настоящее время дейст",
+        "event_type": "Military Strike",
+        "id": 40,
+        "lat": 47.2225,
+        "lng": 39.7188,
+        "location": "Ростов-на-Дону",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "dva_majors",
+            "date": "2026-12-23T20:28:48+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/dva_majors/103866"
+          }
+        ],
+        "url": "https://t.me/dva_majors/103866",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "dva_majors"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "0be497fd9278ca3f11aeb7ad4e1ddf1c2cb44cb582ef565b7b5919b92dacf2fe"
     }
   ],
   "events_removed": [
@@ -447,36 +794,6 @@
     },
     {
       "event": {
-        "channel": "kyivindependent_official",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-23T16:27:34+00:00",
-        "description": "⚡️Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues. \n\nThe announcement comes just hours before the first of three U.S.-brokered holiday ceasefires is due to take ",
-        "event_type": "Military Operation",
-        "id": 18,
-        "lat": 50.4501,
-        "lng": 30.5234,
-        "location": "Киев",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "kyivindependent_official",
-            "date": "2026-12-23T16:27:34+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/KyivIndependent_official/57849"
-          }
-        ],
-        "url": "https://t.me/KyivIndependent_official/57849",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "6c39db7d64e1cb429ba380f1b212a4d31e163b6d555e3eaabf2c9909665be290"
-    },
-    {
-      "event": {
         "channel": "RVvoenkor",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -567,36 +884,6 @@
         "verification_status": "corroborated"
       },
       "fingerprint": "2bb04547568f699d6c83f83cc83bb0e345128848bf57425e54c5bad15fb0357a"
-    },
-    {
-      "event": {
-        "channel": "kyivindependent_official",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-23T07:01:14+00:00",
-        "description": "⚡️Explosions heard in Kyiv amid renewed ballistic missile attack.\n\nExplosions were heard in Kyiv just before 9 a.m. local time, according to Kyiv Independent journalists on the ground. \n\nThe latest ai",
-        "event_type": "Air Raid Alert",
-        "id": 16,
-        "lat": 50.4501,
-        "lng": 30.5234,
-        "location": "Киев",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "kyivindependent_official",
-            "date": "2026-12-23T07:01:14+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/KyivIndependent_official/57842"
-          }
-        ],
-        "url": "https://t.me/KyivIndependent_official/57842",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "6ae6d27e2d3e40b3bf12bb3c9d992a558d7930b91a672167caceca3c23b2165e"
     },
     {
       "event": {
@@ -717,8 +1004,170 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "daf73622830c349b5c5374a807c840404303f63d04f4697860226166e1e145f2"
+    },
+    {
+      "event": {
+        "channel": "astrapress,dva_majors",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-23T20:39:05+00:00",
+        "description": "Силы ПВО отражают воздушную атаку беспилотников в Ростове-на-Дону и Аксае, — губернатор Ростовской области  В настоящее время действует беспилотная опасность по Ростовской области.  Мэр Ростова-на-Дон",
+        "event_type": "Military Strike",
+        "id": 19,
+        "lat": 47.2225,
+        "lng": 39.7188,
+        "location": "Ростов-на-Дону",
+        "source_count": 2,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-23T20:39:05+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134796"
+          },
+          {
+            "channel": "dva_majors",
+            "date": "2026-12-23T20:28:48+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/dva_majors/103866"
+          }
+        ],
+        "url": "https://t.me/astrapress/134796",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "dva_majors"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "df5880d155ce05da6b48d7f74e5bbb0e037335e638935c939a04a84027448745"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-23T19:50:16+00:00",
+        "description": "🤬 Русня третий раз за сутки ударила по многоэтажному жилому дому в Запорожье, – ОВА\n\nНа данный момент известно об одном пострадавшем.\n\nДо этого в одном только Запорожье из-за российских атак ранения п",
+        "event_type": "Military Strike",
+        "id": 8,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-23T19:50:16+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210589"
+          }
+        ],
+        "url": "https://t.me/uniannet/210589",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "0d989ced975faeeaa3118c7dbac650a872ab0f8891d4ac37393e85ee1ab1cb29"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-23T18:59:01+00:00",
+        "description": "🔥 Ростов под атакой дронов – в городе уже виднеется столп дыма после прилета/падения БпЛА, – osint-каналы\n\nУНИАН в🕸Google | 👥X | 📺YouTube |🧵Threads",
+        "event_type": "Military Strike",
+        "id": 7,
+        "lat": 47.2225,
+        "lng": 39.7188,
+        "location": "Ростов-на-Дону",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-23T18:59:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210582"
+          }
+        ],
+        "url": "https://t.me/uniannet/210582",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "a16d071eb70070f154ecf3c84a846921d3d63ac6c72851e9ce829c3a06315d1e"
+    },
+    {
+      "event": {
+        "channel": "dva_majors",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-23T15:42:59+00:00",
+        "description": "В Киеве прилеты баллистических ракет по Подольскому мосту. Посреди бела дня. Без массированной атаки и перегрузки ПВО.   Движение по Подольскому мосту закрыто с левого берега на правый, сообщает Киевп",
+        "event_type": "Military Strike",
+        "id": 28,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "dva_majors",
+            "date": "2026-12-23T15:42:59+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/dva_majors/103856"
+          }
+        ],
+        "url": "https://t.me/dva_majors/103856",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "dva_majors"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "44054fd38eea0f98c9dbb3d8732158c266fafdd64f9615e01abfbdc9a9089028"
+    },
+    {
+      "event": {
+        "channel": "lost_armour",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-22T15:05:18+00:00",
+        "description": "Операторы 50-й отдельной бригады \"Варяг\" уничтожили польскую 155-мм САУ AHS \"Krab\" ВСУ в районе н.п. Кушугум в Запорожской области\n\n📍Геопривязка\n\n🫡 Статистика \"Варяга\": https://lostarmour.info/tags/va",
+        "event_type": "Military Strike",
+        "id": 23,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "lost_armour",
+            "date": "2026-12-22T15:05:18+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/lost_armour/12819"
+          }
+        ],
+        "url": "https://t.me/lost_armour/12819",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "1c410a92d554520cc0e698f1d8b7034e5752a3604d5ba7d7730e4a5c23ae3db6"
     }
   ],
-  "generated_at": "2026-12-24T00:58:19Z",
+  "generated_at": "2026-12-24T07:09:49Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }
