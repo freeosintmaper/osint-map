@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 9,
-      "delta": 7,
+      "current_period": 11,
+      "delta": 9,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -14,85 +14,38 @@
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [
-    {
-      "country": "RU",
-      "date": "2026-12-24T17:22:01+00:00",
-      "description": "😳 Хиллари Клинтон рассказала, как они с мужем, экс-президентом США Биллом Клинтоном, забыли дочь в Кремле\n\nЭто произошло во время визита в Москву в 1990-е годы. После встречи с Борисом Ельциным супруг",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-24T16:11:48+00:00",
-      "description": "Путин снова усомнился в праве украинских властей подписывать мирный договор и заявил, что по оккупированным территориям нужен референдум\n\nВладимир Путин 24 декабря ответил на вопросы журналиста «Весте",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "astrapress",
-        "boris_rozhin",
-        "epoddubny",
-        "readovkanews"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-24T15:46:01+00:00",
-      "description": "‼️🇺🇦🏴‍☠ Киевская энергетика получила крупнейшие повреждения за всю историю — заявили в Раде\n\n▪️ По словам депутата Верховной рады Алексея Кучеренко, в результате последней массированной российской ата",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "astrapress"
-      ],
-      "status": "requires_human_review"
-    }
-  ],
-  "corroborated_event_count": 7,
+  "attention_candidates": [],
+  "corroborated_event_count": 5,
   "country_counts": {
     "RU": 5,
-    "UA": 11
+    "UA": 14,
+    "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 16,
+  "event_count": 20,
   "event_type_counts": {
     "Military Offensive": 1,
-    "Military Operation": 1,
-    "Military Strike": 9,
-    "Political Development": 5
+    "Military Operation": 2,
+    "Military Strike": 11,
+    "Political Development": 6
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 7,
+    "cross_source_consistent_count": 5,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 9,
+    "not_independently_corroborated_count": 15,
     "rss_reports_not_independently_corroborated_count": 3
   },
-  "generated_at": "2026-12-24T20:26:46Z",
+  "generated_at": "2026-12-25T00:33:22Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
   "new_since_previous_snapshot": 5,
-  "not_verified_event_count": 9,
+  "not_verified_event_count": 15,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 9,
-      "delta": 7,
+      "current_period": 11,
+      "delta": 9,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -103,7 +56,7 @@
   ],
   "source_type_counts": {
     "rss": 3,
-    "telegram": 13
+    "telegram": 17
   },
   "top_locations": [
     {
@@ -118,8 +71,23 @@
     },
     {
       "country": "UA",
-      "events": 2,
+      "events": 3,
       "location": "Херсон"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Запорожье"
+    },
+    {
+      "country": "US",
+      "events": 1,
+      "location": "Вашингтон"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Берислав"
     },
     {
       "country": "UA",
@@ -129,38 +97,22 @@
     {
       "country": "UA",
       "events": 1,
-      "location": "Запорожье"
-    },
-    {
-      "country": "UA",
-      "events": 1,
       "location": "Краматорск"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Славянск"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Харьков"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 1,
     "The Kyiv Independent": 1,
-    "astrapress": 3,
+    "astrapress": 4,
     "bazabazon": 1,
-    "boris_rozhin": 1,
     "epoddubny": 1,
+    "exilenova_plus": 1,
     "lost_armour": 3,
     "readovkanews": 2,
-    "ukrpravda_news": 1,
-    "uniannet": 2,
+    "ukrpravda_news": 2,
+    "uniannet": 5,
     "Суспільне Новини": 1,
     "УНІАН": 1
   },
-  "window_end": "2026-12-24T20:26:46Z",
-  "window_start": "2026-12-23T20:26:46Z"
+  "window_end": "2026-12-25T00:33:22Z",
+  "window_start": "2026-12-24T00:33:22Z"
 }
