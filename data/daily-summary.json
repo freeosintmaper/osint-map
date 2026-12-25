@@ -1,87 +1,123 @@
 {
   "analytical_hypotheses": [],
   "analytical_hypotheses_note": "Автоматические предположения о причинах событий, контроле территории или намерениях сторон не формируются из одной статистики публикаций. Для них нужны отдельная доказательная база и человеческая проверка.",
-  "analytical_signals": [],
+  "analytical_signals": [
+    {
+      "classification": "analytical_signal",
+      "current_period": 12,
+      "delta": 6,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 6,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    }
+  ],
   "attention_candidates": [
     {
-      "country": "RU",
-      "date": "2026-12-25T13:42:13+00:00",
-      "description": "Після зустрічі путіна з російським бізнесом, його власники прийшли до висновку, що війна триватиме ще з два роки, — The Bell\n\nЦе не озвучена диктатором позиція або інсайд, а скоріш припущення присутні",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-25T19:45:39+00:00",
+      "description": "В Запорожской области российские дроны атаковали автомобиль с эвакуировавшимися гражданскими. Погибла женщина, еще двое получили ранения\n\nОб этом сообщила 65-я отдельная механизированная бригада ВСУ.\n",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Запорожье",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
-        "boris_rozhin",
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
+        "astrapress",
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "RU",
-      "date": "2026-12-25T12:45:05+00:00",
-      "description": "Российские олигархи после встречи с путиным готовятся к продолжению войны ещё как минимум на два года, - The Bell\n\nКак рассказали изданию участники ежегодной встречи крупного бизнеса с путиным в Кремл",
-      "event_type": "Political Development",
+      "country": "UA",
+      "date": "2026-12-25T17:52:50+00:00",
+      "description": "❗️Сьогодні під час святкового перемирʼя три людини намагались евакуюватись з прифронтової Преображенки на Запоріжжі: їх атакували дронами росіяни, внаслідок чого одна людина загинула та ще двоє постра",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Запорожье",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
-        "boris_rozhin",
-        "operativnoZSU",
-        "ukrpravda_news",
-        "uniannet"
+        "astrapress",
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 2,
+  "corroborated_event_count": 3,
   "country_counts": {
-    "RU": 5,
-    "UA": 8
+    "GB": 1,
+    "RU": 2,
+    "UA": 14
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 13,
+  "event_count": 17,
   "event_type_counts": {
-    "Military Operation": 2,
-    "Military Strike": 6,
-    "Political Development": 5
+    "Military Operation": 1,
+    "Military Strike": 12,
+    "Political Development": 4
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 2,
+    "cross_source_consistent_count": 3,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 11,
-    "rss_reports_not_independently_corroborated_count": 2
+    "not_independently_corroborated_count": 14,
+    "rss_reports_not_independently_corroborated_count": 4
   },
-  "generated_at": "2026-12-25T14:32:21Z",
+  "generated_at": "2026-12-25T20:06:39Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 11,
-  "not_verified_event_count": 11,
+  "new_since_previous_snapshot": 10,
+  "not_verified_event_count": 14,
   "period": "last_24_hours",
-  "publication_activity_signals": [],
+  "publication_activity_signals": [
+    {
+      "classification": "analytical_signal",
+      "current_period": 12,
+      "delta": 6,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 6,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    }
+  ],
   "source_type_counts": {
-    "rss": 2,
-    "telegram": 11
+    "rss": 4,
+    "telegram": 13
   },
   "top_locations": [
     {
-      "country": "RU",
-      "events": 5,
-      "location": "Москва"
-    },
-    {
       "country": "UA",
-      "events": 3,
+      "events": 6,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 2,
+      "events": 3,
       "location": "Херсон"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Запорожье"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Москва"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Славянск"
+    },
+    {
+      "country": "GB",
+      "events": 1,
+      "location": "Лондон"
     },
     {
       "country": "UA",
@@ -92,25 +128,20 @@
       "country": "UA",
       "events": 1,
       "location": "Kherson"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Новомосковск"
     }
   ],
   "top_sources": {
-    "astrapress": 1,
-    "bazabazon": 1,
+    "RVvoenkor": 1,
+    "astrapress": 2,
     "boris_rozhin": 2,
-    "epoddubny": 2,
+    "epoddubny": 1,
     "kyivindependent_official": 2,
     "lost_armour": 1,
-    "operativnoZSU": 1,
+    "operativnoZSU": 3,
     "ukrpravda_news": 2,
-    "uniannet": 1,
-    "Суспільне Новини": 2
+    "Суспільне Новини": 3,
+    "Українська правда": 1
   },
-  "window_end": "2026-12-25T14:32:21Z",
-  "window_start": "2026-12-24T14:32:21Z"
+  "window_end": "2026-12-25T20:06:39Z",
+  "window_start": "2026-12-24T20:06:39Z"
 }
