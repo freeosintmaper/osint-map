@@ -1,5 +1,5 @@
 {
-  "current_event_count": 62,
+  "current_event_count": 59,
   "date_utc": "2026-12-25",
   "events_added": [
     {
@@ -61,36 +61,6 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "c05ef2e9de03135e80d3e5c5d90e668012738c736c02c218ae7b22ceff55148d"
-    },
-    {
-      "event": {
-        "channel": "uniannet",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-24T21:29:01+00:00",
-        "description": "❗️Взрывы прозвучали в Запорожье, – местные каналы\n\nДо этого в области фиксировали БпЛА.\n🤬1K😁262😢80👍70🙏29😱16👎13🕊13❤12🤨2👀1\n  \n  \n    59.5K views21:29",
-        "event_type": "Military Strike",
-        "id": 7,
-        "lat": 47.8388,
-        "lng": 35.1396,
-        "location": "Запорожье",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "uniannet",
-            "date": "2026-12-24T21:29:01+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/uniannet/210680"
-          }
-        ],
-        "url": "https://t.me/uniannet/210680",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "db528ef092d4fff6a6cbabe770f4eaf0358a6dcfc322877e6bd97c5e1dc4568f"
     },
     {
       "event": {
@@ -241,6 +211,99 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "daf73622830c349b5c5374a807c840404303f63d04f4697860226166e1e145f2"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-25T06:40:17+00:00",
+        "description": "Также в рождественскую ночь русня ударила дроном по многоэтажке в Херсоне, - ГСЧС\n\nВ результате попадания загорелись две квартиры на девятом этаже. Спасатели эвакуировали двух женщин из задымлённых кв",
+        "event_type": "Military Strike",
+        "id": 7,
+        "lat": 46.6354,
+        "lng": 32.6169,
+        "location": "Херсон",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-25T06:40:17+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210685"
+          }
+        ],
+        "url": "https://t.me/uniannet/210685",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "ee4aef158158fe1fa19afbf2eb377a12b58fd959502af07d7f151f7bfb401a1a"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "US",
+        "date": "2026-12-25T06:25:14+00:00",
+        "description": "‼️🇺🇸🇨🇺 Трамп решит вопрос о военной операции против Кубы в ближайшие недели\n\n▪️ Президент США заявил в комментарии NBC News, что Вашингтон пока не определился с необходимостью применения военной силы ",
+        "event_type": "Political Development",
+        "id": 22,
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "location": "Вашингтон",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2026-12-25T06:25:14+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/129868"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/129868",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "astrapress"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "0378356890fc836b02b6efb35fa1189a8b8264acba5f451a7baf534d6fb50146"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-24T21:29:01+00:00",
+        "description": "❗️Взрывы прозвучали в Запорожье, – местные каналы\n\nДо этого в области фиксировали БпЛА.\n🤬1.64K😁811👍242😢137🙏53❤39👎27😱22🕊19🤨5👀5\n  \n  \n    151K views21:29",
+        "event_type": "Military Strike",
+        "id": 6,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-24T21:29:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210680"
+          }
+        ],
+        "url": "https://t.me/uniannet/210680",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "6c141edfb80f43c637b1a508d600e54b54757c25f39c1d7bd744dc009b343503"
     }
   ],
   "events_removed": [
@@ -306,8 +369,171 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "6c39db7d64e1cb429ba380f1b212a4d31e163b6d555e3eaabf2c9909665be290"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T17:22:01+00:00",
+        "description": "😳 Хиллари Клинтон рассказала, как они с мужем, экс-президентом США Биллом Клинтоном, забыли дочь в Кремле\n\nЭто произошло во время визита в Москву в 1990-е годы. После встречи с Борисом Ельциным супруг",
+        "event_type": "Political Development",
+        "id": 3,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-24T17:22:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/210662"
+          }
+        ],
+        "url": "https://t.me/uniannet/210662",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "ukrpravda_news",
+          "uniannet"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "d148ba5c75c1a110cf4b9e254359a341c1e7c71d0b925b022e35814cfffda417"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T13:44:14+00:00",
+        "description": "В Кремле заявили, что планов продлевать перемирие с Киевом нет  Пресс-секретарь Путина Дмитрий Песков заявил, что продление рождественского перемирия до 8 января не обсуждалось.   «Таких обсуждений не",
+        "event_type": "Political Development",
+        "id": 15,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-24T13:44:14+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134837"
+          }
+        ],
+        "url": "https://t.me/astrapress/134837",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "epoddubny",
+          "readovkanews",
+          "ukrpravda_news"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "e3fc6dacf47d45f6e708ddcbff6cc2c2fcfcf0db571bbb0ef332b2e69daf801a"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-24T10:57:28+00:00",
+        "description": "В Подольском районе Киева локализован пожар на месте взрыва, произошедшего в результате атаки РФ. Взрыв повредил дорожное полотно, также загорелись 14 автомобилей. По предварительным данным, погибли ч",
+        "event_type": "Military Strike",
+        "id": 14,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-24T10:57:28+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134828"
+          }
+        ],
+        "url": "https://t.me/astrapress/134828",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "044678ce6b3074045924138d4b57630034880f1439ac454b1d9c88915ff2ea4c"
+    },
+    {
+      "event": {
+        "channel": "readovkanews",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-24T09:05:10+00:00",
+        "description": "Рождественское перемирие началось  С полуночи 24 декабря до нуля часов 26 декабря в зоне СВО на Украине начал действовать режим прекращения огня, сообщили в Минобороны РФ. Войскам приказали остановить",
+        "event_type": "Political Development",
+        "id": 19,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "readovkanews",
+            "date": "2026-12-24T09:05:10+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/readovkanews/118196"
+          }
+        ],
+        "url": "https://t.me/readovkanews/118196",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "readovkanews",
+          "ukrpravda_news"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "aca8256672083451825505a2139b2ca26431c3bcd728015f229ca74673700d9d"
+    },
+    {
+      "event": {
+        "channel": "rss_ukrpravda",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-18T03:41:00Z",
+        "description": "Ракети та безпілотники знову атакували Кримський міст: пролунали вибухи",
+        "event_type": "Military Strike",
+        "id": "rss-eca101e8a63cf614a0-afb45b",
+        "lat": 45.05418,
+        "lng": 35.37374,
+        "location": "Кримський",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_ukrpravda",
+            "date": "2026-12-18T03:41:00Z",
+            "publisher": "Українська правда",
+            "source_type": "rss",
+            "url": "https://www.pravda.com.ua/news/2026/12/18/8068294/"
+          }
+        ],
+        "url": "https://www.pravda.com.ua/news/2026/12/18/8068294/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "388bcccec13a6297733432ed526be56e7cf60f70a6cb5808699cf7a25d9afcfa"
     }
   ],
-  "generated_at": "2026-12-25T00:33:22Z",
+  "generated_at": "2026-12-25T06:56:24Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }

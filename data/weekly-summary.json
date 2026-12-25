@@ -15,53 +15,58 @@
     },
     {
       "classification": "analytical_signal",
-      "current_period": 42,
-      "delta": 42,
+      "current_period": 41,
+      "delta": 40,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [],
-  "corroborated_event_count": 5,
+  "attention_candidates": [
+    {
+      "country": "US",
+      "date": "2026-12-25T06:25:14+00:00",
+      "description": "‼️🇺🇸🇨🇺 Трамп решит вопрос о военной операции против Кубы в ближайшие недели\n\n▪️ Президент США заявил в комментарии NBC News, что Вашингтон пока не определился с необходимостью применения военной силы ",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    }
+  ],
+  "corroborated_event_count": 3,
   "country_counts": {
-    "RU": 7,
-    "UA": 52,
-    "US": 1
+    "RU": 4,
+    "UA": 51,
+    "US": 2
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 60,
+  "event_count": 57,
   "event_type_counts": {
     "Military Offensive": 8,
     "Military Operation": 2,
-    "Military Strike": 42,
-    "Political Development": 8
+    "Military Strike": 41,
+    "Political Development": 6
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 5,
+    "cross_source_consistent_count": 3,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 55,
-    "rss_reports_not_independently_corroborated_count": 40
+    "not_independently_corroborated_count": 54,
+    "rss_reports_not_independently_corroborated_count": 39
   },
-  "generated_at": "2026-12-25T00:33:22Z",
+  "generated_at": "2026-12-25T06:56:24Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 6,
-  "not_verified_event_count": 55,
+  "new_since_previous_snapshot": 3,
+  "not_verified_event_count": 54,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
@@ -77,30 +82,19 @@
     },
     {
       "classification": "analytical_signal",
-      "current_period": 42,
-      "delta": 42,
+      "current_period": 41,
+      "delta": 40,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Political Development",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 40,
-    "telegram": 20
+    "rss": 39,
+    "telegram": 18
   },
   "top_locations": [
     {
@@ -110,23 +104,18 @@
     },
     {
       "country": "UA",
-      "events": 13,
+      "events": 12,
       "location": "Киев"
-    },
-    {
-      "country": "RU",
-      "events": 6,
-      "location": "Москва"
     },
     {
       "country": "UA",
       "events": 6,
-      "location": "Кримський"
+      "location": "Херсон"
     },
     {
       "country": "UA",
       "events": 5,
-      "location": "Херсон"
+      "location": "Кримський"
     },
     {
       "country": "UA",
@@ -134,30 +123,35 @@
       "location": "Харьков"
     },
     {
-      "country": "UA",
+      "country": "RU",
+      "events": 3,
+      "location": "Москва"
+    },
+    {
+      "country": "US",
       "events": 2,
-      "location": "Краматорск"
+      "location": "Вашингтон"
     },
     {
       "country": "UA",
       "events": 2,
-      "location": "Полтава"
+      "location": "Краматорск"
     }
   ],
   "top_sources": {
     "BBC News Україна": 2,
+    "RVvoenkor": 1,
     "The Kyiv Independent": 4,
-    "astrapress": 4,
+    "astrapress": 2,
     "bazabazon": 1,
     "kyivindependent_official": 3,
     "lost_armour": 3,
-    "readovkanews": 2,
     "ukrpravda_news": 2,
     "uniannet": 5,
     "Суспільне Новини": 16,
     "УНІАН": 7,
-    "Українська правда": 11
+    "Українська правда": 10
   },
-  "window_end": "2026-12-25T00:33:22Z",
-  "window_start": "2026-12-18T00:33:22Z"
+  "window_end": "2026-12-25T06:56:24Z",
+  "window_start": "2026-12-18T06:56:24Z"
 }

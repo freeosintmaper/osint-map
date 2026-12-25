@@ -14,31 +14,47 @@
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [],
-  "corroborated_event_count": 5,
+  "attention_candidates": [
+    {
+      "country": "US",
+      "date": "2026-12-25T06:25:14+00:00",
+      "description": "‼️🇺🇸🇨🇺 Трамп решит вопрос о военной операции против Кубы в ближайшие недели\n\n▪️ Президент США заявил в комментарии NBC News, что Вашингтон пока не определился с необходимостью применения военной силы ",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    }
+  ],
+  "corroborated_event_count": 3,
   "country_counts": {
-    "RU": 5,
+    "RU": 2,
     "UA": 14,
-    "US": 1
+    "US": 2
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 20,
+  "event_count": 18,
   "event_type_counts": {
     "Military Offensive": 1,
     "Military Operation": 2,
     "Military Strike": 11,
-    "Political Development": 6
+    "Political Development": 4
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 5,
+    "cross_source_consistent_count": 3,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
     "not_independently_corroborated_count": 15,
     "rss_reports_not_independently_corroborated_count": 3
   },
-  "generated_at": "2026-12-25T00:33:22Z",
+  "generated_at": "2026-12-25T06:56:24Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 5,
+  "new_since_previous_snapshot": 3,
   "not_verified_event_count": 15,
   "period": "last_24_hours",
   "publication_activity_signals": [
@@ -56,23 +72,23 @@
   ],
   "source_type_counts": {
     "rss": 3,
-    "telegram": 17
+    "telegram": 15
   },
   "top_locations": [
     {
-      "country": "RU",
-      "events": 5,
-      "location": "Москва"
-    },
-    {
       "country": "UA",
       "events": 4,
-      "location": "Киев"
+      "location": "Херсон"
     },
     {
       "country": "UA",
       "events": 3,
-      "location": "Херсон"
+      "location": "Киев"
+    },
+    {
+      "country": "US",
+      "events": 2,
+      "location": "Вашингтон"
     },
     {
       "country": "UA",
@@ -80,9 +96,9 @@
       "location": "Запорожье"
     },
     {
-      "country": "US",
-      "events": 1,
-      "location": "Вашингтон"
+      "country": "RU",
+      "events": 2,
+      "location": "Москва"
     },
     {
       "country": "UA",
@@ -101,18 +117,19 @@
     }
   ],
   "top_sources": {
+    "RVvoenkor": 1,
     "The Kyiv Independent": 1,
-    "astrapress": 4,
+    "astrapress": 2,
     "bazabazon": 1,
     "epoddubny": 1,
     "exilenova_plus": 1,
     "lost_armour": 3,
-    "readovkanews": 2,
+    "readovkanews": 1,
     "ukrpravda_news": 2,
     "uniannet": 5,
     "Суспільне Новини": 1,
     "УНІАН": 1
   },
-  "window_end": "2026-12-25T00:33:22Z",
-  "window_start": "2026-12-24T00:33:22Z"
+  "window_end": "2026-12-25T06:56:24Z",
+  "window_start": "2026-12-24T06:56:24Z"
 }
