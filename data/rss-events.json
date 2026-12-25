@@ -1,6 +1,62 @@
 {
   "events": [
     {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-25T13:15:45Z",
+      "description": "«Гуляйполе, Мала Токмачка, Оріхів — могильник армії РФ»: українські захисники розбили штурм на Запорізькому напрямку",
+      "event_type": "Military Strike",
+      "id": "rss-a1772ae6bef924c77d-208ef8",
+      "lat": 47.57613,
+      "lng": 35.78333,
+      "location": "Оріхів",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-12-25T13:15:45Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/zaporizhzhia/1469980-gulajpole-mala-tokmacka-orihiv-mogilnik-armii-rf-ukrainski-zahisniki-rozbili-sturm-na-zaporizkomu-napramku/"
+        }
+      ],
+      "url": "https://suspilne.media/zaporizhzhia/1469980-gulajpole-mala-tokmacka-orihiv-mogilnik-armii-rf-ukrainski-zahisniki-rozbili-sturm-na-zaporizkomu-napramku/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-25T13:01:09Z",
+      "description": "«Почула вибух і крик дитини»: мешканці багатоповерхівки у Херсоні про наслідки атаки російського дрона на Різдво",
+      "event_type": "Military Strike",
+      "id": "rss-c82f2b604d3f056442-d82582",
+      "lat": 46.6354,
+      "lng": 32.6169,
+      "location": "Херсон",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-12-25T13:01:09Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/kherson/1469921-pocula-vibuh-i-krik-ditini-meskanci-bagatopoverhivki-u-hersoni-pro-naslidki-ataki-rosijskogo-drona-na-rizdvo/"
+        }
+      ],
+      "url": "https://suspilne.media/kherson/1469921-pocula-vibuh-i-krik-ditini-meskanci-bagatopoverhivki-u-hersoni-pro-naslidki-ataki-rosijskogo-drona-na-rizdvo/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_unian",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -979,118 +1035,6 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "RU",
-      "date": "2026-12-18T13:56:00Z",
-      "description": "ЗСУ уразили аеродром \"Сеща\" у Брянській області, звідки перекидають окупантів на фронт",
-      "event_type": "Military Strike",
-      "id": "rss-6fbbcc44f9d7e1f979-a9b46b",
-      "lat": 53.2435,
-      "lng": 34.3639,
-      "location": "Брянск",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-12-18T13:56:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/12/18/8068378/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/12/18/8068378/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-18T13:31:00Z",
-      "description": "У Краматорську росіяни з дрона атакували авто міськгазу: загинув водій",
-      "event_type": "Military Strike",
-      "id": "rss-d214b0b5766f277a69-025cb9",
-      "lat": 48.7389,
-      "lng": 37.5848,
-      "location": "Краматорск",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-12-18T13:31:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/12/18/8068371/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/12/18/8068371/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_bbc_ukrainian",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-18T12:53:56Z",
-      "description": "Нова атака на Кримський міст: що відомо",
-      "event_type": "Military Offensive",
-      "id": "rss-c6e07fe20a4245be0c-afb45b",
-      "lat": 45.05418,
-      "lng": 35.37374,
-      "location": "Кримський",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_bbc_ukrainian",
-          "date": "2026-12-18T12:53:56Z",
-          "publisher": "BBC News Україна",
-          "source_type": "rss",
-          "url": "https://www.bbc.com/ukrainian/articles/c54gnndgmp39o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "url": "https://www.bbc.com/ukrainian/articles/c54gnndgmp39o?at_medium=RSS&at_campaign=rss",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-18T09:42:50Z",
-      "description": "Обстріли Запоріжжя та області 18 грудня: є поранені",
-      "event_type": "Military Strike",
-      "id": "rss-bd5eca21f8a8f0cb35-fe13d6",
-      "lat": 47.8388,
-      "lng": 35.1396,
-      "location": "Запорожье",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-12-18T09:42:50Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/zaporizhzhia/1467133-obstrili-zaporizza-ta-oblasti-18-grudna-e-poranena/"
-        }
-      ],
-      "url": "https://suspilne.media/zaporizhzhia/1467133-obstrili-zaporizza-ta-oblasti-18-grudna-e-poranena/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
@@ -1098,54 +1042,54 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
       "items_seen": 18,
-      "last_attempt": "2026-12-25T06:56:19Z",
+      "last_attempt": "2026-12-25T14:32:16Z",
       "last_error": null,
-      "last_success": "2026-12-25T06:56:19Z",
-      "latest_item_at": "2026-12-24T17:24:22Z",
+      "last_success": "2026-12-25T14:32:16Z",
+      "latest_item_at": "2026-12-25T14:18:37Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 1,
       "items_seen": 15,
-      "last_attempt": "2026-12-25T06:56:19Z",
+      "last_attempt": "2026-12-25T14:32:16Z",
       "last_error": null,
-      "last_success": "2026-12-25T06:56:19Z",
-      "latest_item_at": "2026-12-24T16:46:33Z",
+      "last_success": "2026-12-25T14:32:16Z",
+      "latest_item_at": "2026-12-25T14:10:37Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 0,
+      "events_mapped": 2,
       "items_seen": 50,
-      "last_attempt": "2026-12-25T06:56:19Z",
+      "last_attempt": "2026-12-25T14:32:16Z",
       "last_error": null,
-      "last_success": "2026-12-25T06:56:19Z",
-      "latest_item_at": "2026-12-25T06:45:00Z",
+      "last_success": "2026-12-25T14:32:16Z",
+      "latest_item_at": "2026-12-25T14:23:03Z",
       "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 0,
       "items_seen": 20,
-      "last_attempt": "2026-12-25T06:56:19Z",
+      "last_attempt": "2026-12-25T14:32:16Z",
       "last_error": null,
-      "last_success": "2026-12-25T06:56:19Z",
-      "latest_item_at": "2026-12-25T06:46:00Z",
+      "last_success": "2026-12-25T14:32:16Z",
+      "latest_item_at": "2026-12-25T14:21:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
-      "events_mapped": 1,
+      "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-12-25T06:56:19Z",
+      "last_attempt": "2026-12-25T14:32:16Z",
       "last_error": null,
-      "last_success": "2026-12-25T06:56:19Z",
-      "latest_item_at": "2026-12-25T06:50:00Z",
+      "last_success": "2026-12-25T14:32:16Z",
+      "latest_item_at": "2026-12-25T14:25:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-25T06:56:19Z",
+  "generated_at": "2026-12-25T14:32:16Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
