@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 32,
-      "delta": 31,
+      "current_period": 25,
+      "delta": 19,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 6,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,46 +17,29 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-26T10:35:04+00:00",
-      "description": "Педалик сообщил, что по Киеву ночью прилетело 12 ракет. Поражены объекты энергетики. В городе серьезные проблемы со светом и водой.\n🔥266👍74🏆37😁19😢2\n  \n  \n    16.5K views10:35",
+      "date": "2026-12-26T15:00:52+00:00",
+      "description": "Два человека погибли в результате российского удара управляемыми авиабомбами в Славянске Донецкой области, — власти\n\n«Сегодня, 26 декабря, утром Славянск находится под сплошным российским обстрелом. В",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-26T10:30:01+00:00",
-      "description": "Вранці росіяни вдарили по дев’ятиповерхівці у Хортицькому районі Запоріжжя, внаслідок чого загинув чоловік та поранені 5 людей\n\n📰 підписатися",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Славянск",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
         "astrapress",
-        "ukrpravda_news"
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-26T10:24:44+00:00",
-      "description": "Унаслідок ударів по Києву одна людина загинула, ще 13 постраждали – ДСНС\n\nУ Дніпровському районі столиці внаслідок влучання у проїжджу частину пошкоджені розташовані поруч багатоповерхівки та заклад о",
+      "date": "2026-12-26T11:58:50+00:00",
+      "description": "У Солом'янському районі Києва уламки впали на відкритій території. Інформація щодо пошкоджень уточнюється, — КМВА  🫡https://t.me/operativnoZSU/\n\n❗️У Соломʼянському районі уламки БПЛА впали на відкриті",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "astrapress",
         "operativnoZSU",
         "ukrpravda_news"
       ],
@@ -64,172 +47,66 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-26T09:41:52+00:00",
-      "description": "ВС РФ нанесли удар по девятиэтажному дому в Хортицком районе Запорожья, — ОВА  В результате попадания возник пожар с 7 по 9 этажи. Предварительно, в квартирах могут находиться заблокированные люди.\n\n\n",
+      "date": "2026-12-26T11:55:12+00:00",
+      "description": "МраZи сбросили две авиабомбы на Славянск в Донецкой области, — ОВА\n\nОдна из бомб попала в многоэтажку в центре города.  Также был прилет в частном секторе.\n\nСейчас известно об одном погибшем. Поисково",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Запорожье",
+      "location": "Славянск",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
         "astrapress",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-26T09:35:04+00:00",
-      "description": "Левобережная часть Киева полностью осталась без электроснабжения, в остальных районах города введены графики экстренных отключений\n\nОб этом сообщает компания ДТЭК.\n\nПричина — ночной удар по объектам э",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-26T08:44:49+00:00",
-      "description": "❗️Внаслідок нічної російської атаки на Київ загинула людина, ще 13 постраждали, — ДСНС  У Дніпровському районі сталось влучання у проїжджу частину дороги. Пошкоджено багатоповерхівки та заклад освіти ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "astrapress",
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-26T08:01:01+00:00",
-      "description": "‼️🇺🇦 Левобережный Киев полностью обесточен после ночных ударов\n\n▪️ По данным энергетической компании ДТЭК, в результате атаки на энергетическую инфраструктуру левый берег украинской столицы остался бе",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-26T07:51:29+00:00",
-      "description": "ВС РФ нанесли удар по девятиэтажному дому в Хортицком районе Запорожья, — ОВА\n\nВ результате попадания возник пожар с 7 по 9 этажи. Предварительно, в квартирах могут находиться заблокированные люди.\n\n ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-26T07:36:25+00:00",
-      "description": "❗️Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя: горить частина будівлі з 7 по 9 поверхи, — ОВА \n\nПопередньо, у квартирах можуть бути заблоковані люди.\n\nUpd: 4 постраждалих.\n\n🫡https://t.",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "astrapress",
-        "operativnoZSU",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-26T06:41:01+00:00",
-      "description": "‼️🇺🇦 Вслед за электричеством Киев теряет воду\n\n▪️ Мэр Киева Виталий Кличко сообщил, что после попадания по объекту инфраструктуры водоснабжение отсутствует на левом берегу и в части правобережных райо",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin",
-        "ukrpravda_news"
+        "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 10,
+  "corroborated_event_count": 4,
   "country_counts": {
     "RU": 2,
-    "UA": 33,
-    "US": 1
+    "UA": 27
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 36,
+  "event_count": 29,
   "event_type_counts": {
-    "Air Raid Alert": 2,
-    "Military Strike": 32,
-    "Political Development": 2
+    "Air Raid Alert": 1,
+    "Military Offensive": 3,
+    "Military Strike": 25
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 10,
+    "cross_source_consistent_count": 4,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 26,
-    "rss_reports_not_independently_corroborated_count": 6
+    "not_independently_corroborated_count": 25,
+    "rss_reports_not_independently_corroborated_count": 11
   },
-  "generated_at": "2026-12-26T11:17:02Z",
+  "generated_at": "2026-12-26T16:55:22Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 24,
-  "not_verified_event_count": 26,
+  "new_since_previous_snapshot": 18,
+  "not_verified_event_count": 25,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 32,
-      "delta": 31,
+      "current_period": 25,
+      "delta": 19,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 6,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 6,
-    "telegram": 30
+    "rss": 11,
+    "telegram": 18
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 19,
+      "events": 14,
       "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 4,
-      "location": "Запорожье"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Винница"
     },
     {
       "country": "UA",
@@ -237,39 +114,48 @@
       "location": "Одесса"
     },
     {
+      "country": "RU",
+      "events": 2,
+      "location": "Брянск"
+    },
+    {
       "country": "UA",
       "events": 2,
-      "location": "Херсон"
+      "location": "Славянск"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Запорожье"
     },
     {
       "country": "UA",
       "events": 1,
-      "location": "Энергодар"
+      "location": "Харьков"
     },
     {
-      "country": "US",
+      "country": "UA",
       "events": 1,
-      "location": "Вашингтон"
+      "location": "Київський район"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 1,
-      "location": "Белгород"
+      "location": "Київський"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 5,
-    "astrapress": 5,
-    "boris_rozhin": 2,
-    "kyivindependent_official": 7,
-    "lost_armour": 1,
-    "operativnoZSU": 6,
+    "astrapress": 3,
+    "kyivindependent_official": 6,
+    "odesa_typical": 1,
+    "operativnoZSU": 3,
     "rybar": 3,
-    "ukrpravda_news": 4,
+    "ukrpravda_news": 2,
     "uniannet": 1,
-    "Суспільне Новини": 3,
+    "voenkorKotenok": 1,
+    "Суспільне Новини": 8,
     "Українська правда": 3
   },
-  "window_end": "2026-12-26T11:17:02Z",
-  "window_start": "2026-12-25T11:17:02Z"
+  "window_end": "2026-12-26T16:55:22Z",
+  "window_start": "2026-12-25T16:55:22Z"
 }
