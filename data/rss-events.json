@@ -1,6 +1,62 @@
 {
   "events": [
     {
+      "channel": "rss_ukrpravda",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-26T02:43:00Z",
+      "description": "Через російський обстріл Києва постраждали 11 людей, лівий берег лишився без води",
+      "event_type": "Military Strike",
+      "id": "rss-4700c42cbaa43cc675-524c8a",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "location": "Киев",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_ukrpravda",
+          "date": "2026-12-26T02:43:00Z",
+          "publisher": "Українська правда",
+          "source_type": "rss",
+          "url": "https://www.pravda.com.ua/news/2026/12/26/8069473/"
+        }
+      ],
+      "url": "https://www.pravda.com.ua/news/2026/12/26/8069473/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_ukrpravda",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-26T02:43:00Z",
+      "description": "Через російський обстріл Києва постраждали 11 людей, лівий берег лишився без води",
+      "event_type": "Military Strike",
+      "id": "rss-4700c42cbaa43cc675-dd944d",
+      "lat": 48.59381,
+      "lng": 34.56034,
+      "location": "Лівий Берег",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_ukrpravda",
+          "date": "2026-12-26T02:43:00Z",
+          "publisher": "Українська правда",
+          "source_type": "rss",
+          "url": "https://www.pravda.com.ua/news/2026/12/26/8069473/"
+        }
+      ],
+      "url": "https://www.pravda.com.ua/news/2026/12/26/8069473/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_suspilne",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -951,90 +1007,6 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_kyivindependent",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-19T01:00:38Z",
-      "description": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child",
-      "event_type": "Military Offensive",
-      "id": "rss-45d65eca8d58050a96-fe13d6",
-      "lat": 47.8388,
-      "lng": 35.1396,
-      "location": "Запорожье",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_kyivindependent",
-          "date": "2026-12-19T01:00:38Z",
-          "publisher": "The Kyiv Independent",
-          "source_type": "rss",
-          "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/"
-        }
-      ],
-      "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-19T00:32:00Z",
-      "description": "Росіяни атакували Харків: є влучання в декількох районах міста, двоє постраждалих, серед них – дитина",
-      "event_type": "Military Strike",
-      "id": "rss-4c1dcb694343af97ed-7ef15f",
-      "lat": 49.9935,
-      "lng": 36.2304,
-      "location": "Харьков",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-12-19T00:32:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/12/19/8068459/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/12/19/8068459/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-19T00:32:00Z",
-      "description": "Росіяни атакували Харків: є влучання в декількох районах міста, двоє постраждалих, серед них – дитина",
-      "event_type": "Military Strike",
-      "id": "rss-4c1dcb694343af97ed-96cfbe",
-      "lat": 49.98177,
-      "lng": 36.25475,
-      "location": "Харків",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-12-19T00:32:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/12/19/8068459/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/12/19/8068459/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
@@ -1042,9 +1014,9 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
       "items_seen": 18,
-      "last_attempt": "2026-12-25T23:56:50Z",
+      "last_attempt": "2026-12-26T04:32:11Z",
       "last_error": null,
-      "last_success": "2026-12-25T23:56:50Z",
+      "last_success": "2026-12-26T04:32:11Z",
       "latest_item_at": "2026-12-25T16:51:10Z",
       "status": "ok"
     },
@@ -1052,44 +1024,44 @@
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2026-12-25T23:56:50Z",
+      "last_attempt": "2026-12-26T04:32:11Z",
       "last_error": null,
-      "last_success": "2026-12-25T23:56:50Z",
+      "last_success": "2026-12-26T04:32:11Z",
       "latest_item_at": "2026-12-25T22:21:48Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 2,
+      "events_mapped": 17,
       "items_seen": 50,
-      "last_attempt": "2026-12-25T23:56:50Z",
-      "last_error": null,
+      "last_attempt": "2026-12-26T04:32:11Z",
+      "last_error": "HTTP 403",
       "last_success": "2026-12-25T23:56:50Z",
       "latest_item_at": "2026-12-25T22:16:17Z",
-      "status": "ok"
+      "status": "error"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
-      "events_mapped": 1,
+      "events_mapped": 3,
       "items_seen": 20,
-      "last_attempt": "2026-12-25T23:56:50Z",
+      "last_attempt": "2026-12-26T04:32:11Z",
       "last_error": null,
-      "last_success": "2026-12-25T23:56:50Z",
-      "latest_item_at": "2026-12-25T22:08:00Z",
+      "last_success": "2026-12-26T04:32:11Z",
+      "latest_item_at": "2026-12-26T02:43:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2026-12-25T23:56:50Z",
+      "last_attempt": "2026-12-26T04:32:11Z",
       "last_error": null,
-      "last_success": "2026-12-25T23:56:50Z",
-      "latest_item_at": "2026-12-25T23:42:00Z",
+      "last_success": "2026-12-26T04:32:11Z",
+      "latest_item_at": "2026-12-26T04:26:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-25T23:56:50Z",
+  "generated_at": "2026-12-26T04:32:11Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }

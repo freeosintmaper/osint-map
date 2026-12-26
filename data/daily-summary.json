@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 19,
-      "delta": 14,
+      "current_period": 25,
+      "delta": 20,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -17,23 +17,8 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-25T23:11:05+00:00",
-      "description": "‼️🇺🇦🔥Впечатляющие кадры прилётов ракет по ТЭЦ Киева\n\n▪️Снято на левом берегу Киева ночью. Горит как минимум одна из столичных ТЭЦ, снова хорошо видно мерцание после ударов по энергетике.\n▪️Предварител",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-25T23:06:11+00:00",
-      "description": "🤬 Ещё одно видео момента удара и последующего блэкаута в Киеве  Мониторы также пишут об атаке КАБов на север Харьковской области.  При этом по баллистике пока дали отбой.\n\n\n\n\n  \n\n\n0:11\n\n  \n    This me",
+      "date": "2026-12-26T03:41:32+00:00",
+      "description": "Сразу после окончания «Рождественского перемирия» ВС РФ атаковали Киев баллистикой  Мэр украинской столицы Виталий Кличко сообщил, что удары пришлись по энергообъектам города. В Киеве прозвучало неско",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
@@ -49,8 +34,8 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-25T22:25:07+00:00",
-      "description": "‼️🇺🇦🏴‍☠Новые взрывы и блэкаут в Киеве\n\n▪️Столица Украины под обстрелом баллистическими ракетами.\n▪️Город погрузился во тьму: массовые отключения электроэнергии и воды после взрывов.\n▪️По имеющимся дан",
+      "date": "2026-12-26T00:32:22+00:00",
+      "description": "😱 Момент повторного удара по Киеву с характерным синим свечением, – местные каналы  Всего за последние 2 часа рашисты применили около 12 баллистических ракет и «Цирконов».  УНИАН в🕸Google | 👥X | 📺YouT",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
@@ -62,68 +47,38 @@
         "uniannet"
       ],
       "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-25T21:32:09+00:00",
-      "description": "В Запорожской области российские дроны атаковали автомобиль с эвакуировавшимися гражданскими. Погибла женщина, еще двое получили ранения  Об этом сообщила 65-я отдельная механизированная бригада ВСУ. ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-25T19:45:39+00:00",
-      "description": "В Запорожской области российские дроны атаковали автомобиль с эвакуировавшимися гражданскими. Погибла женщина, еще двое получили ранения\n\nОб этом сообщила 65-я отдельная механизированная бригада ВСУ.\n",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 5,
+  "corroborated_event_count": 8,
   "country_counts": {
     "GB": 1,
     "RU": 2,
-    "UA": 20
+    "UA": 27
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 23,
+  "event_count": 30,
   "event_type_counts": {
-    "Air Raid Alert": 1,
-    "Military Strike": 19,
+    "Air Raid Alert": 2,
+    "Military Strike": 25,
     "Political Development": 3
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 5,
+    "cross_source_consistent_count": 8,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 18,
-    "rss_reports_not_independently_corroborated_count": 4
+    "not_independently_corroborated_count": 22,
+    "rss_reports_not_independently_corroborated_count": 6
   },
-  "generated_at": "2026-12-25T23:56:55Z",
+  "generated_at": "2026-12-26T04:32:14Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 14,
-  "not_verified_event_count": 18,
+  "new_since_previous_snapshot": 10,
+  "not_verified_event_count": 22,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 19,
-      "delta": 14,
+      "current_period": 25,
+      "delta": 20,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -133,18 +88,18 @@
     }
   ],
   "source_type_counts": {
-    "rss": 4,
-    "telegram": 19
+    "rss": 6,
+    "telegram": 24
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 12,
+      "events": 17,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 2,
+      "events": 3,
       "location": "Запорожье"
     },
     {
@@ -160,6 +115,11 @@
     {
       "country": "UA",
       "events": 1,
+      "location": "Лівий Берег"
+    },
+    {
+      "country": "UA",
+      "events": 1,
       "location": "Харьков"
     },
     {
@@ -171,26 +131,21 @@
       "country": "GB",
       "events": 1,
       "location": "Лондон"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Оріхів"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 5,
+    "RVvoenkor": 8,
     "astrapress": 3,
     "boris_rozhin": 1,
     "epoddubny": 1,
-    "kyivindependent_official": 4,
+    "kyivindependent_official": 6,
     "lost_armour": 1,
     "operativnoZSU": 2,
     "ukrpravda_news": 3,
-    "uniannet": 4,
+    "uniannet": 6,
     "Суспільне Новини": 3,
-    "Українська правда": 1
+    "Українська правда": 3
   },
-  "window_end": "2026-12-25T23:56:55Z",
-  "window_start": "2026-12-24T23:56:55Z"
+  "window_end": "2026-12-26T04:32:14Z",
+  "window_start": "2026-12-25T04:32:14Z"
 }
