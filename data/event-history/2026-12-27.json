@@ -1,5 +1,5 @@
 {
-  "current_event_count": 75,
+  "current_event_count": 76,
   "date_utc": "2026-12-27",
   "events_added": [
     {
@@ -197,33 +197,253 @@
     },
     {
       "event": {
+        "channel": "exilenova_plus",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-27T05:30:02+00:00",
+        "description": "Под утро Новороссийск оказался под атакой беспилотников.",
+        "event_type": "Military Strike",
+        "id": 22,
+        "lat": 44.7239,
+        "lng": 37.7686,
+        "location": "Новороссийск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "exilenova_plus",
+            "date": "2026-12-27T05:30:02+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/exilenova_plus/36390"
+          }
+        ],
+        "url": "https://t.me/exilenova_plus/36390",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "1f065c169daae92080ed668ccf83155bee9f79a7682faa0e987b03673d924095"
+    },
+    {
+      "event": {
         "channel": "astrapress",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-26T17:03:01+00:00",
-        "description": "Шесть человек пострадали в результате российских атак в Днепропетровской области, — ОВА\n\n«Россияне нанесли более 10 ударов по Днепру и приграничным общинам. Были использованы FPV-дроны, артиллерия, бе",
+        "country": "RU",
+        "date": "2026-12-27T05:26:14+00:00",
+        "description": "В Краснодарском крае при ночной атаке беспилотников пострадали два человека, повреждены дома в четырех муниципалитетах, — власти\n\nОб этом сообщил губернатор Вениамин Кондратьев. Одного человека ранило",
         "event_type": "Military Strike",
-        "id": 21,
-        "lat": 48.4647,
-        "lng": 35.0462,
-        "location": "Днепр",
+        "id": 29,
+        "lat": 45.0355,
+        "lng": 38.9753,
+        "location": "Краснодар",
         "source_count": 1,
         "source_type": "telegram",
         "sources": [
           {
             "channel": "astrapress",
-            "date": "2026-12-26T17:03:01+00:00",
+            "date": "2026-12-27T05:26:14+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/astrapress/134983"
+            "url": "https://t.me/astrapress/135016"
           }
         ],
-        "url": "https://t.me/astrapress/134983",
+        "url": "https://t.me/astrapress/135016",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "dva_majors"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "96599864a30df3c80ac5a347e395ca8fb0a24b6c48dde2faf8492da0244c8591"
+    },
+    {
+      "event": {
+        "channel": "supernova_plus",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-27T05:02:34+00:00",
+        "description": "Краснодарский край ... как сообщают нам подписчики под атакой находились аэродромы Майкоп ( Ханская ) и в Крымске ..",
+        "event_type": "Military Strike",
+        "id": 23,
+        "lat": 44.60789,
+        "lng": 40.10242,
+        "location": "Майкоп",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "supernova_plus",
+            "date": "2026-12-27T05:02:34+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/supernova_plus/64303"
+          }
+        ],
+        "url": "https://t.me/supernova_plus/64303",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "92e3df86546244e74608747b3364cfab8535b4c1610d3e5c72aafb444b79d8d3"
+      "fingerprint": "72da018a17b6ca009c8d82863381f223864ead7722e9c23c1702022642e0785d"
+    },
+    {
+      "event": {
+        "channel": "supernova_plus",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-27T05:02:34+00:00",
+        "description": "Краснодарский край ... как сообщают нам подписчики под атакой находились аэродромы Майкоп ( Ханская ) и в Крымске ..",
+        "event_type": "Military Strike",
+        "id": 24,
+        "lat": 44.92625,
+        "lng": 37.99025,
+        "location": "Крымск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "supernova_plus",
+            "date": "2026-12-27T05:02:34+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/supernova_plus/64303"
+          }
+        ],
+        "url": "https://t.me/supernova_plus/64303",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "c5cb5eff5bbc14e6dc4b44ae73694583ffc33664f93c85db9faa5beb918f6d69"
+    },
+    {
+      "event": {
+        "channel": "dva_majors",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-27T04:52:05+00:00",
+        "description": "Налет на Краснодарский край. Губернатор:\n\nЭтой ночью Краснодарский край подвергся атаке БПЛА. Пострадали два человека. В четырех муниципалитетах региона зафиксированы повреждения жилых домов. \n\nВ Анап",
+        "event_type": "Military Strike",
+        "id": 39,
+        "lat": 45.0355,
+        "lng": 38.9753,
+        "location": "Краснодар",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "dva_majors",
+            "date": "2026-12-27T04:52:05+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/dva_majors/104001"
+          }
+        ],
+        "url": "https://t.me/dva_majors/104001",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "dva_majors"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "660885ee46166bcc7eb0bde47f714ea512b506107e55c10a12fd39d71f737d84"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-27T02:50:08+00:00",
+        "description": "ВС РФ атаковали пятиэтажку в Славянске. Погибла женщина, а мужчину достали из-под завалов, — ГСЧС Донецкой области\n\nАвиаудар был нанесен поздно вечером 26 декабря, в результате чего с первого по пятый",
+        "event_type": "Military Strike",
+        "id": 28,
+        "lat": 48.8531,
+        "lng": 37.6126,
+        "location": "Славянск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-27T02:50:08+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/135010"
+          }
+        ],
+        "url": "https://t.me/astrapress/135010",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "6e1296ec9e9da3ae13a138e09bc6f80625257717ac8f389f89b066f0c3429950"
+    },
+    {
+      "event": {
+        "channel": "kyivindependent_official",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-27T00:56:14+00:00",
+        "description": "⚡️Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast.\n\nUkraine's military reportedly carried out an attack against a Russian electronics manufacturing ",
+        "event_type": "Military Strike",
+        "id": 19,
+        "lat": 53.27096,
+        "lng": 34.32143,
+        "location": "Bryansk",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "kyivindependent_official",
+            "date": "2026-12-27T00:56:14+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/KyivIndependent_official/57885"
+          }
+        ],
+        "url": "https://t.me/KyivIndependent_official/57885",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "1e29bafa91ed3fd21109cf82d503a3753af15c01d39adf48dab8600844cde1a3"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-27T00:32:01+00:00",
+        "description": "В Fire Point косвенно подтвердили очередную атаку на завод «Электродеталь» в Брянской области. Предприятие выпускает комплектующие для ракет «Искандер» и атомных подлодок\n\nУкраинский производитель дро",
+        "event_type": "Military Strike",
+        "id": 27,
+        "lat": 53.2435,
+        "lng": 34.3639,
+        "location": "Брянск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-27T00:32:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/135006"
+          }
+        ],
+        "url": "https://t.me/astrapress/135006",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "exilenova_plus",
+          "operativnoZSU"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "3a96a23e6f4c3f73dabcc04df4e422de6ca18156a31f883733b2b1921b35f1e3"
     },
     {
       "event": {
@@ -232,9 +452,9 @@
         "coordinate_precision": "settlement_center",
         "country": "UA",
         "date": "2026-12-25T12:49:28+00:00",
-        "description": "Один из ударов Искандер-М по Подольскому мосту в Киеве.\n🔥203👍53❤13⚡7👏2🤬2🤮2💩2🙏2🖕2👀1\n  \n  \n    8.25K views12:49",
+        "description": "Один из ударов Искандер-М по Подольскому мосту в Киеве.\n🔥204👍53❤13⚡7👏2🤬2🤮2💩2🙏2🖕2👀1\n  \n  \n    8.34K views12:49",
         "event_type": "Military Strike",
-        "id": 32,
+        "id": 34,
         "lat": 50.4501,
         "lng": 30.5234,
         "location": "Киев",
@@ -253,7 +473,7 @@
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "00d5e116376753a8afb39d1059072e3a32d322aa23c6770283d0263cad8b4065"
+      "fingerprint": "0cc75a8f72f1a923c025e698a0265c88d0114ea7f7fe4edb6f25cf0c1fced32a"
     }
   ],
   "events_removed": [
@@ -380,8 +600,197 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "0e1a3b90a76d8e6d677e89e5cf1a58feca10f252e7ffd2b0f66caed0050dfc01"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-26T18:25:35+00:00",
+        "description": "Три человека погибли, еще два — пострадали в результате украинской атаки на автобус «Мелитополь — Москва» на трассе Р-280 «Новороссия», — «власти»\n\n«Очередная циничная атака противника по пассажирском",
+        "event_type": "Military Strike",
+        "id": 24,
+        "lat": 46.8489,
+        "lng": 35.3654,
+        "location": "Мелитополь",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-26T18:25:35+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134993"
+          }
+        ],
+        "url": "https://t.me/astrapress/134993",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "astrapress",
+          "dva_majors"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "14f66049ca251d537ea8e1753b60c66dc4a6c3c3bca16d98313dd592c94917d3"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-26T18:25:35+00:00",
+        "description": "Три человека погибли, еще два — пострадали в результате украинской атаки на автобус «Мелитополь — Москва» на трассе Р-280 «Новороссия», — «власти»\n\n«Очередная циничная атака противника по пассажирском",
+        "event_type": "Military Strike",
+        "id": 25,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-26T18:25:35+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134993"
+          }
+        ],
+        "url": "https://t.me/astrapress/134993",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "727f68b0e6035b9d9adbdad60288bff57c2b054284425fcfcae2f4d1bfe6e1c6"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-26T18:02:01+00:00",
+        "description": "Два человека пострадали в результате российской атаки в Николаеве, — ОВА\n\n«Сегодня вечером враг атаковал Николаев БПЛА. Пострадали двое мужчин, 22 и 63 лет. Один будет лечиться амбулаторно, другого, с",
+        "event_type": "Military Strike",
+        "id": 23,
+        "lat": 46.975,
+        "lng": 31.9946,
+        "location": "Николаев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-26T18:02:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134992"
+          }
+        ],
+        "url": "https://t.me/astrapress/134992",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "354aed6062904a702c0ab173a0acbb70ba4c8dff28c5db40d90143570f914d29"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-26T17:21:01+00:00",
+        "description": "Один человек пострадал при атаке украинского дрона на маршрутку в Брянской области, — губернатор\n\n«Украинский дрон ударил по маршрутному  такси в посёлке Белая Берёзка Трубчевского района. В момент ат",
+        "event_type": "Military Strike",
+        "id": 22,
+        "lat": 53.2435,
+        "lng": 34.3639,
+        "location": "Брянск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2026-12-26T17:21:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/134988"
+          }
+        ],
+        "url": "https://t.me/astrapress/134988",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "astrapress",
+          "exilenova_plus"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "4fbecdd8f9763674ea41aa598f3cea9503212089146b314955770e1bd76e8ce8"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T02:39:29Z",
+        "description": "Масована атака дронів на Харків: у місті було чути серію вибухів уночі 20 грудня",
+        "event_type": "Military Strike",
+        "id": "rss-ff87e8fc534329468d-7ef15f",
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-12-20T02:39:29Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/"
+          }
+        ],
+        "url": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "e3aad43106b8f5b6fb03c520d2f434a6ffb074bdcd2d8a3bcee961939fe1c76f"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-20T02:39:29Z",
+        "description": "Масована атака дронів на Харків: у місті було чути серію вибухів уночі 20 грудня",
+        "event_type": "Military Strike",
+        "id": "rss-ff87e8fc534329468d-96cfbe",
+        "lat": 49.98177,
+        "lng": 36.25475,
+        "location": "Харків",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-12-20T02:39:29Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/"
+          }
+        ],
+        "url": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "256247b68f6b5480c284633b7c6dec12d19ec7574b099f8b290a1909a3e1fc2c"
     }
   ],
-  "generated_at": "2026-12-27T00:02:37Z",
+  "generated_at": "2026-12-27T05:32:34Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }

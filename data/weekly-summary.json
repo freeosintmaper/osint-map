@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 60,
+      "current_period": 61,
       "delta": 59,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,8 +17,38 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-26T23:43:38+00:00",
-      "description": "💥 Денис Штілерман опублікував відео бойового пуску української балістичної ракети FP-7 яка (ймовірно) уразила Карачевський завод «Електродеталь» у Брянській області",
+      "date": "2026-12-27T05:26:14+00:00",
+      "description": "В Краснодарском крае при ночной атаке беспилотников пострадали два человека, повреждены дома в четырех муниципалитетах, — власти\n\nОб этом сообщил губернатор Вениамин Кондратьев. Одного человека ранило",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Краснодар",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "dva_majors"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-27T04:52:05+00:00",
+      "description": "Налет на Краснодарский край. Губернатор:\n\nЭтой ночью Краснодарский край подвергся атаке БПЛА. Пострадали два человека. В четырех муниципалитетах региона зафиксированы повреждения жилых домов. \n\nВ Анап",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Краснодар",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "dva_majors"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-27T00:32:01+00:00",
+      "description": "В Fire Point косвенно подтвердили очередную атаку на завод «Электродеталь» в Брянской области. Предприятие выпускает комплектующие для ракет «Искандер» и атомных подлодок\n\nУкраинский производитель дро",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Брянск",
@@ -30,66 +60,51 @@
         "operativnoZSU"
       ],
       "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-26T22:39:23+00:00",
-      "description": "🔥В Карачеві Брянської області ракетним ударом було атаковано підприємство «Електродеталь», що займається виробництвом блоків та плат, які використовуються у російському ракетному озброєнні \n\n🫡https://",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Брянск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "exilenova_plus",
-        "operativnoZSU"
-      ],
-      "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 5,
+  "corroborated_event_count": 6,
   "country_counts": {
     "PL": 1,
-    "RU": 7,
-    "UA": 65
+    "RU": 12,
+    "UA": 61
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 73,
+  "event_count": 74,
   "event_type_counts": {
     "Air Raid Alert": 1,
     "Military Offensive": 7,
     "Military Operation": 2,
-    "Military Strike": 60,
+    "Military Strike": 61,
     "Political Development": 3
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 5,
+    "cross_source_consistent_count": 6,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
     "not_independently_corroborated_count": 68,
-    "rss_reports_not_independently_corroborated_count": 42
+    "rss_reports_not_independently_corroborated_count": 40
   },
-  "generated_at": "2026-12-27T00:02:37Z",
+  "generated_at": "2026-12-27T05:32:34Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 8,
+  "new_since_previous_snapshot": 9,
   "not_verified_event_count": 68,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 60,
+      "current_period": 61,
       "delta": 59,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 42,
-    "telegram": 31
+    "rss": 40,
+    "telegram": 34
   },
   "top_locations": [
     {
@@ -103,11 +118,6 @@
       "location": "Запорожье"
     },
     {
-      "country": "RU",
-      "events": 4,
-      "location": "Москва"
-    },
-    {
       "country": "UA",
       "events": 4,
       "location": "Херсон"
@@ -118,14 +128,19 @@
       "location": "Брянск"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 3,
-      "location": "Харьков"
+      "location": "Москва"
     },
     {
       "country": "UA",
       "events": 3,
       "location": "Кримський"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Краснодар"
     },
     {
       "country": "UA",
@@ -135,18 +150,18 @@
   ],
   "top_sources": {
     "RVvoenkor": 2,
-    "The Kyiv Independent": 2,
-    "astrapress": 7,
-    "dva_majors": 1,
-    "exilenova_plus": 2,
-    "kyivindependent_official": 8,
+    "astrapress": 5,
+    "dva_majors": 2,
+    "exilenova_plus": 3,
+    "kyivindependent_official": 9,
     "operativnoZSU": 5,
     "rybar": 3,
+    "supernova_plus": 2,
     "ukrpravda_news": 3,
-    "Суспільне Новини": 24,
+    "Суспільне Новини": 22,
     "УНІАН": 7,
     "Українська правда": 8
   },
-  "window_end": "2026-12-27T00:02:37Z",
-  "window_start": "2026-12-20T00:02:37Z"
+  "window_end": "2026-12-27T05:32:34Z",
+  "window_start": "2026-12-20T05:32:34Z"
 }
