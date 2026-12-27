@@ -4,124 +4,113 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 26,
-      "delta": 19,
+      "current_period": 28,
+      "delta": 20,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 7,
+      "previous_period": 8,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-26T19:13:47+00:00",
-      "description": "‼️☦🇷🇺 Враг атаковал автобус Мелитополь – Москва: убиты люди\n\n▪️БПЛА атаковал автобус на трассе Р-280 «Новороссия», у села Осипенко в Запорожской области. В салоне ехали 37 пассажиров.\n▪️Трое убиты, ещ",
+      "country": "RU",
+      "date": "2026-12-26T23:43:38+00:00",
+      "description": "💥 Денис Штілерман опублікував відео бойового пуску української балістичної ракети FP-7 яка (ймовірно) уразила Карачевський завод «Електродеталь» у Брянській області",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Мелитополь",
+      "location": "Брянск",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
-        "RVvoenkor",
         "astrapress",
-        "boris_rozhin",
-        "dva_majors"
+        "exilenova_plus",
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "UA",
-      "date": "2026-12-26T18:25:35+00:00",
-      "description": "Три человека погибли, еще два — пострадали в результате украинской атаки на автобус «Мелитополь — Москва» на трассе Р-280 «Новороссия», — «власти»\n\n«Очередная циничная атака противника по пассажирском",
+      "country": "RU",
+      "date": "2026-12-26T22:39:23+00:00",
+      "description": "🔥В Карачеві Брянської області ракетним ударом було атаковано підприємство «Електродеталь», що займається виробництвом блоків та плат, які використовуються у російському ракетному озброєнні \n\n🫡https://",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Мелитополь",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "boris_rozhin",
-        "dva_majors"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-26T17:03:01+00:00",
-      "description": "Шесть человек пострадали в результате российских атак в Днепропетровской области, — ОВА\n\n«Россияне нанесли более 10 ударов по Днепру и приграничным общинам. Были использованы FPV-дроны, артиллерия, бе",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Мелитополь",
+      "location": "Брянск",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "astrapress",
-        "boris_rozhin"
+        "exilenova_plus",
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 3,
+  "corroborated_event_count": 5,
   "country_counts": {
-    "RU": 2,
+    "PL": 1,
+    "RU": 5,
     "UA": 30
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 32,
+  "event_count": 36,
   "event_type_counts": {
     "Air Raid Alert": 1,
     "Military Offensive": 3,
     "Military Operation": 2,
-    "Military Strike": 26
+    "Military Strike": 28,
+    "Political Development": 2
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 3,
+    "cross_source_consistent_count": 5,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 29,
+    "not_independently_corroborated_count": 31,
     "rss_reports_not_independently_corroborated_count": 10
   },
-  "generated_at": "2026-12-26T20:38:41Z",
+  "generated_at": "2026-12-27T00:02:37Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 10,
-  "not_verified_event_count": 29,
+  "new_since_previous_snapshot": 7,
+  "not_verified_event_count": 31,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 26,
-      "delta": 19,
+      "current_period": 28,
+      "delta": 20,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 7,
+      "previous_period": 8,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
     "rss": 10,
-    "telegram": 22
+    "telegram": 26
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 13,
+      "events": 12,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 3,
+      "events": 4,
       "location": "Запорожье"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 3,
-      "location": "Мелитополь"
+      "location": "Брянск"
+    },
+    {
+      "country": "RU",
+      "events": 2,
+      "location": "Москва"
     },
     {
       "country": "UA",
@@ -129,39 +118,34 @@
       "location": "Нововолинськ"
     },
     {
-      "country": "RU",
-      "events": 1,
-      "location": "Москва"
+      "country": "UA",
+      "events": 2,
+      "location": "Мелитополь"
     },
     {
       "country": "UA",
-      "events": 1,
-      "location": "Николаев"
+      "events": 2,
+      "location": "Днепр"
     },
     {
-      "country": "RU",
+      "country": "PL",
       "events": 1,
-      "location": "Брянск"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Харьков"
+      "location": "Варшава"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 1,
-    "astrapress": 6,
-    "boris_rozhin": 1,
+    "RVvoenkor": 2,
+    "astrapress": 7,
     "dva_majors": 1,
-    "kyivindependent_official": 6,
-    "operativnoZSU": 4,
+    "exilenova_plus": 2,
+    "kyivindependent_official": 4,
+    "operativnoZSU": 5,
     "rybar": 3,
-    "ukrpravda_news": 2,
+    "ukrpravda_news": 3,
     "voenkorKotenok": 1,
     "Суспільне Новини": 7,
     "Українська правда": 3
   },
-  "window_end": "2026-12-26T20:38:41Z",
-  "window_start": "2026-12-25T20:38:41Z"
+  "window_end": "2026-12-27T00:02:37Z",
+  "window_start": "2026-12-26T00:02:37Z"
 }
