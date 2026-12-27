@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 27,
-      "delta": 15,
+      "current_period": 26,
+      "delta": 10,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 12,
+      "previous_period": 16,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,151 +17,242 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-27T05:26:14+00:00",
-      "description": "В Краснодарском крае при ночной атаке беспилотников пострадали два человека, повреждены дома в четырех муниципалитетах, — власти\n\nОб этом сообщил губернатор Вениамин Кондратьев. Одного человека ранило",
-      "event_type": "Military Strike",
+      "date": "2026-12-27T11:13:41+00:00",
+      "description": "Путин рассказал о «химии» в отношениях с Трампом\n\nМежду Владимиром Путиным и Дональдом Трампом сложилась «определённая химия отношений». Российский лидер заявил, что доверяет американскому коллеге и н",
+      "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Краснодар",
+      "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
-        "astrapress",
-        "dva_majors"
+        "DeepStateUA",
+        "RVvoenkor",
+        "readovkanews"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-27T04:52:05+00:00",
-      "description": "Налет на Краснодарский край. Губернатор:\n\nЭтой ночью Краснодарский край подвергся атаке БПЛА. Пострадали два человека. В четырех муниципалитетах региона зафиксированы повреждения жилых домов. \n\nВ Анап",
-      "event_type": "Military Strike",
+      "date": "2026-12-27T10:40:01+00:00",
+      "description": "‼️🇷🇺 «Чем быстрее, тем лучше»: Путин выразил надежду на скорейшее достижение мира на Украине\n\nДругие заявления президента России в интервью Павлу Зарубину:\n▪️ Москва готова восстановить отношения с Ев",
+      "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Краснодар",
+      "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "astrapress",
-        "dva_majors"
+        "RVvoenkor",
+        "readovkanews"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-27T10:20:14+00:00",
+      "description": "Дрон влетел в пятиэтажку в Кременчуге Полтавской области: разрушены два этажа, сообщают в ОВА  Предварительно, пострадал один человек. На месте сейчас работают все экстренные службы.   УНИАН в 🕸Google",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Кременчуг",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "ukrpravda_news",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-27T00:32:01+00:00",
-      "description": "В Fire Point косвенно подтвердили очередную атаку на завод «Электродеталь» в Брянской области. Предприятие выпускает комплектующие для ракет «Искандер» и атомных подлодок\n\nУкраинский производитель дро",
+      "date": "2026-12-27T09:51:29+00:00",
+      "description": "Ракетная гойда этой ночью посетила Брянскую область — в Карачеве атакован завод, который производит компоненты для «Искандеров» и «Кинжалов»  Речь идет о предприятии «Электродеталь». По нему отработал",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Брянск",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "exilenova_plus",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-27T09:33:31+00:00",
+      "description": "Российская армия освободила Святогоровку, Лиман и Новокасьяновку\n\nПодразделения группировки войск «Центр» в ходе наступления освободили населенные пункты Святогоровка и Лиман в Донецкой Народной респу",
+      "event_type": "Military Operation",
+      "fact_checked": false,
+      "location": "Лиман",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "astrapress",
+        "RVvoenkor",
+        "boris_rozhin",
+        "epoddubny"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-27T08:51:25+00:00",
+      "description": "Дрон влетел в пятиэтажку в Кременчуге Полтавской области: разрушены два этажа, сообщают в ОВА\n\nПредварительно, пострадал один человек. На месте сейчас работают все экстренные службы. \n\nУНИАН в 🕸Google",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Кременчуг",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-27T08:45:28+00:00",
+      "description": "‼️🇷🇺💪 Армия России освободила Лиман в ДНР\n\n▪️Подразделения российской группировки войск «Центр» в результате решительных действий установили контроль над населённым пунктом Лиман в Донецкой Народной Р",
+      "event_type": "Military Operation",
+      "fact_checked": false,
+      "location": "Лиман",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "boris_rozhin",
+        "epoddubny"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-27T07:46:39+00:00",
+      "description": "Одне з підприємств військово-промислового комплексу окупантів у місті Карачев Брянскої області зазнало комбінованої атаки вітчизняними ракетами FP-5, «Нептун» та балістичної ракети FP-7.   Попередньо,",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Брянск",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
         "exilenova_plus",
-        "operativnoZSU"
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-27T07:33:49+00:00",
+      "description": "🇷🇺 путін «захопив» 2500 будівель у Дружківці, до якої росіянам ще 9 км\n\n🎙 24 грудня він заявив, що в Дружківці на Донеччині 14 тисяч будівель і «2,5 тисячі будівель — у наших руках», а війська рф зайш",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "DeepStateUA",
+        "RVvoenkor",
+        "readovkanews"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 6,
+  "corroborated_event_count": 9,
   "country_counts": {
-    "PL": 1,
-    "RU": 10,
-    "UA": 24
+    "RU": 14,
+    "UA": 18,
+    "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 35,
+  "event_count": 33,
   "event_type_counts": {
-    "Air Raid Alert": 1,
-    "Military Offensive": 3,
-    "Military Operation": 2,
-    "Military Strike": 27,
-    "Political Development": 2
+    "Military Operation": 3,
+    "Military Strike": 26,
+    "Political Development": 4
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 6,
+    "cross_source_consistent_count": 9,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 29,
-    "rss_reports_not_independently_corroborated_count": 8
+    "not_independently_corroborated_count": 24,
+    "rss_reports_not_independently_corroborated_count": 6
   },
-  "generated_at": "2026-12-27T05:32:34Z",
+  "generated_at": "2026-12-27T12:04:19Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 8,
-  "not_verified_event_count": 29,
+  "new_since_previous_snapshot": 22,
+  "not_verified_event_count": 24,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 27,
-      "delta": 15,
+      "current_period": 26,
+      "delta": 10,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 12,
+      "previous_period": 16,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 8,
+    "rss": 6,
     "telegram": 27
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 9,
+      "events": 4,
       "location": "Киев"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 4,
-      "location": "Запорожье"
-    },
-    {
-      "country": "RU",
-      "events": 3,
-      "location": "Брянск"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Краснодар"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Нововолинськ"
-    },
-    {
-      "country": "RU",
-      "events": 1,
       "location": "Новороссийск"
     },
     {
       "country": "RU",
-      "events": 1,
-      "location": "Майкоп"
+      "events": 3,
+      "location": "Москва"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Кременчуг"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Запорожье"
     },
     {
       "country": "RU",
-      "events": 1,
-      "location": "Крымск"
+      "events": 2,
+      "location": "Брянск"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Лиман"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Харьков"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 2,
-    "astrapress": 5,
-    "dva_majors": 2,
+    "RVvoenkor": 4,
+    "astrapress": 4,
+    "dnepr_typical": 1,
     "exilenova_plus": 3,
-    "kyivindependent_official": 3,
-    "operativnoZSU": 5,
-    "rybar": 3,
-    "supernova_plus": 2,
-    "ukrpravda_news": 3,
-    "voenkorKotenok": 1,
-    "Суспільне Новини": 7,
-    "Українська правда": 1
+    "kyivindependent_official": 2,
+    "lost_armour": 1,
+    "operativnoZSU": 3,
+    "readovkanews": 1,
+    "supernova_plus": 4,
+    "ukrpravda_news": 2,
+    "uniannet": 4,
+    "Суспільне Новини": 4
   },
-  "window_end": "2026-12-27T05:32:34Z",
-  "window_start": "2026-12-26T05:32:34Z"
+  "window_end": "2026-12-27T12:04:19Z",
+  "window_start": "2026-12-26T12:04:19Z"
 }
