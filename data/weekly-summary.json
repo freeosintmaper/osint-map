@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 53,
-      "delta": 48,
+      "current_period": 56,
+      "delta": 53,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 5,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,91 +17,35 @@
   "attention_candidates": [
     {
       "country": "RU",
-      "date": "2026-12-27T11:13:41+00:00",
-      "description": "Путин рассказал о «химии» в отношениях с Трампом\n\nМежду Владимиром Путиным и Дональдом Трампом сложилась «определённая химия отношений». Российский лидер заявил, что доверяет американскому коллеге и н",
+      "date": "2026-12-27T17:42:10+00:00",
+      "description": "Фицо обвинил европейские страны в продолжении войны в Украине и снова отправился в Москву, предположительно на встречу с путиным\n\nСловацкий премьер заявил, что война продолжается из-за экономических и",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "DeepStateUA",
-        "RVvoenkor",
-        "readovkanews"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-27T10:40:01+00:00",
-      "description": "‼️🇷🇺 «Чем быстрее, тем лучше»: Путин выразил надежду на скорейшее достижение мира на Украине\n\nДругие заявления президента России в интервью Павлу Зарубину:\n▪️ Москва готова восстановить отношения с Ев",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Москва",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 6,
       "sources": [
         "RVvoenkor",
-        "readovkanews"
+        "astrapress",
+        "operativnoZSU",
+        "readovkanews",
+        "uniannet",
+        "voenkorKotenok"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-27T10:20:14+00:00",
-      "description": "Дрон влетел в пятиэтажку в Кременчуге Полтавской области: разрушены два этажа, сообщают в ОВА  Предварительно, пострадал один человек. На месте сейчас работают все экстренные службы.   УНИАН в 🕸Google",
+      "date": "2026-12-27T17:13:01+00:00",
+      "description": "До трех возросло число пострадавших в Киеве в результате российских ударов, один человек погиб, — мэр  «На данный момент один человек погиб и трое пострадали в результате атак противника на столицу 27",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Кременчуг",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
-        "ukrpravda_news",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-27T09:51:29+00:00",
-      "description": "Ракетная гойда этой ночью посетила Брянскую область — в Карачеве атакован завод, который производит компоненты для «Искандеров» и «Кинжалов»  Речь идет о предприятии «Электродеталь». По нему отработал",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Брянск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "exilenova_plus",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-27T09:33:31+00:00",
-      "description": "Российская армия освободила Святогоровку, Лиман и Новокасьяновку\n\nПодразделения группировки войск «Центр» в ходе наступления освободили населенные пункты Святогоровка и Лиман в Донецкой Народной респу",
-      "event_type": "Military Operation",
-      "fact_checked": false,
-      "location": "Лиман",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "boris_rozhin",
-        "epoddubny"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-27T08:51:25+00:00",
-      "description": "Дрон влетел в пятиэтажку в Кременчуге Полтавской области: разрушены два этажа, сообщают в ОВА\n\nПредварительно, пострадал один человек. На месте сейчас работают все экстренные службы. \n\nУНИАН в 🕸Google",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Кременчуг",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
+        "astrapress",
+        "dva_majors",
         "ukrpravda_news",
         "uniannet"
       ],
@@ -109,99 +53,182 @@
     },
     {
       "country": "UA",
-      "date": "2026-12-27T08:45:28+00:00",
-      "description": "‼️🇷🇺💪 Армия России освободила Лиман в ДНР\n\n▪️Подразделения российской группировки войск «Центр» в результате решительных действий установили контроль над населённым пунктом Лиман в Донецкой Народной Р",
-      "event_type": "Military Operation",
+      "date": "2026-12-27T17:08:07+00:00",
+      "description": "❗️У Дніпровському районі Києва внаслідок влучання БПЛА в 5-поверховий будинок загинула людина і ще одна постраждала, — Кличко   В будинку вибито вікна.  Upd: кількість постраждалих зросла до 2. Upd2: ",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Лиман",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
-        "RVvoenkor",
-        "boris_rozhin",
-        "epoddubny"
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-27T17:05:56+00:00",
+      "description": "Три человека пострадали при российской атаке в Запорожье, — ОВА\n\n«Два мужчины в возрасте 60 и 76 лет получили ранения в результате российского обстрела. Враг нанес удар по открытой местности в Вознесе",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "operativnoZSU"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-27T07:46:39+00:00",
-      "description": "Одне з підприємств військово-промислового комплексу окупантів у місті Карачев Брянскої області зазнало комбінованої атаки вітчизняними ракетами FP-5, «Нептун» та балістичної ракети FP-7.   Попередньо,",
+      "date": "2026-12-27T16:43:39+00:00",
+      "description": "Премьер-министр Словакии Роберт Фицо — в Москве.\n\nВ ближайшее время ожидается его встреча с Владимиром Путиным.\n\nРанее правительственный словацкий Airbus A319-115, вылетевший из Братиславы, приземлилс",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 6,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "operativnoZSU",
+        "readovkanews",
+        "uniannet",
+        "voenkorKotenok"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-27T16:06:27+00:00",
+      "description": "❗️Ворог завдав удару по відкритій ділянці в Запоріжжі: постраждали два чоловіка, — ОВА \n\nТакож пошкоджено будівлі поруч та шість автівок. \n\n🫡https://t.me/operativnoZSU/",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Брянск",
+      "location": "Запорожье",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "exilenova_plus",
+        "astrapress",
+        "operativnoZSU"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-27T16:01:44+00:00",
+      "description": "Российский дрон попал в пятиэтажку в Киеве, один человек погиб, еще один пострадал, — мэр  «В Днепровском районе зафиксировано попадание беспилотного летательного аппарата в пятиэтажный жилой дом. Выб",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 5,
+      "sources": [
+        "astrapress",
+        "dva_majors",
+        "operativnoZSU",
+        "ukrpravda_news",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-27T15:46:01+00:00",
+      "description": "18-летняя беременная девушка погибла, еще три человека пострадали в результате ударов ВС РФ по Николаеву, — власти\n\n«Сегодня днем враг атаковал БПЛА критическую и гражданскую инфраструктуру города. По",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Николаев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-27T07:33:49+00:00",
-      "description": "🇷🇺 путін «захопив» 2500 будівель у Дружківці, до якої росіянам ще 9 км\n\n🎙 24 грудня він заявив, що в Дружківці на Донеччині 14 тисяч будівель і «2,5 тисячі будівель — у наших руках», а війська рф зайш",
+      "date": "2026-12-27T15:31:48+00:00",
+      "description": "Зеленский подтвердил поражение военного завода «Электродеталь» в Брянской области украинскими ракетами, в том числе баллистическими. Власти региона сообщили о восстановительных работах в Карачеве, где",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Брянск",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-27T15:20:34+00:00",
+      "description": "‼️🇷🇺🇬🇧 «Мы будем преследовать их и судить»: Кремль предупредил всех, кто посягнёт на российские активы\n\n▪️ Пресс-секретарь президента России Дмитрий Песков заявил, что Москва намерена добиваться привл",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Москва",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
-        "DeepStateUA",
         "RVvoenkor",
-        "readovkanews"
+        "astrapress",
+        "readovkanews",
+        "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 9,
+  "corroborated_event_count": 17,
   "country_counts": {
-    "RU": 16,
-    "UA": 51,
-    "US": 1
+    "RU": 13,
+    "UA": 61
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 68,
+  "event_count": 74,
   "event_type_counts": {
+    "Air Raid Alert": 2,
     "Military Offensive": 7,
     "Military Operation": 3,
-    "Military Strike": 53,
-    "Political Development": 5
+    "Military Strike": 56,
+    "Political Development": 6
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 9,
+    "cross_source_consistent_count": 17,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 59,
+    "not_independently_corroborated_count": 57,
     "rss_reports_not_independently_corroborated_count": 36
   },
-  "generated_at": "2026-12-27T12:04:19Z",
+  "generated_at": "2026-12-27T18:02:20Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 22,
-  "not_verified_event_count": 59,
+  "new_since_previous_snapshot": 28,
+  "not_verified_event_count": 57,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 53,
-      "delta": 48,
+      "current_period": 56,
+      "delta": 53,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 5,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
     "rss": 36,
-    "telegram": 32
+    "telegram": 38
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 19,
+      "events": 28,
       "location": "Киев"
     },
     {
@@ -211,23 +238,23 @@
     },
     {
       "country": "RU",
-      "events": 5,
+      "events": 7,
       "location": "Москва"
     },
     {
-      "country": "RU",
+      "country": "UA",
       "events": 4,
-      "location": "Новороссийск"
+      "location": "Полтава"
     },
     {
       "country": "UA",
       "events": 3,
-      "location": "Харьков"
+      "location": "Николаев"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 2,
-      "location": "Кременчуг"
+      "location": "Брянск"
     },
     {
       "country": "UA",
@@ -237,23 +264,23 @@
     {
       "country": "RU",
       "events": 2,
-      "location": "Брянск"
+      "location": "Новороссийск"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 4,
-    "The Kyiv Independent": 3,
-    "astrapress": 4,
-    "exilenova_plus": 3,
-    "kyivindependent_official": 7,
-    "operativnoZSU": 3,
-    "supernova_plus": 4,
-    "ukrpravda_news": 2,
-    "uniannet": 4,
-    "Суспільне Новини": 20,
-    "УНІАН": 6,
-    "Українська правда": 6
+    "BBC News Україна": 3,
+    "RVvoenkor": 3,
+    "astrapress": 7,
+    "epoddubny": 2,
+    "kyivindependent_official": 6,
+    "operativnoZSU": 8,
+    "supernova_plus": 2,
+    "ukrpravda_news": 5,
+    "uniannet": 5,
+    "Суспільне Новини": 17,
+    "УНІАН": 7,
+    "Українська правда": 7
   },
-  "window_end": "2026-12-27T12:04:19Z",
-  "window_start": "2026-12-20T12:04:19Z"
+  "window_end": "2026-12-27T18:02:20Z",
+  "window_start": "2026-12-20T18:02:20Z"
 }
