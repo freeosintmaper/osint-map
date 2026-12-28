@@ -1,11 +1,20 @@
 {
   "category_counts": {
-    "diplomacy": 4,
-    "economy": 2,
-    "humanitarian": 20
+    "diplomacy": 2,
+    "economy": 1,
+    "humanitarian": 18
   },
-  "generated_at": "2026-12-28T08:19:26Z",
+  "generated_at": "2026-12-28T20:05:06Z",
   "items": [
+    {
+      "category": "humanitarian",
+      "date": "2026-12-28T12:00:00Z",
+      "id": "1a68ce8383b1a38a9774",
+      "publisher": "Новости ООН",
+      "source_id": "un_global",
+      "title": "12 reasons to be optimistic about global health in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075"
+    },
     {
       "category": "humanitarian",
       "date": "2026-12-27T12:00:00Z",
@@ -185,60 +194,6 @@
       "source_id": "eu_commission",
       "title": "Chapeau Janvier 2027",
       "url": "https://ec.europa.eu/newsroom/comm/redirection/item/973357/en"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-21T12:00:00Z",
-      "id": "0e41cce91acc78842a4d",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-21T12:00:00Z",
-      "id": "6c52125354edd7ccc84a",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-21T12:00:00Z",
-      "id": "2cda88254edc3bbb45e0",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "Famine projected in three areas of South Sudan by March",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040"
-    },
-    {
-      "category": "humanitarian",
-      "date": "2026-12-21T12:00:00Z",
-      "id": "7a2c34a3737972f403b2",
-      "publisher": "Новости ООН",
-      "source_id": "un_global",
-      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036"
-    },
-    {
-      "category": "diplomacy",
-      "date": "2026-12-21T11:00:00Z",
-      "id": "eb50a456076857d16217",
-      "publisher": "Европейский центральный банк",
-      "source_id": "ecb",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
-    },
-    {
-      "category": "economy",
-      "date": "2026-12-21T11:00:00Z",
-      "id": "51084dc091d327cd17ee",
-      "publisher": "Европейский центральный банк",
-      "source_id": "ecb",
-      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
     }
   ],
   "method_note": "Отдельная негеографическая лента невоенных новостей. Сохраняются только заголовок, дата, издатель и ссылка на первоисточник; координаты и маркеры не создаются. Военные и связанные с боевыми действиями заголовки отбрасываются.",
@@ -269,7 +224,7 @@
     },
     {
       "id": "ecb",
-      "items_included": 3,
+      "items_included": 1,
       "items_seen": 15,
       "latest_item_at": "2026-12-24T07:00:00Z",
       "publisher": "Европейский центральный банк",
@@ -294,9 +249,9 @@
     },
     {
       "id": "un_global",
-      "items_included": 22,
+      "items_included": 19,
       "items_seen": 30,
-      "latest_item_at": "2026-12-27T12:00:00Z",
+      "latest_item_at": "2026-12-28T12:00:00Z",
       "publisher": "Новости ООН",
       "status": "ok"
     }
