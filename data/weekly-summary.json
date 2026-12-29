@@ -5,18 +5,18 @@
     {
       "classification": "analytical_signal",
       "current_period": 44,
-      "delta": 44,
+      "delta": 43,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
     {
       "classification": "analytical_signal",
-      "current_period": 10,
-      "delta": 10,
+      "current_period": 15,
+      "delta": 15,
       "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -25,51 +25,209 @@
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [],
-  "corroborated_event_count": 0,
+  "attention_candidates": [
+    {
+      "country": "UA",
+      "date": "2026-12-29T10:35:01+00:00",
+      "description": "Три человека погибли в результате российского удара по Запорожью, количество раненых выросло до пяти, — ОВА  «К сожалению, 29-летний и 25-летний мужчины погибли в результате этого жестокого российског",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-29T10:07:57+00:00",
+      "description": "Російські окупанти не припиняють обстріли Запоріжжя. Лише за сьогодні у місті загинуло троє людей і ще 7 дістали поранення.\n\nПошкоджено приватні житлові будинки, підприємства, автомобілі, лінію електр",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "astrapress",
+        "exilenova_plus",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-29T10:00:25+00:00",
+      "description": "‼️🇺🇸🇨🇺 Конгресс готовится связать Трампу руки: демократы намерены запретить новые удары по Кубе — The Hill\n\n▪️ Будущий спикер Палаты представителей США Хаким Джеффрис заявил, что новое демократическое",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "rybar",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-29T09:49:54+00:00",
+      "description": "🇺🇳 Вимоги Росії щодо нерозширення НАТО та повернення альянсу до кордонів 1997 року залишаються актуальними, заявив глава МЗС РФ Лавров.  Міністр нагадав, що у 2021 році РФ передала США та НАТО проекти",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-29T09:41:01+00:00",
+      "description": "Лавров сообщил, что вчерашний визит Фицо в Москву был частным и не был связан с переговорами по европейской безопасности и обсуждаемыми вопросами о возможном визите представителей ЕС в Москву. Тем не ",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "boris_rozhin",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-29T09:35:31+00:00",
+      "description": "Четыре человека ранены в результате российского удара по Днепровскому району Запорожья, — ОВА  «В результате российского удара по Днепровскому району Запорожья ранены 57-летний и 38-летний мужчины. Од",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "astrapress",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-29T09:35:06+00:00",
+      "description": "🇬🇧 Британія не може підтримати військову операцію Трампа проти Куби, оскільки не бачила жодних доказів, які б юридично її виправдовували, заявив британський міністр закордонних справ Ед Мілібенд.\n\nВін",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-29T09:35:01+00:00",
+      "description": "❗️Кількість загиблих та поранених внаслідок обстрілу Запоріжжя зросла до 3 та 5 відповідно, — ОВА   Крім цього, ворожим ударом пошкоджено ЛЕП на острові Хортиця - його тимчасово знеструмлено.  🫡https:",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Харьков",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "operativnoZSU"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-29T08:42:59+00:00",
+      "description": "❗️Внаслідок удару по підприємству в Дніпровському району Запоріжжя постраждали два чоловіка, — ОВА   Один із постраждалих у тяжкому стані, інший – у стані середньої тяжкості.  Також сталось займання а",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Запорожье",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "astrapress",
+        "exilenova_plus",
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-29T08:12:48+00:00",
+      "description": "путин по-прежнему ошибочно считает, что рф владеет инициативой на фронте, и рассчитывает принудить Украину к капитуляции уже к весне 2027 года, - ISW\n\nПоследние заявления Лаврова, отвергшего предложен",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "boris_rozhin",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    }
+  ],
+  "corroborated_event_count": 16,
   "country_counts": {
-    "GB": 1,
-    "RU": 8,
-    "UA": 53,
-    "US": 3
+    "GB": 2,
+    "RU": 9,
+    "UA": 54,
+    "US": 4
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 65,
+  "event_count": 69,
   "event_type_counts": {
-    "Air Raid Alert": 3,
+    "Air Raid Alert": 2,
     "Military Offensive": 6,
     "Military Operation": 2,
     "Military Strike": 44,
-    "Political Development": 10
+    "Political Development": 15
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 0,
+    "cross_source_consistent_count": 16,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 65,
+    "not_independently_corroborated_count": 53,
     "rss_reports_not_independently_corroborated_count": 30
   },
-  "generated_at": "2026-12-29T03:08:42Z",
+  "generated_at": "2026-12-29T10:51:17Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 13,
-  "not_verified_event_count": 65,
+  "new_since_previous_snapshot": 26,
+  "not_verified_event_count": 53,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
       "current_period": 44,
-      "delta": 44,
+      "delta": 43,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 1,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
     {
       "classification": "analytical_signal",
-      "current_period": 10,
-      "delta": 10,
+      "current_period": 15,
+      "delta": 15,
       "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -80,64 +238,64 @@
   ],
   "source_type_counts": {
     "rss": 30,
-    "telegram": 35
+    "telegram": 39
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 21,
+      "events": 19,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 7,
+      "events": 13,
       "location": "Запорожье"
     },
     {
       "country": "RU",
-      "events": 5,
+      "events": 7,
       "location": "Москва"
     },
     {
       "country": "UA",
-      "events": 4,
+      "events": 5,
       "location": "Харьков"
     },
     {
-      "country": "UA",
-      "events": 3,
-      "location": "Сумы"
-    },
-    {
       "country": "US",
-      "events": 3,
+      "events": 4,
       "location": "Вашингтон"
     },
     {
-      "country": "RU",
+      "country": "GB",
       "events": 2,
-      "location": "Невинномысск"
+      "location": "Лондон"
     },
     {
       "country": "UA",
       "events": 2,
-      "location": "Днепр"
+      "location": "Одесса"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Херсон"
     }
   ],
   "top_sources": {
     "BBC News Україна": 3,
-    "DeepStateUA": 2,
+    "RVvoenkor": 2,
     "astrapress": 5,
-    "epoddubny": 2,
+    "exilenova_plus": 2,
     "kyivindependent_official": 3,
     "lost_armour": 4,
-    "operativnoZSU": 6,
-    "readovkanews": 3,
-    "ukrpravda_news": 3,
-    "Суспільне Новини": 14,
-    "УНІАН": 4,
+    "operativnoZSU": 5,
+    "ukrpravda_news": 6,
+    "uniannet": 5,
+    "Суспільне Новини": 15,
+    "УНІАН": 3,
     "Українська правда": 7
   },
-  "window_end": "2026-12-29T03:08:42Z",
-  "window_start": "2026-12-22T03:08:42Z"
+  "window_end": "2026-12-29T10:51:17Z",
+  "window_start": "2026-12-22T10:51:17Z"
 }
