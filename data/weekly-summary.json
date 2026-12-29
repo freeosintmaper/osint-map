@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 38,
-      "delta": 35,
+      "current_period": 42,
+      "delta": 40,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
@@ -28,133 +28,72 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-29T18:26:05+00:00",
-      "description": "Запорожская область. Губернатор:\n\nВооружённые формирования киевского режима совершили массированную атаку с применением БпЛА по центру села Ивановка Каменско-Днепровского муниципального округа.\n\nАтака",
+      "date": "2026-12-29T22:59:05+00:00",
+      "description": "В результате вражеской атаки в Днепровском районе Киева повреждено здание парковки, - КГВА\n🤬189😁96🙏38👍37❤12😢10👎2😱2🕊2\n  \n  \n    24.3K views22:59",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "dva_majors",
-        "odesa_typical"
+        "boris_rozhin",
+        "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-29T17:19:57+00:00",
-      "description": "‼️ В ночь на 30.12.2026 повышена вероятность комбинированного массированного ракетного удара по территории Украины. \nОсновной целью удара будут Киевская,Днепропетровская,Черкасская области.\nКРВБ Х-101",
+      "date": "2026-12-29T18:22:01+00:00",
+      "description": "Операторы барражирующих боеприпасов \"Ланцет\" и оптоволоконных FPV-дронов \"КВН\" поразили бронированный вездеход и бронетранспортер ВСУ в Днепропетровской области\n👍334🔥70👌16🤣4😢3\n  \n  \n    42.8K views18:",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "dva_majors",
-        "odesa_typical"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-29T17:00:03+00:00",
-      "description": "🇺🇸🇺🇦 Зеленський заявив, що для завершення війни Україні потрібна підтримка Сполучених Штатів, і висловив сподівання, що Трамп стане на бік Києва.\n\n\"В той момент, коли Сполучені Штати вирішать стати на",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-29T15:25:32+00:00",
-      "description": "‼️🇺🇦 Зеленский хоронит надежды украинцев на возвращение к нормальной жизни\n\n▪️ В интервью британской газете The Telegraph Зеленский сделал очередную серию резких заявлений в адрес России и администрац",
-      "event_type": "Political Development",
-      "fact_checked": false,
-      "location": "Киев",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "RVvoenkor",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-29T12:40:27+00:00",
-      "description": "‼️🇺🇦 В Запорожье после удара вспыхнул пожар на автозаправочной станции\n\n▪️ Информацию о возгорании АЗС подтвердила областная военная администрация.\n⚠️Подписаться на RV: MAX | t.me/RVvoenkor\n🔥1.33K👍354",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "dva_majors",
-        "lost_armour"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-29T11:44:47+00:00",
-      "description": "Російські загарбники атакували гуртожиток у Вознесенівському районі Запоріжжя, внаслідок чого зайнялася пожежа, є руйнування. Постраждали 4 людини, під завалами можуть бути ще люди.\n\nТакож росіяни ата",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Запорожье",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "exilenova_plus",
-        "ukrpravda_news"
+        "boris_rozhin",
+        "uniannet"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 7,
+  "corroborated_event_count": 4,
   "country_counts": {
     "GB": 2,
-    "RU": 7,
-    "UA": 47,
-    "US": 2
+    "RU": 6,
+    "UA": 58,
+    "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 58,
+  "event_count": 67,
   "event_type_counts": {
-    "Air Raid Alert": 1,
-    "Military Offensive": 7,
-    "Military Operation": 3,
-    "Military Strike": 38,
+    "Air Raid Alert": 5,
+    "Military Offensive": 6,
+    "Military Operation": 5,
+    "Military Strike": 42,
     "Political Development": 9
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 7,
+    "cross_source_consistent_count": 4,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 51,
+    "not_independently_corroborated_count": 63,
     "rss_reports_not_independently_corroborated_count": 27
   },
-  "generated_at": "2026-12-29T18:28:53Z",
+  "generated_at": "2026-12-29T23:55:28Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 21,
-  "not_verified_event_count": 51,
+  "new_since_previous_snapshot": 31,
+  "not_verified_event_count": 63,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 38,
-      "delta": 35,
+      "current_period": 42,
+      "delta": 40,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 3,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     },
@@ -172,33 +111,33 @@
   ],
   "source_type_counts": {
     "rss": 27,
-    "telegram": 31
+    "telegram": 40
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 19,
+      "events": 28,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 13,
+      "events": 12,
       "location": "Запорожье"
     },
     {
       "country": "UA",
-      "events": 3,
+      "events": 4,
       "location": "Днепр"
     },
     {
       "country": "RU",
-      "events": 3,
+      "events": 4,
       "location": "Москва"
     },
     {
-      "country": "US",
-      "events": 2,
-      "location": "Вашингтон"
+      "country": "UA",
+      "events": 3,
+      "location": "Харьков"
     },
     {
       "country": "GB",
@@ -206,30 +145,30 @@
       "location": "Лондон"
     },
     {
-      "country": "UA",
-      "events": 2,
-      "location": "Харьков"
-    },
-    {
       "country": "RU",
       "events": 1,
-      "location": "Белгород"
+      "location": "Майкоп"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Одесса"
     }
   ],
   "top_sources": {
     "BBC News Україна": 3,
     "RVvoenkor": 3,
     "astrapress": 3,
-    "boris_rozhin": 3,
-    "dva_majors": 2,
-    "kyivindependent_official": 3,
-    "odesa_typical": 2,
-    "operativnoZSU": 3,
-    "ukrpravda_news": 2,
+    "boris_rozhin": 5,
+    "dnepr_typical": 2,
+    "dva_majors": 3,
+    "kyivindependent_official": 4,
+    "operativnoZSU": 5,
+    "uniannet": 7,
     "Суспільне Новини": 13,
     "УНІАН": 3,
     "Українська правда": 7
   },
-  "window_end": "2026-12-29T18:28:53Z",
-  "window_start": "2026-12-22T18:28:53Z"
+  "window_end": "2026-12-29T23:55:28Z",
+  "window_start": "2026-12-22T23:55:28Z"
 }
