@@ -4,12 +4,23 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 10,
-      "delta": 9,
+      "current_period": 18,
+      "delta": 12,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 6,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 8,
+      "delta": 6,
       "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,57 +28,81 @@
   "attention_candidates": [],
   "corroborated_event_count": 0,
   "country_counts": {
-    "FR": 1,
-    "GB": 1,
     "RU": 6,
-    "UA": 11,
-    "US": 4
+    "UA": 20,
+    "US": 3
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 23,
+  "event_count": 29,
   "event_type_counts": {
-    "Air Raid Alert": 2,
-    "Military Strike": 11,
-    "Political Development": 10
+    "Air Raid Alert": 3,
+    "Military Strike": 18,
+    "Political Development": 8
   },
   "evidence_breakdown": {
     "cross_source_consistent_count": 0,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 23,
+    "not_independently_corroborated_count": 29,
     "rss_reports_not_independently_corroborated_count": 0
   },
-  "generated_at": "2026-12-28T20:26:14Z",
+  "generated_at": "2026-12-29T03:08:42Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 17,
-  "not_verified_event_count": 23,
+  "new_since_previous_snapshot": 13,
+  "not_verified_event_count": 29,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 10,
-      "delta": 9,
+      "current_period": 18,
+      "delta": 12,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 6,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 8,
+      "delta": 6,
       "event_type": "Political Development",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "telegram": 23
+    "telegram": 29
   },
   "top_locations": [
     {
-      "country": "US",
-      "events": 4,
-      "location": "Вашингтон"
+      "country": "UA",
+      "events": 6,
+      "location": "Киев"
     },
     {
       "country": "RU",
       "events": 4,
       "location": "Москва"
+    },
+    {
+      "country": "UA",
+      "events": 3,
+      "location": "Сумы"
+    },
+    {
+      "country": "US",
+      "events": 3,
+      "location": "Вашингтон"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Харьков"
     },
     {
       "country": "RU",
@@ -76,44 +111,29 @@
     },
     {
       "country": "UA",
-      "events": 2,
-      "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Сумы"
+      "events": 1,
+      "location": "Kharkiv"
     },
     {
       "country": "UA",
       "events": 1,
-      "location": "Shostka"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Днепр"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Кременчук"
+      "location": "Изюм"
     }
   ],
   "top_sources": {
-    "DeepStateUA": 1,
     "RVvoenkor": 1,
-    "astrapress": 4,
+    "astrapress": 5,
     "boris_rozhin": 1,
     "epoddubny": 1,
     "exilenova_plus": 1,
-    "kyivindependent_official": 1,
+    "kyivindependent_official": 3,
     "lost_armour": 3,
-    "operativnoZSU": 3,
+    "operativnoZSU": 6,
     "readovkanews": 3,
     "supernova_plus": 1,
-    "ukrpravda_news": 3
+    "ukrpravda_news": 3,
+    "uniannet": 1
   },
-  "window_end": "2026-12-28T20:26:14Z",
-  "window_start": "2026-12-27T20:26:14Z"
+  "window_end": "2026-12-29T03:08:42Z",
+  "window_start": "2026-12-28T03:08:42Z"
 }
