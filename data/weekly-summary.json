@@ -4,122 +4,53 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 46,
-      "delta": 45,
+      "current_period": 10,
+      "delta": 10,
+      "event_type": "Military Operation",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 0,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 48,
+      "delta": 48,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 0,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-30T12:02:05+00:00",
-      "description": "‼️🇷🇺🇺🇦 Новый удар по энергетической инфраструктуре Харькова\n\n▪️ Мэр города Игорь Терехов подтвердил прилёт по объекту энергетики.\n⚠️Подписаться на RV: MAX | t.me/RVvoenkor\n🔥106👍49❤8😢6🤣3🫡2🤷‍♂1❤‍🔥1\n  \n ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Харьков",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "rybar"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-30T11:33:01+00:00",
-      "description": "Минобороны РФ показывает кадры освобождения населённого пункта Революционное в Харьковской области.\n\nВоеннослужащие группировки войск \"Север\" входили в населённый пункт малыми штурмовыми группами. С в",
-      "event_type": "Military Operation",
-      "fact_checked": false,
-      "location": "Харьков",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "boris_rozhin"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-30T11:20:58+00:00",
-      "description": "Горящее газохранилище в результате ударов аэробаллистических ракет «Кинжал» во Львовской области.",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Львов",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "boris_rozhin",
-        "lost_armour"
-      ],
-      "status": "requires_human_review"
-    },
-    {
       "country": "RU",
-      "date": "2026-12-30T11:02:53+00:00",
-      "description": "‼️🇷🇺🏴‍☠️ Трагедия в Курской области: число погибших при ударе ВСУ по Льгову выросло до десяти\n\n▪️ Губернатор Курской области Александр Хинштейн сообщил, что из-под завалов продуктового магазина и отде",
+      "date": "2026-12-30T18:42:26+00:00",
+      "description": "Льгов ... Курщина .. атакован автовокзал ...   10 человек мертвы  .. 29 получили ранения  АПД. 15 мертвы , 40 получили ранения\n\n\n  \nЛьгов .. 18 человек мертвы среди них 4-летняя девочка и начальник ме",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Льгов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "astrapress",
-        "bazabazon"
+        "supernova_plus"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-30T10:33:01+00:00",
-      "description": "Объект газовой инфраструктуры горит в районе Стрыя Львовской области после попадания ракет.\n👍305🔥177❤27🤬3👌1\n  \n  \n    25.3K views10:33",
+      "date": "2026-12-30T16:55:05+00:00",
+      "description": "7-10 районов Киева без света. 8 городов, включая Харьков полностью без света. Удары продолжаются.\nНанесены новые удары по Житомиру.\nЧерез 4 часа начнется новогоднее перемирие.\n👍626🔥232🏆54🤬8😢4\n  \n  \n  ",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Львов",
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "boris_rozhin",
-        "lost_armour"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-30T10:31:45+00:00",
-      "description": "Три человека погибли, 11 пострадали в результате удара ВСУ в городе Льгове Курской области, — власти  «К огромной скорби, по предварительной информации, трое человек погибли. Информацию уточняем. Еще ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Льгов",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
-        "astrapress",
-        "bazabazon"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-30T10:02:03+00:00",
-      "description": "В ВСУ заявили о ликвидации плацдарма ВС РФ в Харьковской области, занятого осенью, и выходе к госгранице\n\nО выходе к границе с РФ в районе сел Гоптовка, Алисовка и Высокая Яруга на севере Харьковской ",
-      "event_type": "Military Operation",
-      "fact_checked": false,
-      "location": "Харьков",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "RVvoenkor",
         "astrapress",
         "boris_rozhin"
       ],
@@ -127,107 +58,205 @@
     },
     {
       "country": "RU",
-      "date": "2026-12-30T09:28:20+00:00",
-      "description": "Три человека погибли, 11 пострадали в результате удара ВСУ в городе Льгове Курской области, — власти\n\n«К огромной скорби, по предварительной информации, трое человек погибли. Информацию уточняем. Еще ",
+      "date": "2026-12-30T16:41:30+00:00",
+      "description": "Число погибших в результате удара ВСУ по Льгову Курской области выросло до 15 человек, — губернатор\n\n«Людей извлекли из-под завалов. В продуктовом магазине, полностью заполненном людьми перед праздник",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Курск",
+      "location": "Льгов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
         "RVvoenkor",
-        "astrapress"
+        "astrapress",
+        "bazabazon",
+        "boris_rozhin"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-30T09:28:20+00:00",
-      "description": "Три человека погибли, 11 пострадали в результате удара ВСУ в городе Льгове Курской области, — власти\n\n«К огромной скорби, по предварительной информации, трое человек погибли. Информацию уточняем. Еще ",
+      "date": "2026-12-30T16:05:01+00:00",
+      "description": "🗣️Путін і Трамп під час телефонної розмови домовилися провести у січні в Абу-Дабі новий раунд переговорів щодо війни в Україні за участі американських спецпосланців, заявив помічник правителя РФ Ушако",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 5,
+      "sources": [
+        "RVvoenkor",
+        "readovkanews",
+        "ukrpravda_news",
+        "uniannet",
+        "voenkorKotenok"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-30T15:38:13+00:00",
+      "description": "Льгов ... Курщина .. атакован автовокзал ... \n\n10 человек мертвы  .. 29 получили ранения\n\nАПД. 15 мертвы , 40 получили ранения",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Льгов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "astrapress",
-        "bazabazon"
+        "supernova_plus"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-30T15:18:04+00:00",
+      "description": "путин и Трамп договорились о проведении в январе в ОАЭ нового раунда переговоров делегаций по Украине при участии американской стороны, - Ушаков\n\nПо его словам, путин заявил Трампу, что рф заинтересов",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 5,
+      "sources": [
+        "RVvoenkor",
+        "readovkanews",
+        "ukrpravda_news",
+        "uniannet",
+        "voenkorKotenok"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-30T09:04:17+00:00",
-      "description": "📝Сеть не выдерживает📝\nАварийные отключения в нескольких областях \n\nНочью и на протяжении утра российские войска наносили удары дронами и различными ракетами по объектам энергетики на т.н. Украине. Взр",
+      "date": "2026-12-30T15:05:22+00:00",
+      "description": "В Святошинском районе Киева произошел взрыв в офисном центре, — полиция  Мэр украинской столицы Виталий Кличко также сообщил, что под завалами могут находиться люди. Экстренные службы направляются на ",
       "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Харьков",
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "boris_rozhin",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-30T14:46:44+00:00",
+      "description": "💥 У Києві стався вибух поблизу центру з ядерної безпеки: чи є загроза населенню?\n\nПоблизу офісу Державного науково-технічного центру з ядерної та радіаційної безпеки у столиці стався вибух. Серед прац",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 3,
       "sources": [
         "RVvoenkor",
         "astrapress",
-        "rybar"
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-30T14:15:59+00:00",
+      "description": "‼️🇷🇺🇺🇸 Трамп поговорил с Путиным про Украину и заявил о стремлении России к миру\n\n▪️ Президент США сообщил, что провёл телефонный разговор с В. Путиным по вопросу урегулирования украинского конфликта.",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Москва",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 5,
+      "sources": [
+        "RVvoenkor",
+        "readovkanews",
+        "ukrpravda_news",
+        "uniannet",
+        "voenkorKotenok"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-30T10:26:04+00:00",
+      "description": "Двое полицейских и восемь мирных жителей погибли при ударе ВСУ по Льгову в Курской области. Число пострадавших выросло до 27 человек.\n\nТела всех погибших спасатели извлекли из-под завалов продуктового",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Льгов",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 4,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "bazabazon",
+        "boris_rozhin"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 12,
+  "corroborated_event_count": 10,
   "country_counts": {
     "GB": 1,
-    "RU": 10,
-    "UA": 49,
-    "US": 1
+    "RU": 8,
+    "UA": 59
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 61,
+  "event_count": 68,
   "event_type_counts": {
-    "Air Raid Alert": 1,
-    "Military Offensive": 7,
-    "Military Operation": 4,
-    "Military Strike": 46,
-    "Political Development": 3
+    "Military Offensive": 5,
+    "Military Operation": 10,
+    "Military Strike": 48,
+    "Political Development": 5
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 12,
+    "cross_source_consistent_count": 10,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 49,
-    "rss_reports_not_independently_corroborated_count": 29
+    "not_independently_corroborated_count": 58,
+    "rss_reports_not_independently_corroborated_count": 30
   },
-  "generated_at": "2026-12-30T12:07:59Z",
+  "generated_at": "2026-12-30T19:30:09Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 29,
-  "not_verified_event_count": 49,
+  "new_since_previous_snapshot": 34,
+  "not_verified_event_count": 58,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 46,
-      "delta": 45,
+      "current_period": 10,
+      "delta": 10,
+      "event_type": "Military Operation",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 0,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    },
+    {
+      "classification": "analytical_signal",
+      "current_period": 48,
+      "delta": 48,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 0,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 29,
-    "telegram": 32
+    "rss": 30,
+    "telegram": 38
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 21,
+      "events": 28,
       "location": "Киев"
     },
     {
-      "country": "UA",
-      "events": 8,
-      "location": "Харьков"
+      "country": "RU",
+      "events": 5,
+      "location": "Льгов"
     },
     {
       "country": "UA",
@@ -235,45 +264,45 @@
       "location": "Запорожье"
     },
     {
-      "country": "RU",
+      "country": "UA",
+      "events": 4,
+      "location": "Харьков"
+    },
+    {
+      "country": "UA",
+      "events": 4,
+      "location": "Днепр"
+    },
+    {
+      "country": "UA",
       "events": 3,
-      "location": "Льгов"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Белгород"
-    },
-    {
-      "country": "UA",
-      "events": 2,
-      "location": "Львов"
-    },
-    {
-      "country": "UA",
-      "events": 2,
       "location": "Херсон"
     },
     {
+      "country": "RU",
+      "events": 3,
+      "location": "Москва"
+    },
+    {
       "country": "UA",
       "events": 2,
-      "location": "Днепр"
+      "location": "Луганск"
     }
   ],
   "top_sources": {
-    "BBC News Україна": 3,
-    "RVvoenkor": 6,
-    "astrapress": 8,
-    "boris_rozhin": 3,
-    "dnepr_typical": 2,
-    "kyivindependent_official": 2,
-    "lost_armour": 3,
-    "operativnoZSU": 2,
-    "supernova_plus": 3,
+    "RVvoenkor": 4,
+    "astrapress": 5,
+    "bazabazon": 2,
+    "boris_rozhin": 6,
+    "kyivindependent_official": 3,
+    "lost_armour": 5,
+    "supernova_plus": 4,
+    "ukrpravda_news": 2,
+    "uniannet": 4,
     "Суспільне Новини": 15,
-    "УНІАН": 4,
-    "Українська правда": 6
+    "УНІАН": 5,
+    "Українська правда": 7
   },
-  "window_end": "2026-12-30T12:07:59Z",
-  "window_start": "2026-12-23T12:07:59Z"
+  "window_end": "2026-12-30T19:30:09Z",
+  "window_start": "2026-12-23T19:30:09Z"
 }
