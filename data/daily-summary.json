@@ -4,12 +4,12 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 22,
-      "delta": 20,
+      "current_period": 33,
+      "delta": 30,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
@@ -17,83 +17,159 @@
   "attention_candidates": [
     {
       "country": "UA",
-      "date": "2026-12-29T22:59:05+00:00",
-      "description": "В результате вражеской атаки в Днепровском районе Киева повреждено здание парковки, - КГВА\n🤬189😁96🙏38👍37❤12😢10👎2😱2🕊2\n  \n  \n    24.3K views22:59",
+      "date": "2026-12-30T03:15:30+00:00",
+      "description": "В Борисполе Киевской области в результате российской атаки погиб человек, еще один — пострадал, — власти\n\nОб этом сообщил Тимур Ткаченко, глава Киевской областной военной администрации.\n\n«На месте ата",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "boris_rozhin",
+        "astrapress",
         "uniannet"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "UA",
-      "date": "2026-12-29T18:22:01+00:00",
-      "description": "Операторы барражирующих боеприпасов \"Ланцет\" и оптоволоконных FPV-дронов \"КВН\" поразили бронированный вездеход и бронетранспортер ВСУ в Днепропетровской области\n👍334🔥70👌16🤣4😢3\n  \n  \n    42.8K views18:",
+      "date": "2026-12-30T02:51:30+00:00",
+      "description": "Из-за российских ударов по энергообъектам, Кривой Рог в Днепропетровской области полностью остался без электричества. Под землей застряли более 200 шахтеров, — власти\n\n«В результате вражеских ударов п",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Кривой Рог",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-30T00:43:19+00:00",
+      "description": "ВС РФ атаковали Киев баллистическими ракетами, — мэр  По словам Виталия Кличко, в Днепровском районе зафиксировано попадание в здание заведения соцсферы.  В Дарницком районе обломки упали на территори",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 3,
+      "sources": [
+        "RVvoenkor",
+        "astrapress",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-30T00:23:40+00:00",
+      "description": "Пуски ракет бортами Ту-22М3. Основная угроза по Х-22 для Киевской области, - мониторы\n👍601🤬355🙏119😁60❤30😢10😱6👎4🕊3\n  \n  \n    79.7K views00:23",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Киев",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
-        "boris_rozhin",
+        "RVvoenkor",
         "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-29T23:36:33+00:00",
+      "description": "В результате атаки РФ в Киеве пострадали 3 человека, им предоставляется необходимая медицинская помощь, - КГВА\n😁343🙏206🤬112😢74👍52❤18😱9🕊6👀6👎5\n  \n  \n    85.4K views23:36",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-29T22:59:05+00:00",
+      "description": "В результате вражеской атаки в Днепровском районе Киева повреждено здание парковки, - КГВА\n😁434🤬395👍147🙏53❤25😢25🕊8👎6😱6\n  \n  \n    90.1K views22:59",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "uniannet"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2026-12-29T21:09:12+00:00",
+      "description": "‼️🇺🇦🏴‍☠️Взрывы и полный блэкаут в Одессе после атаки\n\n▪️Массовые отключения электроэнергии в Одессе: БПЛА атаковали энергетическую и газовую инфраструктуру города.\n\n⚠️Подписаться на RV: MAX | t.me/RVv",
+      "event_type": "Military Strike",
+      "fact_checked": false,
+      "location": "Кривой Рог",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "astrapress"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 4,
+  "corroborated_event_count": 8,
   "country_counts": {
     "GB": 1,
     "RU": 3,
-    "UA": 32,
+    "UA": 44,
     "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 37,
+  "event_count": 49,
   "event_type_counts": {
-    "Air Raid Alert": 5,
-    "Military Operation": 4,
-    "Military Strike": 22,
-    "Political Development": 6
+    "Air Raid Alert": 7,
+    "Military Operation": 6,
+    "Military Strike": 33,
+    "Political Development": 3
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 4,
+    "cross_source_consistent_count": 8,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 33,
+    "not_independently_corroborated_count": 41,
     "rss_reports_not_independently_corroborated_count": 3
   },
-  "generated_at": "2026-12-29T23:55:28Z",
+  "generated_at": "2026-12-30T04:21:56Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 31,
-  "not_verified_event_count": 33,
+  "new_since_previous_snapshot": 30,
+  "not_verified_event_count": 41,
   "period": "last_24_hours",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 22,
-      "delta": 20,
+      "current_period": 33,
+      "delta": 30,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 2,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
     "rss": 3,
-    "telegram": 34
+    "telegram": 46
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 16,
+      "events": 22,
       "location": "Киев"
     },
     {
@@ -107,45 +183,45 @@
       "location": "Днепр"
     },
     {
-      "country": "RU",
-      "events": 2,
-      "location": "Москва"
-    },
-    {
       "country": "UA",
       "events": 2,
-      "location": "Харьков"
+      "location": "Кривой Рог"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Севастополь"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Севастополь — улица Адмирала Фадеева"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Лиман"
     },
     {
       "country": "RU",
       "events": 1,
-      "location": "Майкоп"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Одесса"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Донецк"
+      "location": "Крым"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 3,
-    "astrapress": 3,
-    "boris_rozhin": 5,
+    "RVvoenkor": 4,
+    "astrapress": 6,
+    "boris_rozhin": 6,
     "dnepr_typical": 1,
     "dva_majors": 3,
-    "kyivindependent_official": 3,
+    "kyivindependent_official": 2,
+    "odesa_typical": 3,
     "operativnoZSU": 5,
     "supernova_plus": 1,
-    "ukrpravda_news": 1,
-    "uniannet": 7,
+    "uniannet": 12,
     "Суспільне Новини": 2,
     "Українська правда": 1
   },
-  "window_end": "2026-12-29T23:55:28Z",
-  "window_start": "2026-12-28T23:55:28Z"
+  "window_end": "2026-12-30T04:21:56Z",
+  "window_start": "2026-12-29T04:21:56Z"
 }
