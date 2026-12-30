@@ -1,6 +1,90 @@
 {
   "events": [
     {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-30T10:30:17Z",
+      "description": "Дронова атака в Корабельному районі Херсона: місцева жителька звернулась по медичну допомогу",
+      "event_type": "Military Strike",
+      "id": "rss-9d63c6ed0751c6bcd6-d82582",
+      "lat": 46.6354,
+      "lng": 32.6169,
+      "location": "Херсон",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-12-30T10:30:17Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/kherson/1471660-dronova-ataka-v-korabelnomu-rajoni-hersona-misceva-zitelka-zvernulas-po-medicnu-dopomogu/"
+        }
+      ],
+      "url": "https://suspilne.media/kherson/1471660-dronova-ataka-v-korabelnomu-rajoni-hersona-misceva-zitelka-zvernulas-po-medicnu-dopomogu/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-30T07:57:37Z",
+      "description": "Двоє загиблих і шестеро поранених: росіяни атакували Слов'янську громаду FPV-дронами",
+      "event_type": "Military Strike",
+      "id": "rss-8538341fc6a270a21c-4353e7",
+      "lat": 48.8531,
+      "lng": 37.6126,
+      "location": "Славянск",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-12-30T07:57:37Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/donbas/1471569-dvoe-zagiblih-i-sestero-poranenih-rosiani-atakuvali-slovansku-gromadu-fpv-dronami/"
+        }
+      ],
+      "url": "https://suspilne.media/donbas/1471569-dvoe-zagiblih-i-sestero-poranenih-rosiani-atakuvali-slovansku-gromadu-fpv-dronami/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_unian",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-30T04:23:00Z",
+      "description": "Атака на Київ і область: одна людина загинула, є поранені та руйнування",
+      "event_type": "Military Offensive",
+      "id": "rss-581e3c1877e2a6f31e-524c8a",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "location": "Киев",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_unian",
+          "date": "2026-12-30T04:23:00Z",
+          "publisher": "УНІАН",
+          "source_type": "rss",
+          "url": "https://www.unian.ua/war/ataka-rf-na-kijiv-i-oblast-odna-lyudina-zaginula-ye-poraneni-novini-kiyeva-13606836.html"
+        }
+      ],
+      "url": "https://www.unian.ua/war/ataka-rf-na-kijiv-i-oblast-odna-lyudina-zaginula-ye-poraneni-novini-kiyeva-13606836.html",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_ukrpravda",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -727,34 +811,6 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-23T08:22:00Z",
-      "description": "Росіяни атакували дроном АЗС у Запоріжжі: є загиблий і поранені",
-      "event_type": "Military Strike",
-      "id": "rss-d1c78f59e8daec47d8-fe13d6",
-      "lat": 47.8388,
-      "lng": 35.1396,
-      "location": "Запорожье",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-12-23T08:22:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/12/23/8069044/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/12/23/8069044/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
@@ -762,54 +818,54 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
       "items_seen": 18,
-      "last_attempt": "2026-12-30T04:21:52Z",
+      "last_attempt": "2026-12-30T12:07:55Z",
       "last_error": null,
-      "last_success": "2026-12-30T04:21:52Z",
-      "latest_item_at": "2026-12-29T18:31:41Z",
+      "last_success": "2026-12-30T12:07:55Z",
+      "latest_item_at": "2026-12-30T11:59:40Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2026-12-30T04:21:52Z",
+      "last_attempt": "2026-12-30T12:07:55Z",
       "last_error": null,
-      "last_success": "2026-12-30T04:21:52Z",
-      "latest_item_at": "2026-12-30T00:58:47Z",
+      "last_success": "2026-12-30T12:07:55Z",
+      "latest_item_at": "2026-12-30T11:44:08Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 1,
+      "events_mapped": 2,
       "items_seen": 50,
-      "last_attempt": "2026-12-30T04:21:52Z",
+      "last_attempt": "2026-12-30T12:07:55Z",
       "last_error": null,
-      "last_success": "2026-12-30T04:21:52Z",
-      "latest_item_at": "2026-12-30T00:54:39Z",
+      "last_success": "2026-12-30T12:07:55Z",
+      "latest_item_at": "2026-12-30T12:07:29Z",
       "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 1,
       "items_seen": 20,
-      "last_attempt": "2026-12-30T04:21:52Z",
+      "last_attempt": "2026-12-30T12:07:55Z",
       "last_error": null,
-      "last_success": "2026-12-30T04:21:52Z",
-      "latest_item_at": "2026-12-30T02:04:00Z",
+      "last_success": "2026-12-30T12:07:55Z",
+      "latest_item_at": "2026-12-30T10:55:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
-      "events_mapped": 0,
+      "events_mapped": 1,
       "items_seen": 100,
-      "last_attempt": "2026-12-30T04:21:52Z",
+      "last_attempt": "2026-12-30T12:07:55Z",
       "last_error": null,
-      "last_success": "2026-12-30T04:21:52Z",
-      "latest_item_at": "2026-12-30T03:58:00Z",
+      "last_success": "2026-12-30T12:07:55Z",
+      "latest_item_at": "2026-12-30T12:03:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-30T04:21:52Z",
+  "generated_at": "2026-12-30T12:07:55Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
