@@ -4,7 +4,7 @@
     "economy": 1,
     "humanitarian": 0
   },
-  "generated_at": "2026-12-30T16:12:48Z",
+  "generated_at": "2026-12-30T22:11:35Z",
   "items": [
     {
       "category": "economy",
@@ -59,12 +59,13 @@
       "status": "ok"
     },
     {
+      "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
       "id": "un_sdg",
       "items_included": 0,
-      "items_seen": 30,
+      "items_seen": 0,
       "latest_item_at": null,
       "publisher": "Новости ООН — устойчивое развитие",
-      "status": "ok"
+      "status": "error"
     },
     {
       "error": "Malformed RSS/Atom XML: not well-formed (invalid token): line 1, column 0",
