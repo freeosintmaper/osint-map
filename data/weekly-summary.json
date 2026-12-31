@@ -4,19 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Military Operation",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 52,
-      "delta": 52,
+      "current_period": 51,
+      "delta": 51,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -27,128 +16,82 @@
   ],
   "attention_candidates": [
     {
-      "country": "UA",
-      "date": "2026-12-30T21:35:52+00:00",
-      "description": "В результате российских атак по Херсону и области тяжело ранен 12-дневный младенец, погиб мужчина, — ОВА\n\n«Около 20:20 в центре Херсона российские террористы атаковали дроном квартиру, в которой наход",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Херсон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "astrapress",
-        "operativnoZSU",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
       "country": "RU",
-      "date": "2026-12-30T21:03:02+00:00",
-      "description": "Число жертв удара по Льгову выросло до 18: среди погибших четырехлетняя девочка и её мать\n\nЧисло погибших при ударе ВСУ по Льгову Курской области выросло до 18 человек. Среди них – четырёхлетняя девоч",
+      "date": "2026-12-31T06:24:17+00:00",
+      "description": "Число погибших из-за атаки ВСУ по Льгову Курской области выросло до 19, — губернатор\n\nЕще 40 человек получили ранения.\n\nВ результате атаки во Льгове частично разрушено здание межмуниципального отдела ",
       "event_type": "Military Strike",
       "fact_checked": false,
       "location": "Льгов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 5,
+      "source_count": 2,
       "sources": [
         "RVvoenkor",
-        "astrapress",
-        "bazabazon",
-        "supernova_plus",
-        "wargonzo"
+        "astrapress"
       ],
       "status": "requires_human_review"
     },
     {
-      "country": "UA",
-      "date": "2026-12-30T19:37:24+00:00",
-      "description": "Пишут, что в Киеве из-за резких перепадов напряжения произошёл пожар в многоэтажке - загорелся электрощиток на 20-м этаже.\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
-      "event_type": "Military Operation",
+      "country": "US",
+      "date": "2026-12-31T05:55:01+00:00",
+      "description": "Трамп заявил, что США не смогут помочь Тайваню в случае нападения Китая \n\nСоединенные Штаты не смогут ничего предпринять в случае нападения Китая на Тайвань из-за большого расстояния между странами. Т",
+      "event_type": "Political Development",
       "fact_checked": false,
-      "location": "Киев",
+      "location": "Вашингтон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
       "source_count": 2,
       "sources": [
         "astrapress",
-        "uniannet"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-30T19:30:31+00:00",
-      "description": "😢Стан дитини вкрай тяжкий: російський безпілотник влучив у квартиру в центральній частині Херсона, де перебувало немовля.\n\nУнаслідок атаки 12-денна дівчинка дістала вибухову та відкриту черепно-мозков",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Херсон",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
-      "sources": [
-        "astrapress",
-        "operativnoZSU",
-        "uniannet"
+        "boris_rozhin"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "RU",
-      "date": "2026-12-30T15:25:07+00:00",
-      "description": "❗️Кремль сообщил о телефонном разговоре между Владимиром Путиным и Дональдом Трампом.\n\nРазговор состоялся по инициативе российской стороны. Президенты обменялись поздравлениями и пожелали друг другу б",
-      "event_type": "Political Development",
+      "date": "2026-12-30T16:31:56+00:00",
+      "description": "Двое полицейских и восемь мирных жителей погибли при ударе ВСУ по Льгову в Курской области. Число пострадавших выросло до 27 человек.  Тела всех погибших спасатели извлекли из-под завалов продуктового",
+      "event_type": "Military Strike",
       "fact_checked": false,
-      "location": "Москва",
+      "location": "Льгов",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "readovkanews",
-        "ukrpravda_news",
-        "voenkorKotenok"
+        "bazabazon",
+        "wargonzo"
       ],
       "status": "requires_human_review"
     }
   ],
-  "corroborated_event_count": 11,
+  "corroborated_event_count": 9,
   "country_counts": {
-    "RU": 11,
-    "UA": 59
+    "RU": 14,
+    "UA": 53,
+    "US": 2
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 70,
+  "event_count": 69,
   "event_type_counts": {
     "Military Offensive": 6,
-    "Military Operation": 8,
-    "Military Strike": 52,
-    "Political Development": 4
+    "Military Operation": 5,
+    "Military Strike": 51,
+    "Political Development": 7
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 11,
+    "cross_source_consistent_count": 9,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 59,
+    "not_independently_corroborated_count": 60,
     "rss_reports_not_independently_corroborated_count": 32
   },
-  "generated_at": "2026-12-31T00:38:47Z",
+  "generated_at": "2026-12-31T07:21:04Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 17,
-  "not_verified_event_count": 59,
+  "new_since_previous_snapshot": 12,
+  "not_verified_event_count": 60,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 8,
-      "delta": 8,
-      "event_type": "Military Operation",
-      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
-      "label": "Повышенная публикационная активность",
-      "previous_period": 0,
-      "requires_human_review": true,
-      "signal_type": "publication_volume_change"
-    },
-    {
-      "classification": "analytical_signal",
-      "current_period": 52,
-      "delta": 52,
+      "current_period": 51,
+      "delta": 51,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -159,12 +102,12 @@
   ],
   "source_type_counts": {
     "rss": 32,
-    "telegram": 38
+    "telegram": 37
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 26,
+      "events": 22,
       "location": "Киев"
     },
     {
@@ -174,7 +117,7 @@
     },
     {
       "country": "RU",
-      "events": 6,
+      "events": 7,
       "location": "Льгов"
     },
     {
@@ -188,35 +131,35 @@
       "location": "Харьков"
     },
     {
-      "country": "UA",
-      "events": 4,
-      "location": "Днепр"
+      "country": "RU",
+      "events": 3,
+      "location": "Москва"
+    },
+    {
+      "country": "US",
+      "events": 2,
+      "location": "Вашингтон"
     },
     {
       "country": "RU",
       "events": 2,
       "location": "Kursk"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Москва"
     }
   ],
   "top_sources": {
-    "RVvoenkor": 2,
+    "RVvoenkor": 3,
     "The Kyiv Independent": 2,
-    "astrapress": 7,
-    "boris_rozhin": 2,
-    "kyivindependent_official": 6,
-    "lost_armour": 5,
+    "astrapress": 6,
+    "bazabazon": 2,
+    "kyivindependent_official": 4,
+    "lost_armour": 8,
     "operativnoZSU": 2,
     "supernova_plus": 3,
-    "uniannet": 3,
+    "uniannet": 4,
     "Суспільне Новини": 16,
     "УНІАН": 5,
     "Українська правда": 7
   },
-  "window_end": "2026-12-31T00:38:47Z",
-  "window_start": "2026-12-24T00:38:47Z"
+  "window_end": "2026-12-31T07:21:04Z",
+  "window_start": "2026-12-24T07:21:04Z"
 }
