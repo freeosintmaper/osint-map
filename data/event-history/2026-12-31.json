@@ -1,5 +1,5 @@
 {
-  "current_event_count": 65,
+  "current_event_count": 61,
   "date_utc": "2026-12-31",
   "events_added": [
     {
@@ -319,36 +319,6 @@
     },
     {
       "event": {
-        "channel": "boris_rozhin",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-31T15:20:49+00:00",
-        "description": "\"Герань\" поражает буксир противника в районе Одессы.\n🔥123👍14❤6👏2⚡1\n  \n  \n    6.47K views15:20",
-        "event_type": "Military Strike",
-        "id": 35,
-        "lat": 46.4775,
-        "lng": 30.7326,
-        "location": "Одесса",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "boris_rozhin",
-            "date": "2026-12-31T15:20:49+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/boris_rozhin/238735"
-          }
-        ],
-        "url": "https://t.me/boris_rozhin/238735",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "a15670b1b0567f41524a7c018b0156dbb0a77fe7cb19d7861fbb3c3e58843a09"
-    },
-    {
-      "event": {
         "channel": "RVvoenkor",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -380,41 +350,6 @@
         "verification_status": "corroborated"
       },
       "fingerprint": "c4dae1387340f2660f4d77195c5abf3f34b261cc7f464253d929448a97d98782"
-    },
-    {
-      "event": {
-        "channel": "astrapress",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-31T13:45:29+00:00",
-        "description": "В результате российского удара дроном по Харькову погиб ребенок. Также ранения получил еще один ребенок и взрослый. Об этом сообщил мэр Харькова Игорь Терехов. \n\nПри этом с 31 декабря действует времен",
-        "event_type": "Military Strike",
-        "id": 26,
-        "lat": 49.9935,
-        "lng": 36.2304,
-        "location": "Харьков",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "astrapress",
-            "date": "2026-12-31T13:45:29+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/astrapress/135439"
-          }
-        ],
-        "url": "https://t.me/astrapress/135439",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "astrapress",
-          "lost_armour",
-          "ukrpravda_news",
-          "uniannet"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "2c80d3f1be9d5357211e067ae601399470168bc9d1614f92555390350d8ccad6"
     },
     {
       "event": {
@@ -508,245 +443,6 @@
     },
     {
       "event": {
-        "channel": "ukrpravda_news",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-31T13:15:31+00:00",
-        "description": "❗️У Немишлянському районі Харкова російський безпілотник «Молнія» влучив в автомобіль. Унаслідок удару загинув водій, повідомив мер Терехов  📰 підписатися\n\nЗа уточненою інформацією внаслідок атаки на ",
-        "event_type": "Military Strike",
-        "id": 2,
-        "lat": 49.9935,
-        "lng": 36.2304,
-        "location": "Харьков",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "ukrpravda_news",
-            "date": "2026-12-31T13:15:31+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/ukrpravda_news/88678"
-          }
-        ],
-        "url": "https://t.me/ukrpravda_news/88678",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "ukrpravda_news",
-          "uniannet"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "1cbf2cc3ea6de2821d5bd6e6ba47b33ce6233a6d5eca5b3277b96b2d6437f954"
-    },
-    {
-      "event": {
-        "channel": "uniannet",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-31T12:40:01+00:00",
-        "description": "русня нарушила перемирие и ударила «Молнией» по Харькову. Удар пришелся по частному автомобилю, водитель погиб, — Терехов  УНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads\n\n\n  \nВ результате удара по авто ",
-        "event_type": "Military Strike",
-        "id": 5,
-        "lat": 49.9935,
-        "lng": 36.2304,
-        "location": "Харьков",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "uniannet",
-            "date": "2026-12-31T12:40:01+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/uniannet/211280"
-          }
-        ],
-        "url": "https://t.me/uniannet/211280",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "astrapress",
-          "lost_armour",
-          "ukrpravda_news",
-          "uniannet"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "108101354bf5201fb202d4b361694544ad8233d27b97f7bd26a0fd2845bc62d8"
-    },
-    {
-      "event": {
-        "channel": "uniannet",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-31T12:35:05+00:00",
-        "description": "В Запорожье русня пыталась атаковать здание ОВА FPV-дроном\n\nБольным на голову нет покоя 🤦🏻‍♂️\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
-        "event_type": "Military Strike",
-        "id": 4,
-        "lat": 47.8388,
-        "lng": 35.1396,
-        "location": "Запорожье",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "uniannet",
-            "date": "2026-12-31T12:35:05+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/uniannet/211279"
-          }
-        ],
-        "url": "https://t.me/uniannet/211279",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "lost_armour",
-          "uniannet"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "867549cec45b1b97ae715cf1ca9a06ab29a56f874be11e2e12ccca7bbce492c2"
-    },
-    {
-      "event": {
-        "channel": "rss_suspilne",
-        "confidence": "LOW",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-31T12:24:05Z",
-        "description": "Пережила тиждень у комі: поранена під час обстрілу дівчинка з Херсона відсвяткувала четвертий день народження",
-        "event_type": "Military Strike",
-        "id": "rss-2e559507a459531b48-d82582",
-        "lat": 46.6354,
-        "lng": 32.6169,
-        "location": "Херсон",
-        "source_count": 1,
-        "source_type": "rss",
-        "sources": [
-          {
-            "channel": "rss_suspilne",
-            "date": "2026-12-31T12:24:05Z",
-            "publisher": "Суспільне Новини",
-            "source_type": "rss",
-            "url": "https://suspilne.media/kherson/1472285-perezila-tizden-u-komi-poranena-pid-cas-obstrilu-divcinka-z-hersona-vidsvatkuvala-cetvertij-den-narodzenna/"
-          }
-        ],
-        "url": "https://suspilne.media/kherson/1472285-perezila-tizden-u-komi-poranena-pid-cas-obstrilu-divcinka-z-hersona-vidsvatkuvala-cetvertij-den-narodzenna/",
-        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "bec543198a25dd33d78a239717b7a33c25a2834f036eefc0529b519a6ea8c0fc"
-    },
-    {
-      "event": {
-        "channel": "astrapress",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-31T12:13:17+00:00",
-        "description": "До 21 увеличилось количество погибших после атак Украины на Льгов и Льговский район, — губернатор   Еще два человека умерли в больнице.  2 января 2027 года объявлен в регионе днем траура. На месте поп",
-        "event_type": "Military Strike",
-        "id": 25,
-        "lat": 51.6255,
-        "lng": 35.277,
-        "location": "Льгов",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "astrapress",
-            "date": "2026-12-31T12:13:17+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/astrapress/135428"
-          }
-        ],
-        "url": "https://t.me/astrapress/135428",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "RVvoenkor",
-          "astrapress"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "bc3333ba9438ee42324466802c08aefc0bc7e52f5934992553ca165f4624b886"
-    },
-    {
-      "event": {
-        "channel": "ukrpravda_news,uniannet",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-31T11:49:01+00:00",
-        "description": "русня нарушила перемирие и ударила «Молнией» по Харькову. Удар пришелся по частному автомобилю, водитель погиб, — Терехов\n\nУНИАН в 🕸Google | 👥 X | 📺 YouTube |🧵 Threads",
-        "event_type": "Military Strike",
-        "id": 3,
-        "lat": 49.9935,
-        "lng": 36.2304,
-        "location": "Харьков",
-        "source_count": 2,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "ukrpravda_news",
-            "date": "2026-12-31T11:50:35+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/ukrpravda_news/88674"
-          },
-          {
-            "channel": "uniannet",
-            "date": "2026-12-31T11:49:01+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/uniannet/211276"
-          }
-        ],
-        "url": "https://t.me/uniannet/211276",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "astrapress",
-          "lost_armour",
-          "ukrpravda_news",
-          "uniannet"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "0a5487ea018a3d14eb345f2c47046eae698dca5925c62f6e6e8ec221ab56d6b4"
-    },
-    {
-      "event": {
-        "channel": "RVvoenkor",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-31T11:20:22+00:00",
-        "description": "‼️🇷🇺☦️ Курская область скорбит: число погибших в результате атаки ВСУ на Льгов возросло до 21\n\n▪️ Ещё два человека скончались в больнице. Как сообщил губернатор Курской области Александр Хинштейн, мед",
-        "event_type": "Military Strike",
-        "id": 36,
-        "lat": 51.6255,
-        "lng": 35.277,
-        "location": "Льгов",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "RVvoenkor",
-            "date": "2026-12-31T11:20:22+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/RVvoenkor/130287"
-          }
-        ],
-        "url": "https://t.me/RVvoenkor/130287",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "RVvoenkor",
-          "astrapress"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "f9f6975793fb7ed2017a59bd3885bcba61ed305152e9e5c2c7a8dc79d81ade54"
-    },
-    {
-      "event": {
         "channel": "supernova_plus",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
@@ -807,99 +503,6 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "a41d54b1d6c335eb888d5f6f2e6453bae58f337992185f197b4b472b214c8f15"
-    },
-    {
-      "event": {
-        "channel": "exilenova_plus",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-30T18:54:25+00:00",
-        "description": "В Луганську РЕБ відпрацював по будинку.\n\nНа фоні гул від FP-1/2.\n1🔥3.49K👍394❤114🤷‍♂69👏43🤗36🤡27😱14💅10😈7🙉6\n  \n  \n    134K views18:54",
-        "event_type": "Military Strike",
-        "id": 22,
-        "lat": 48.574,
-        "lng": 39.3078,
-        "location": "Луганск",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "exilenova_plus",
-            "date": "2026-12-30T18:54:25+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/exilenova_plus/36606"
-          }
-        ],
-        "url": "https://t.me/exilenova_plus/36606",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "abe5e9c0c06ffec576a5f857a74314863bb3c6f994d135c3e24afba00078a20b"
-    },
-    {
-      "event": {
-        "channel": "exilenova_plus",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "RU",
-        "date": "2026-12-30T17:11:52+00:00",
-        "description": "які намагалися збити БПЛА зі стрілецької зброї над головами місцевих жителів у Льгові,\n\nЗа оновленою інфою після  роботи мобільних вогневих груп рф по БПЛА у Льгові вже:\n15 — 200\n40 — 300.\n9🔥5.54K🎉1.0",
-        "event_type": "Military Strike",
-        "id": 21,
-        "lat": 51.6255,
-        "lng": 35.277,
-        "location": "Льгов",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "exilenova_plus",
-            "date": "2026-12-30T17:11:52+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/exilenova_plus/36603"
-          }
-        ],
-        "url": "https://t.me/exilenova_plus/36603",
-        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
-        "verification_sources": [
-          "bazabazon",
-          "exilenova_plus"
-        ],
-        "verification_status": "corroborated"
-      },
-      "fingerprint": "122d59113d295b2162d9499c8873c4f3f7cbbef3dfdf056ce99787538cbcd405"
-    },
-    {
-      "event": {
-        "channel": "odesa_typical",
-        "confidence": "MEDIUM",
-        "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-30T15:47:58+00:00",
-        "description": "РБпЛА в сторону Троицкое,Лиманское.\n\n🌪 Одесса без цензуры | Резерв\nПоддержать | Связь.\n🤬1🙏1\n  \n  \n    127 views15:47",
-        "event_type": "Military Strike",
-        "id": 14,
-        "lat": 48.9833,
-        "lng": 37.8167,
-        "location": "Лиман",
-        "source_count": 1,
-        "source_type": "telegram",
-        "sources": [
-          {
-            "channel": "odesa_typical",
-            "date": "2026-12-30T15:47:58+00:00",
-            "source_type": "telegram",
-            "url": "https://t.me/odesa_typical/72409"
-          }
-        ],
-        "url": "https://t.me/odesa_typical/72409",
-        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
-        "verification_sources": [],
-        "verification_status": "not_verified"
-      },
-      "fingerprint": "dc2d41edfb1f14880f5cee5c37c4644b5700deefdf8817e90b780f15c1f35781"
     },
     {
       "event": {
@@ -990,6 +593,316 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "19c2ae9dd4bca8c07fa96bdba22ee93db5a3a5f8debc0205f4c4550735f839f3"
+    },
+    {
+      "event": {
+        "channel": "ukrpravda_news",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-31T21:04:29+00:00",
+        "description": "Міністр закордонних справ Польщі Радослав Сікорський заявив, що у відповідь на ідею глави МЗС РФ Сергєя Лаврова повернути НАТО до кордонів 1997 року Росія могла б повернутися до кордонів 1994 року і в",
+        "event_type": "Political Development",
+        "id": 3,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "ukrpravda_news",
+            "date": "2026-12-31T21:04:29+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/ukrpravda_news/88688"
+          }
+        ],
+        "url": "https://t.me/ukrpravda_news/88688",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "a0853c3f360f8ffcaa0c924ddf95d29e1c08eccbd74568ee6247e0bc7a6cf28d"
+    },
+    {
+      "event": {
+        "channel": "uniannet",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-31T20:06:03+00:00",
+        "description": "Хорошие новости под Новый год - Силы обороны Украины освободили 58,8 км² территории в Харьковской области, - Deep State\n\nУкраинские военные освободили Водяное и Аниськино, а также зачистили территории",
+        "event_type": "Military Operation",
+        "id": 4,
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "uniannet",
+            "date": "2026-12-31T20:06:03+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/uniannet/211312"
+          }
+        ],
+        "url": "https://t.me/uniannet/211312",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "cbee5a77f61996d2b867acf20641f03b80dd8c23f54b53179cf3163138078e80"
+    },
+    {
+      "event": {
+        "channel": "exilenova_plus",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-31T20:04:21+00:00",
+        "description": "Днями руснявий дрон між Таврійськом та Малою Каховкою вдарив по пасажирському автобусу, в якому їхали цивільні, зокрема подружжя, яке поверталося з роботи. На фото Андрій та Олена Кириченки... Андрій ",
+        "event_type": "Military Strike",
+        "id": 20,
+        "lat": 46.75432,
+        "lng": 33.41665,
+        "location": "Таврійськ",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "exilenova_plus",
+            "date": "2026-12-31T20:04:21+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/exilenova_plus/36619"
+          }
+        ],
+        "url": "https://t.me/exilenova_plus/36619",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "18ec35ec37107c1bb8c2aa2811523926d4fe97c2b8952a1d3400d2257bdf127f"
+    },
+    {
+      "event": {
+        "channel": "boris_rozhin",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-31T19:35:12+00:00",
+        "description": "Хорошая новость под елку.\n29 декабря в районе Краматорска ударом российского FPV-дрона был ликвидирован лидер \"Автомайдана\" Устименко. Старый нацист, отмечался еще во времена евромайдана при Януковиче",
+        "event_type": "Military Strike",
+        "id": 29,
+        "lat": 48.7389,
+        "lng": 37.5848,
+        "location": "Краматорск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "boris_rozhin",
+            "date": "2026-12-31T19:35:12+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/boris_rozhin/238754"
+          }
+        ],
+        "url": "https://t.me/boris_rozhin/238754",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "boris_rozhin",
+          "ukrpravda_news"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "9d583f779c3716d612b503cb7c72f65471eeba68a30b1619e596ba15ad19385a"
+    },
+    {
+      "event": {
+        "channel": "rss_suspilne",
+        "confidence": "LOW",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-31T14:24:05Z",
+        "description": "Пережила тиждень у комі: поранена під час обстрілу дівчинка з Херсона відсвяткувала четвертий день народження",
+        "event_type": "Military Strike",
+        "id": "rss-2e559507a459531b48-d82582",
+        "lat": 46.6354,
+        "lng": 32.6169,
+        "location": "Херсон",
+        "source_count": 1,
+        "source_type": "rss",
+        "sources": [
+          {
+            "channel": "rss_suspilne",
+            "date": "2026-12-31T14:24:05Z",
+            "publisher": "Суспільне Новини",
+            "source_type": "rss",
+            "url": "https://suspilne.media/kherson/1472285-perezila-tizden-u-komi-poranena-pid-cas-obstrilu-divcinka-z-hersona-vidsvatkuvala-cetvertij-den-narodzenna/"
+          }
+        ],
+        "url": "https://suspilne.media/kherson/1472285-perezila-tizden-u-komi-poranena-pid-cas-obstrilu-divcinka-z-hersona-vidsvatkuvala-cetvertij-den-narodzenna/",
+        "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "c464a96868d99128d1cf84fe91ee27f04ae3aac9d19ab5b819fd5329c76631f8"
+    },
+    {
+      "event": {
+        "channel": "ukrpravda_news",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-31T13:15:31+00:00",
+        "description": "❗️У Немишлянському районі Харкова російський безпілотник «Молнія» влучив в автомобіль. Унаслідок удару загинув водій, повідомив мер Терехов  📰 підписатися\n\nЗа уточненою інформацією внаслідок атаки на ",
+        "event_type": "Military Strike",
+        "id": 2,
+        "lat": 48.7389,
+        "lng": 37.5848,
+        "location": "Краматорск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "ukrpravda_news",
+            "date": "2026-12-31T13:15:31+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/ukrpravda_news/88678"
+          }
+        ],
+        "url": "https://t.me/ukrpravda_news/88678",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "boris_rozhin",
+          "ukrpravda_news"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "b0cff7a9e02805f348572f18121bb972c694e92e0619c9ab1d6bf164c7e2115c"
+    },
+    {
+      "event": {
+        "channel": "ukrpravda_news",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-31T11:50:35+00:00",
+        "description": "❗️У Немишлянському районі Харкова російський безпілотник «Молнія» влучив в автомобіль. Унаслідок удару загинув водій, повідомив мер Терехов\n\n📰 підписатися",
+        "event_type": "Military Strike",
+        "id": 1,
+        "lat": 48.7389,
+        "lng": 37.5848,
+        "location": "Краматорск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "ukrpravda_news",
+            "date": "2026-12-31T11:50:35+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/ukrpravda_news/88674"
+          }
+        ],
+        "url": "https://t.me/ukrpravda_news/88674",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "boris_rozhin",
+          "ukrpravda_news"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "27d8a70e7d3ae05e84a7d50d1dcd1978134173b9a46ed18a49d934ce5137d0ae"
+    },
+    {
+      "event": {
+        "channel": "lost_armour",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-31T07:15:48+00:00",
+        "description": "Сводка ударов по объектам за 28.12.2026 — 30.12.2026\n\nЭнергетика\n• Последствия удара FPV-дроном по Пс ”110/10/6 кВ Перемога” в Харькове\n📍 50.07, 36.21\n• Последствия удара по ПС 110/35 кВ \"Килия\" в Оде",
+        "event_type": "Military Strike",
+        "id": 28,
+        "lat": 49.2331,
+        "lng": 28.4682,
+        "location": "Винница",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "lost_armour",
+            "date": "2026-12-31T07:15:48+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/lost_armour/12918"
+          }
+        ],
+        "url": "https://t.me/lost_armour/12918",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "3cc79162bab724a0c587c29ba7c92f88a06bf58e33e39ef209a6c09896997dca"
+    },
+    {
+      "event": {
+        "channel": "exilenova_plus",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-30T18:54:25+00:00",
+        "description": "В Луганську РЕБ відпрацював по будинку.\n\nНа фоні гул від FP-1/2.\n1🔥3.57K👍407❤115🤷‍♂70👏45🤗37🤡28😱14💅10😈7🙉7\n  \n  \n    141K views18:54",
+        "event_type": "Military Strike",
+        "id": 19,
+        "lat": 48.574,
+        "lng": 39.3078,
+        "location": "Луганск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "exilenova_plus",
+            "date": "2026-12-30T18:54:25+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/exilenova_plus/36606"
+          }
+        ],
+        "url": "https://t.me/exilenova_plus/36606",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "2b31a55a39606c65ae3d1f74bb2f2fcd38d876e7f9694d4c3c68ed032a1cbc81"
+    },
+    {
+      "event": {
+        "channel": "odesa_typical",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-30T15:47:58+00:00",
+        "description": "РБпЛА в сторону Троицкое,Лиманское.\n\n🌪 Одесса без цензуры | Резерв\nПоддержать | Связь.\n🤬1🙏1\n  \n  \n    129 views15:47",
+        "event_type": "Military Strike",
+        "id": 13,
+        "lat": 48.9833,
+        "lng": 37.8167,
+        "location": "Лиман",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "odesa_typical",
+            "date": "2026-12-30T15:47:58+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/odesa_typical/72409"
+          }
+        ],
+        "url": "https://t.me/odesa_typical/72409",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "9e27a339d6df2249e51b9a67df03d1507dc9f7130ca8e14906368f89edd1d540"
     }
   ],
   "events_removed": [
@@ -2157,8 +2070,71 @@
         "verification_status": "not_verified"
       },
       "fingerprint": "9af3957646dd71dbb11c1c715ca18baf3044000881d3c3e405741af57187db42"
+    },
+    {
+      "event": {
+        "channel": "kyivindependent_official",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-30T17:11:08+00:00",
+        "description": "⚡️ Daytime explosion with no air raid alert near Kyiv office of nuclear safety center injures 4.\n\nPolice say batteries stored in a basement caught fire shortly before the blast, as rescuers searched t",
+        "event_type": "Military Strike",
+        "id": 15,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "kyivindependent_official",
+            "date": "2026-12-30T17:11:08+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/KyivIndependent_official/57959"
+          }
+        ],
+        "url": "https://t.me/KyivIndependent_official/57959",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "b080aea820153c8680461c5f7052d9079a2c0759faf1c1415c507e1473a7570d"
+    },
+    {
+      "event": {
+        "channel": "bazabazon",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-30T10:26:04+00:00",
+        "description": "Двое полицейских и восемь мирных жителей погибли при ударе ВСУ по Льгову в Курской области. Число пострадавших выросло до 27 человек.\n\nТела всех погибших спасатели извлекли из-под завалов продуктового",
+        "event_type": "Military Strike",
+        "id": 27,
+        "lat": 51.6255,
+        "lng": 35.277,
+        "location": "Льгов",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "bazabazon",
+            "date": "2026-12-30T10:26:04+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/bazabazon/52118"
+          }
+        ],
+        "url": "https://t.me/bazabazon/52118",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "bazabazon",
+          "exilenova_plus"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "8c8586f947b8adf336768c21fe2ddfbaa9cdf4c94e37ff361268e71e7e74c70f"
     }
   ],
-  "generated_at": "2026-12-31T15:36:08Z",
+  "generated_at": "2026-12-31T21:33:31Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }
