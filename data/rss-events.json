@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "channel": "rss_kyivindependent",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "RU",
+      "date": "2026-12-30T22:25:54Z",
+      "description": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
+      "event_type": "Military Offensive",
+      "id": "rss-8a8a414422322ff2b5-2f94fe",
+      "lat": 51.72689,
+      "lng": 36.18457,
+      "location": "Kursk",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_kyivindependent",
+          "date": "2026-12-30T22:25:54Z",
+          "publisher": "The Kyiv Independent",
+          "source_type": "rss",
+          "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+        }
+      ],
+      "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_unian",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -52,6 +80,34 @@
         }
       ],
       "url": "https://www.unian.ua/incidents/u-kiyevi-stavsya-vibuh-v-ofisniy-budivli-pid-zavalami-mozhut-buti-lyudi-foto-video-novini-kiyeva-13607496.html",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
+      "channel": "rss_suspilne",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2026-12-30T14:58:37Z",
+      "description": "У Харкові та громадах області — друга хвиля блекауту 30 грудня через обстріли РФ",
+      "event_type": "Military Strike",
+      "id": "rss-6ab4772bbd18483713-7ef15f",
+      "lat": 49.9935,
+      "lng": 36.2304,
+      "location": "Харьков",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_suspilne",
+          "date": "2026-12-30T14:58:37Z",
+          "publisher": "Суспільне Новини",
+          "source_type": "rss",
+          "url": "https://suspilne.media/kharkiv/1471862-u-harkovi-ta-gromadah-oblasti-druga-hvila-blekautu-30-grudna-cerez-obstrili-rf/"
+        }
+      ],
+      "url": "https://suspilne.media/kharkiv/1471862-u-harkovi-ta-gromadah-oblasti-druga-hvila-blekautu-30-grudna-cerez-obstrili-rf/",
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
@@ -846,54 +902,54 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 0,
       "items_seen": 19,
-      "last_attempt": "2026-12-30T19:30:05Z",
+      "last_attempt": "2026-12-31T00:38:42Z",
       "last_error": null,
-      "last_success": "2026-12-30T19:30:05Z",
+      "last_success": "2026-12-31T00:38:42Z",
       "latest_item_at": "2026-12-30T19:20:53Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
-      "events_mapped": 0,
+      "events_mapped": 1,
       "items_seen": 15,
-      "last_attempt": "2026-12-30T19:30:05Z",
+      "last_attempt": "2026-12-31T00:38:42Z",
       "last_error": null,
-      "last_success": "2026-12-30T19:30:05Z",
-      "latest_item_at": "2026-12-30T18:31:20Z",
+      "last_success": "2026-12-31T00:38:42Z",
+      "latest_item_at": "2026-12-30T22:25:54Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 15,
+      "events_mapped": 1,
       "items_seen": 50,
-      "last_attempt": "2026-12-30T19:30:05Z",
-      "last_error": "HTTP 403",
-      "last_success": "2026-12-30T12:07:55Z",
-      "latest_item_at": "2026-12-30T12:07:29Z",
-      "status": "error"
+      "last_attempt": "2026-12-31T00:38:42Z",
+      "last_error": null,
+      "last_success": "2026-12-31T00:38:42Z",
+      "latest_item_at": "2026-12-30T21:32:56Z",
+      "status": "ok"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 1,
       "items_seen": 20,
-      "last_attempt": "2026-12-30T19:30:05Z",
+      "last_attempt": "2026-12-31T00:38:42Z",
       "last_error": null,
-      "last_success": "2026-12-30T19:30:05Z",
-      "latest_item_at": "2026-12-30T18:05:00Z",
+      "last_success": "2026-12-31T00:38:42Z",
+      "latest_item_at": "2026-12-30T22:00:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 2,
       "items_seen": 100,
-      "last_attempt": "2026-12-30T19:30:05Z",
+      "last_attempt": "2026-12-31T00:38:42Z",
       "last_error": null,
-      "last_success": "2026-12-30T19:30:05Z",
-      "latest_item_at": "2026-12-30T19:27:00Z",
+      "last_success": "2026-12-31T00:38:42Z",
+      "latest_item_at": "2026-12-31T00:27:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-30T19:30:05Z",
+  "generated_at": "2026-12-31T00:38:42Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
