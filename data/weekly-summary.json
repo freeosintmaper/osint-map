@@ -4,8 +4,8 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 45,
-      "delta": 45,
+      "current_period": 42,
+      "delta": 42,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -14,83 +14,37 @@
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [
-    {
-      "country": "UA",
-      "date": "2026-12-31T19:35:12+00:00",
-      "description": "Хорошая новость под елку.\n29 декабря в районе Краматорска ударом российского FPV-дрона был ликвидирован лидер \"Автомайдана\" Устименко. Старый нацист, отмечался еще во времена евромайдана при Януковиче",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Краматорск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "boris_rozhin",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-31T13:15:31+00:00",
-      "description": "❗️У Немишлянському районі Харкова російський безпілотник «Молнія» влучив в автомобіль. Унаслідок удару загинув водій, повідомив мер Терехов  📰 підписатися\n\nЗа уточненою інформацією внаслідок атаки на ",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Краматорск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "boris_rozhin",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    },
-    {
-      "country": "UA",
-      "date": "2026-12-31T11:50:35+00:00",
-      "description": "❗️У Немишлянському районі Харкова російський безпілотник «Молнія» влучив в автомобіль. Унаслідок удару загинув водій, повідомив мер Терехов\n\n📰 підписатися",
-      "event_type": "Military Strike",
-      "fact_checked": false,
-      "location": "Краматорск",
-      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 2,
-      "sources": [
-        "boris_rozhin",
-        "ukrpravda_news"
-      ],
-      "status": "requires_human_review"
-    }
-  ],
-  "corroborated_event_count": 5,
+  "attention_candidates": [],
+  "corroborated_event_count": 2,
   "country_counts": {
     "RU": 10,
-    "UA": 45
+    "UA": 43
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 55,
+  "event_count": 53,
   "event_type_counts": {
     "Military Offensive": 5,
     "Military Operation": 3,
-    "Military Strike": 45,
-    "Political Development": 2
+    "Military Strike": 42,
+    "Political Development": 3
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 5,
+    "cross_source_consistent_count": 2,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 50,
+    "not_independently_corroborated_count": 51,
     "rss_reports_not_independently_corroborated_count": 30
   },
-  "generated_at": "2026-12-31T21:33:31Z",
+  "generated_at": "2027-01-01T02:07:03Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 10,
-  "not_verified_event_count": 50,
+  "new_since_previous_snapshot": 5,
+  "not_verified_event_count": 51,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 45,
-      "delta": 45,
+      "current_period": 42,
+      "delta": 42,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
@@ -101,17 +55,17 @@
   ],
   "source_type_counts": {
     "rss": 30,
-    "telegram": 25
+    "telegram": 23
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 14,
+      "events": 15,
       "location": "Киев"
     },
     {
       "country": "UA",
-      "events": 6,
+      "events": 8,
       "location": "Харьков"
     },
     {
@@ -121,13 +75,8 @@
     },
     {
       "country": "RU",
-      "events": 4,
-      "location": "Льгов"
-    },
-    {
-      "country": "UA",
       "events": 3,
-      "location": "Краматорск"
+      "location": "Льгов"
     },
     {
       "country": "UA",
@@ -143,22 +92,27 @@
       "country": "RU",
       "events": 2,
       "location": "Kursk"
+    },
+    {
+      "country": "UA",
+      "events": 2,
+      "location": "Днепр"
     }
   ],
   "top_sources": {
     "BBC News Україна": 2,
+    "RVvoenkor": 2,
+    "astrapress": 2,
     "bazabazon": 2,
     "dnepr_typical": 2,
-    "exilenova_plus": 2,
     "kyivindependent_official": 5,
     "lost_armour": 3,
-    "supernova_plus": 2,
     "ukrpravda_news": 3,
     "uniannet": 1,
     "Суспільне Новини": 16,
     "УНІАН": 4,
     "Українська правда": 7
   },
-  "window_end": "2026-12-31T21:33:31Z",
-  "window_start": "2026-12-24T21:33:31Z"
+  "window_end": "2027-01-01T02:07:03Z",
+  "window_start": "2026-12-25T02:07:03Z"
 }
