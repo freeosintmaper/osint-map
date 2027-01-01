@@ -4,65 +4,146 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 38,
-      "delta": 38,
+      "current_period": 35,
+      "delta": 32,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [],
-  "corroborated_event_count": 0,
+  "attention_candidates": [
+    {
+      "country": "US",
+      "date": "2027-01-01T15:14:38+00:00",
+      "description": "Трамп подписал указ о применении антикоммунистического закона 1954 года  Президент США заявил в посте на Truth Social, что «с гордостью» подписал указ о реализации  Закона о контроле над коммунистичес",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01T13:31:30+00:00",
+      "description": "🇺🇸🇨🇺 Трамп не виключив можливості відправлення сухопутних військ на Кубу.\n\n\"Усі варіанти розглядаються\", – заявив Трамп у відповідь на запитання журналістки CNN, яка поцікавилася, чи вважає він, що зм",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "astrapress",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2027-01-01T13:19:06+00:00",
+      "description": "У Дарницькому районі Києва біля житлового будинку вибухнула граната — троє чоловіків постраждали, повідомили у поліції. На місці працюють слідчі та вибухотехніки, правоохоронці встановлюють обставини ",
+      "event_type": "Military Operation",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "operativnoZSU",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2027-01-01T11:43:17+00:00",
+      "description": "🇺🇸 Нейтральна позиція США є однією з причин, чому Путін продовжує воювати, заявив Зеленський.\n\nВ інтерв’ю виданню The Atlantic президент сказав, що не може пояснити, чому Трамп відмовляється сприймати",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    },
+    {
+      "country": "UA",
+      "date": "2027-01-01T09:45:26+00:00",
+      "description": "‼️🇺🇦🇪🇺 Зеленский вызвался защищать Европу от России\n\n▪️ В интервью The Atlantic Зеленский заявил, что Украина готова прийти на помощь странам Балтии и другим европейским государствам в случае гипотети",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Киев",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "RVvoenkor",
+        "ukrpravda_news"
+      ],
+      "status": "requires_human_review"
+    }
+  ],
+  "corroborated_event_count": 6,
   "country_counts": {
-    "RU": 10,
-    "UA": 42,
-    "US": 1
+    "RU": 5,
+    "UA": 44,
+    "US": 2
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 53,
+  "event_count": 51,
   "event_type_counts": {
     "Military Offensive": 5,
-    "Military Operation": 3,
-    "Military Strike": 38,
-    "Political Development": 7
+    "Military Operation": 5,
+    "Military Strike": 35,
+    "Political Development": 6
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 0,
+    "cross_source_consistent_count": 6,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 53,
-    "rss_reports_not_independently_corroborated_count": 30
+    "not_independently_corroborated_count": 45,
+    "rss_reports_not_independently_corroborated_count": 28
   },
-  "generated_at": "2027-01-01T09:42:07Z",
+  "generated_at": "2027-01-01T17:48:52Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 8,
-  "not_verified_event_count": 53,
+  "new_since_previous_snapshot": 14,
+  "not_verified_event_count": 45,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 38,
-      "delta": 38,
+      "current_period": 35,
+      "delta": 32,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 0,
+      "previous_period": 3,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 30,
+    "rss": 28,
     "telegram": 23
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 17,
+      "events": 21,
       "location": "Киев"
+    },
+    {
+      "country": "UA",
+      "events": 5,
+      "location": "Запорожье"
     },
     {
       "country": "UA",
@@ -70,50 +151,45 @@
       "location": "Харьков"
     },
     {
-      "country": "RU",
-      "events": 4,
-      "location": "Москва"
+      "country": "US",
+      "events": 2,
+      "location": "Вашингтон"
     },
     {
       "country": "UA",
-      "events": 4,
-      "location": "Запорожье"
-    },
-    {
-      "country": "UA",
-      "events": 3,
+      "events": 2,
       "location": "Херсон"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Белгород"
-    },
-    {
-      "country": "RU",
-      "events": 2,
-      "location": "Льгов"
     },
     {
       "country": "UA",
       "events": 2,
       "location": "Днепр"
+    },
+    {
+      "country": "RU",
+      "events": 1,
+      "location": "Крым"
+    },
+    {
+      "country": "RU",
+      "events": 1,
+      "location": "Москва"
     }
   ],
   "top_sources": {
-    "BBC News Україна": 2,
-    "RVvoenkor": 2,
-    "astrapress": 5,
+    "BBC News Україна": 3,
+    "astrapress": 2,
     "bazabazon": 2,
     "dnepr_typical": 2,
-    "kyivindependent_official": 2,
+    "kyivindependent_official": 3,
     "lost_armour": 3,
     "operativnoZSU": 2,
-    "readovkanews": 1,
-    "Суспільне Новини": 16,
+    "ukrpravda_news": 4,
+    "uniannet": 2,
+    "Суспільне Новини": 14,
     "УНІАН": 4,
-    "Українська правда": 7
+    "Українська правда": 6
   },
-  "window_end": "2027-01-01T09:42:07Z",
-  "window_start": "2026-12-25T09:42:07Z"
+  "window_end": "2027-01-01T17:48:52Z",
+  "window_start": "2026-12-25T17:48:52Z"
 }

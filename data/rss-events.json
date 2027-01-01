@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "channel": "rss_bbc_ukrainian",
+      "confidence": "LOW",
+      "coordinate_precision": "settlement_center",
+      "country": "UA",
+      "date": "2027-01-01T13:18:17Z",
+      "description": "У спальному районі Києва вибух гранати: троє поранених",
+      "event_type": "Military Strike",
+      "id": "rss-f5089cc4ffc02c1ae4-524c8a",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "location": "Киев",
+      "source_count": 1,
+      "source_type": "rss",
+      "sources": [
+        {
+          "channel": "rss_bbc_ukrainian",
+          "date": "2027-01-01T13:18:17Z",
+          "publisher": "BBC News Україна",
+          "source_type": "rss",
+          "url": "https://www.bbc.com/ukrainian/articles/c3y00jnel100o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "url": "https://www.bbc.com/ukrainian/articles/c3y00jnel100o?at_medium=RSS&at_campaign=rss",
+      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
+      "verification_sources": [],
+      "verification_status": "not_verified"
+    },
+    {
       "channel": "rss_suspilne",
       "confidence": "LOW",
       "coordinate_precision": "settlement_center",
@@ -755,145 +783,61 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_ukrpravda",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-25T15:55:00Z",
-      "description": "На Подолі у Києві стався вибух у кав'ярні: загинула людина",
-      "event_type": "Military Strike",
-      "id": "rss-3fe5fb89521401a235-524c8a",
-      "lat": 50.4501,
-      "lng": 30.5234,
-      "location": "Киев",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_ukrpravda",
-          "date": "2026-12-25T15:55:00Z",
-          "publisher": "Українська правда",
-          "source_type": "rss",
-          "url": "https://www.pravda.com.ua/news/2026/12/25/8069447/"
-        }
-      ],
-      "url": "https://www.pravda.com.ua/news/2026/12/25/8069447/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-25T13:15:45Z",
-      "description": "«Гуляйполе, Мала Токмачка, Оріхів — могильник армії РФ»: українські захисники розбили штурм на Запорізькому напрямку",
-      "event_type": "Military Strike",
-      "id": "rss-a1772ae6bef924c77d-208ef8",
-      "lat": 47.57613,
-      "lng": 35.78333,
-      "location": "Оріхів",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-12-25T13:15:45Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/zaporizhzhia/1469980-gulajpole-mala-tokmacka-orihiv-mogilnik-armii-rf-ukrainski-zahisniki-rozbili-sturm-na-zaporizkomu-napramku/"
-        }
-      ],
-      "url": "https://suspilne.media/zaporizhzhia/1469980-gulajpole-mala-tokmacka-orihiv-mogilnik-armii-rf-ukrainski-zahisniki-rozbili-sturm-na-zaporizkomu-napramku/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-25T13:01:09Z",
-      "description": "«Почула вибух і крик дитини»: мешканці багатоповерхівки у Херсоні про наслідки атаки російського дрона на Різдво",
-      "event_type": "Military Strike",
-      "id": "rss-c82f2b604d3f056442-d82582",
-      "lat": 46.6354,
-      "lng": 32.6169,
-      "location": "Херсон",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-12-25T13:01:09Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/kherson/1469921-pocula-vibuh-i-krik-ditini-meskanci-bagatopoverhivki-u-hersoni-pro-naslidki-ataki-rosijskogo-drona-na-rizdvo/"
-        }
-      ],
-      "url": "https://suspilne.media/kherson/1469921-pocula-vibuh-i-krik-ditini-meskanci-bagatopoverhivki-u-hersoni-pro-naslidki-ataki-rosijskogo-drona-na-rizdvo/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
     "rss_bbc_ukrainian": {
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
-      "events_mapped": 0,
+      "events_mapped": 1,
       "items_seen": 19,
-      "last_attempt": "2027-01-01T09:42:03Z",
+      "last_attempt": "2027-01-01T17:48:48Z",
       "last_error": null,
-      "last_success": "2027-01-01T09:42:03Z",
-      "latest_item_at": "2027-01-01T09:06:59Z",
+      "last_success": "2027-01-01T17:48:48Z",
+      "latest_item_at": "2027-01-01T16:33:28Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2027-01-01T09:42:03Z",
+      "last_attempt": "2027-01-01T17:48:48Z",
       "last_error": null,
-      "last_success": "2027-01-01T09:42:03Z",
-      "latest_item_at": "2027-01-01T08:47:27Z",
+      "last_success": "2027-01-01T17:48:48Z",
+      "latest_item_at": "2027-01-01T14:55:53Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 0,
+      "events_mapped": 14,
       "items_seen": 50,
-      "last_attempt": "2027-01-01T09:42:03Z",
-      "last_error": null,
+      "last_attempt": "2027-01-01T17:48:48Z",
+      "last_error": "HTTP 403",
       "last_success": "2027-01-01T09:42:03Z",
       "latest_item_at": "2027-01-01T09:26:07Z",
-      "status": "ok"
+      "status": "error"
     },
     "rss_ukrpravda": {
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 0,
       "items_seen": 20,
-      "last_attempt": "2027-01-01T09:42:03Z",
+      "last_attempt": "2027-01-01T17:48:48Z",
       "last_error": null,
-      "last_success": "2027-01-01T09:42:03Z",
-      "latest_item_at": "2027-01-01T08:49:00Z",
+      "last_success": "2027-01-01T17:48:48Z",
+      "latest_item_at": "2027-01-01T17:15:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2027-01-01T09:42:03Z",
+      "last_attempt": "2027-01-01T17:48:48Z",
       "last_error": null,
-      "last_success": "2027-01-01T09:42:03Z",
-      "latest_item_at": "2027-01-01T09:32:00Z",
+      "last_success": "2027-01-01T17:48:48Z",
+      "latest_item_at": "2027-01-01T17:38:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2027-01-01T09:42:03Z",
+  "generated_at": "2027-01-01T17:48:48Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
