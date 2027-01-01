@@ -1,5 +1,5 @@
 {
-  "current_event_count": 56,
+  "current_event_count": 59,
   "date_utc": "2027-01-01",
   "events_added": [
     {
@@ -94,63 +94,243 @@
     },
     {
       "event": {
-        "channel": "ukrpravda_news",
+        "channel": "readovkanews",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-31T13:15:31+00:00",
-        "description": "❗️У Немишлянському районі Харкова російський безпілотник «Молнія» влучив в автомобіль. Унаслідок удару загинув водій, повідомив мер Терехов  📰 підписатися\n\nЗа уточненою інформацією внаслідок атаки на ",
-        "event_type": "Military Strike",
-        "id": 2,
-        "lat": 49.9935,
-        "lng": 36.2304,
-        "location": "Харьков",
+        "country": "RU",
+        "date": "2027-01-01T09:22:00+00:00",
+        "description": "❗️ВСУ нарушили режим прекращения огня 420 раз, начиная с полуночи, заявили в Минобороны РФ\n\n❗️По состоянию на 1 января ВСУ 4007 раз нарушали режим прекращения огня, сообщили в Минобороны РФ. ВС РФ в з",
+        "event_type": "Political Development",
+        "id": 24,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
         "source_count": 1,
         "source_type": "telegram",
         "sources": [
           {
-            "channel": "ukrpravda_news",
-            "date": "2026-12-31T13:15:31+00:00",
+            "channel": "readovkanews",
+            "date": "2027-01-01T09:22:00+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/ukrpravda_news/88678"
+            "url": "https://t.me/readovkanews/118384"
           }
         ],
-        "url": "https://t.me/ukrpravda_news/88678",
+        "url": "https://t.me/readovkanews/118384",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "1cbf2cc3ea6de2821d5bd6e6ba47b33ce6233a6d5eca5b3277b96b2d6437f954"
+      "fingerprint": "975813298d0bf8ed949551f7b2b3f343560cb12c500d4e0742a760a29a8c5454"
     },
     {
       "event": {
-        "channel": "ukrpravda_news",
+        "channel": "operativnoZSU",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
         "country": "UA",
-        "date": "2026-12-31T11:50:35+00:00",
-        "description": "❗️У Немишлянському районі Харкова російський безпілотник «Молнія» влучив в автомобіль. Унаслідок удару загинув водій, повідомив мер Терехов\n\n📰 підписатися",
-        "event_type": "Military Strike",
-        "id": 1,
-        "lat": 49.9935,
-        "lng": 36.2304,
-        "location": "Харьков",
+        "date": "2027-01-01T08:50:51+00:00",
+        "description": "У Києві внаслідок пожежі в багатоповерхівці Дарницького району загинули 3 людини, серед них — 2 дітей\n\nУ 28-поверховому житловому будинку загорілася квартира на 26-му поверсі. Вогонь поширився на зага",
+        "event_type": "Military Operation",
+        "id": 2,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
         "source_count": 1,
         "source_type": "telegram",
         "sources": [
           {
-            "channel": "ukrpravda_news",
-            "date": "2026-12-31T11:50:35+00:00",
+            "channel": "operativnoZSU",
+            "date": "2027-01-01T08:50:51+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/ukrpravda_news/88674"
+            "url": "https://t.me/operativnoZSU/229867"
           }
         ],
-        "url": "https://t.me/ukrpravda_news/88674",
+        "url": "https://t.me/operativnoZSU/229867",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "583ba0d58e84a7f2bc25add1319089fe442802abd0921da1db32190712813bdf"
+      "fingerprint": "2da601831a28dd17db38b4b223a9818e884fc871cfb8cf37ec2505de1506c249"
+    },
+    {
+      "event": {
+        "channel": "RVvoenkor",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2027-01-01T08:15:35+00:00",
+        "description": "‼️🇷🇺🇺🇦 Зеленский заявил о готовности завершить конфликт по нынешней линии фронта\n\n▪️ В интервью The Atlantic Зеленский заявил, что Киев готов к окончательному прекращению боевых действий по текущей ли",
+        "event_type": "Political Development",
+        "id": 29,
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "location": "Киев",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "RVvoenkor",
+            "date": "2027-01-01T08:15:35+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/RVvoenkor/130321"
+          }
+        ],
+        "url": "https://t.me/RVvoenkor/130321",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "b853703c82b8b14492d5a43e6af4f5fde3b8574b211e054aa2ce939f7aa29659"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2027-01-01T07:24:53+00:00",
+        "description": "Пять человек пострадали при атаках ВСУ на Белгородскую область за сутки, —оперштаб\n\nВ поселке Разумное при атаке дрона на многоквартирный дом пострадал мужчина. В Борисовке и хуторе Масычево ранены дв",
+        "event_type": "Military Strike",
+        "id": 21,
+        "lat": 50.5952,
+        "lng": 36.5873,
+        "location": "Белгород",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2027-01-01T07:24:53+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/135471"
+          }
+        ],
+        "url": "https://t.me/astrapress/135471",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "52f5cb75d25c48f91c19ab1764db731fd87b2d0f5f3e633047614bd1655403eb"
+    },
+    {
+      "event": {
+        "channel": "operativnoZSU",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2027-01-01T07:16:09+00:00",
+        "description": "путін не вступатиме в змістовні мирні переговори принаймні до весни 2027 року, оскільки розраховує, що його війська зможуть зламати стійкість України протягом зими, — ISW\n\n📌Успіхи України на полі бою ",
+        "event_type": "Political Development",
+        "id": 1,
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "location": "Москва",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "operativnoZSU",
+            "date": "2027-01-01T07:16:09+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/operativnoZSU/229863"
+          }
+        ],
+        "url": "https://t.me/operativnoZSU/229863",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "79f843d4ae7e059cb2d25dd03d4ec22036c6ee5085cc34f57c898c246783202b"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2027-01-01T06:20:01+00:00",
+        "description": "Один человек получил ранения в результате российских обстрелов Запорожской области, — власти \n\nВсего в течение суток ВС РФ нанесли 311 ударов по 39 населенным пунктам Запорожской области, сообщил глав",
+        "event_type": "Military Strike",
+        "id": 20,
+        "lat": 47.8388,
+        "lng": 35.1396,
+        "location": "Запорожье",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2027-01-01T06:20:01+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/135470"
+          }
+        ],
+        "url": "https://t.me/astrapress/135470",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "77c170e6923dedd9d574bc56cddd1dfd4fbfd637c479160eb67d61982788a2cb"
+    },
+    {
+      "event": {
+        "channel": "astrapress",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "US",
+        "date": "2027-01-01T04:04:20+00:00",
+        "description": "Джаред Кушнер заявил, что США обсуждают с Украиной и РФ новые обмены военнопленными\n\nСпецпосланник Дональда Трампа сообщил, что завершен крупнейший в ходе этой войны обмен пленными, по его словам, оди",
+        "event_type": "Political Development",
+        "id": 19,
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "location": "Вашингтон",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "astrapress",
+            "date": "2027-01-01T04:04:20+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/astrapress/135468"
+          }
+        ],
+        "url": "https://t.me/astrapress/135468",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "65996a3c7aa832a8e88fe2c61ead7cbe8d64fef6c9c0bc031a02ff8eb87b66fb"
+    },
+    {
+      "event": {
+        "channel": "odesa_typical",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-30T15:47:58+00:00",
+        "description": "РБпЛА в сторону Троицкое,Лиманское.\n\n🌪 Одесса без цензуры | Резерв\nПоддержать | Связь.\n🤬1🙏1\n  \n  \n    135 views15:47",
+        "event_type": "Military Strike",
+        "id": 12,
+        "lat": 48.9833,
+        "lng": 37.8167,
+        "location": "Лиман",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "odesa_typical",
+            "date": "2026-12-30T15:47:58+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/odesa_typical/72409"
+          }
+        ],
+        "url": "https://t.me/odesa_typical/72409",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "6ba674e8e4371542fa3f2c0f8960fd911db5fb7e60230871c0cbc936eb466667"
     }
   ],
   "events_removed": [
@@ -375,95 +555,188 @@
     },
     {
       "event": {
-        "channel": "dnepr_typical",
+        "channel": "uniannet",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
         "country": "UA",
-        "date": "2026-12-08T05:36:44+00:00",
-        "description": "Дніпропетровщина\n8 грудня\n7:30\n\nМайже 10 разів ворог атакував територію області. Обійшлося без постраждалих.\n\n▪️Кам’янський район. Противник атакував транспортну інфраструктуру у П’ятихатській громаді",
-        "event_type": "Military Strike",
-        "id": 8,
-        "lat": 47.9105,
-        "lng": 33.3918,
-        "location": "Кривой Рог",
+        "date": "2026-12-31T20:06:03+00:00",
+        "description": "Хорошие новости под Новый год - Силы обороны Украины освободили 58,8 км² территории в Харьковской области, - Deep State\n\nУкраинские военные освободили Водяное и Аниськино, а также зачистили территории",
+        "event_type": "Military Operation",
+        "id": 4,
+        "lat": 49.9935,
+        "lng": 36.2304,
+        "location": "Харьков",
         "source_count": 1,
         "source_type": "telegram",
         "sources": [
           {
-            "channel": "dnepr_typical",
-            "date": "2026-12-08T05:36:44+00:00",
+            "channel": "uniannet",
+            "date": "2026-12-31T20:06:03+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/dnepr_typical/5879"
+            "url": "https://t.me/uniannet/211312"
           }
         ],
-        "url": "https://t.me/dnepr_typical/5879",
+        "url": "https://t.me/uniannet/211312",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "db259c300d002fa69333f8db86b79555d0747a491853483d78ea8d090958be6a"
+      "fingerprint": "cbee5a77f61996d2b867acf20641f03b80dd8c23f54b53179cf3163138078e80"
     },
     {
       "event": {
-        "channel": "dnepr_typical",
+        "channel": "RVvoenkor",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
-        "country": "UA",
-        "date": "2026-12-08T05:36:44+00:00",
-        "description": "Дніпропетровщина\n8 грудня\n7:30\n\nМайже 10 разів ворог атакував територію області. Обійшлося без постраждалих.\n\n▪️Кам’янський район. Противник атакував транспортну інфраструктуру у П’ятихатській громаді",
+        "country": "RU",
+        "date": "2026-12-31T13:53:01+00:00",
+        "description": "‼️🇷🇺🏴‍☠️ Чудовищная трагедия в Льгове - подробности  ▪️ По последним сообщениям, погибли 18 человек, более 40 ранены. ▪️ Среди погибших — четырёхлетняя девочка и её мама, пришедшие в магазин за продук",
         "event_type": "Military Strike",
-        "id": 9,
-        "lat": 48.2811,
-        "lng": 37.1764,
-        "location": "Покровск",
+        "id": 24,
+        "lat": 51.6255,
+        "lng": 35.277,
+        "location": "Льгов",
         "source_count": 1,
         "source_type": "telegram",
         "sources": [
           {
-            "channel": "dnepr_typical",
-            "date": "2026-12-08T05:36:44+00:00",
+            "channel": "RVvoenkor",
+            "date": "2026-12-31T13:53:01+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/dnepr_typical/5879"
+            "url": "https://t.me/RVvoenkor/130294"
           }
         ],
-        "url": "https://t.me/dnepr_typical/5879",
+        "url": "https://t.me/RVvoenkor/130294",
+        "verification_note": "Сообщения разных Telegram-каналов автоматически сверены по месту, времени и содержанию. Независимость первоисточников и истинность каждой детали отдельно не установлены.",
+        "verification_sources": [
+          "RVvoenkor",
+          "supernova_plus"
+        ],
+        "verification_status": "corroborated"
+      },
+      "fingerprint": "c4dae1387340f2660f4d77195c5abf3f34b261cc7f464253d929448a97d98782"
+    },
+    {
+      "event": {
+        "channel": "dva_majors",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-31T13:36:20+00:00",
+        "description": "🕯 30 декабря в результате атаки ВСУ в Льговском районе погибли восемь сотрудников органов внутренних дел Курской области.\n\nПолицейские находились на службе и до последнего оставались верны своему долг",
+        "event_type": "Military Strike",
+        "id": 26,
+        "lat": 51.7304,
+        "lng": 36.1926,
+        "location": "Курск",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "dva_majors",
+            "date": "2026-12-31T13:36:20+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/dva_majors/104165"
+          }
+        ],
+        "url": "https://t.me/dva_majors/104165",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "bd9b24ca5b6d78e57918b87b42f2156fca8e4ba6959d3ad428a4a8be6a454356"
+      "fingerprint": "fad455181858850ce49a68a70c11cb906ccd86353bc867cc1785c6bf2f33a1eb"
     },
     {
       "event": {
-        "channel": "dnepr_typical",
+        "channel": "kyivindependent_official",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "RU",
+        "date": "2026-12-30T22:28:02+00:00",
+        "description": "⚡️Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40.\n\nRussian authorities accused Ukraine of carrying out an attack on the town of Lgov in Russia's Kursk Oblast on Dec. 30",
+        "event_type": "Military Strike",
+        "id": 12,
+        "lat": 51.72689,
+        "lng": 36.18457,
+        "location": "Kursk",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "kyivindependent_official",
+            "date": "2026-12-30T22:28:02+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/KyivIndependent_official/57965"
+          }
+        ],
+        "url": "https://t.me/KyivIndependent_official/57965",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "a76b4e8ca2a44927e1f0fd560eb3a9bf0d79042176acecccf9e935030e9aa29b"
+    },
+    {
+      "event": {
+        "channel": "kyivindependent_official",
         "confidence": "MEDIUM",
         "coordinate_precision": "settlement_center",
         "country": "UA",
-        "date": "2026-12-08T05:36:44+00:00",
-        "description": "Дніпропетровщина\n8 грудня\n7:30\n\nМайже 10 разів ворог атакував територію області. Обійшлося без постраждалих.\n\n▪️Кам’янський район. Противник атакував транспортну інфраструктуру у П’ятихатській громаді",
+        "date": "2026-12-30T20:37:51+00:00",
+        "description": "⚡️Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire. \n\nThe newborn suffered a blast injury and an open traumatic brain injury, according to the local",
         "event_type": "Military Strike",
         "id": 10,
-        "lat": 48.4647,
-        "lng": 35.0462,
-        "location": "Днепр",
+        "lat": 46.6354,
+        "lng": 32.6169,
+        "location": "Херсон",
         "source_count": 1,
         "source_type": "telegram",
         "sources": [
           {
-            "channel": "dnepr_typical",
-            "date": "2026-12-08T05:36:44+00:00",
+            "channel": "kyivindependent_official",
+            "date": "2026-12-30T20:37:51+00:00",
             "source_type": "telegram",
-            "url": "https://t.me/dnepr_typical/5879"
+            "url": "https://t.me/KyivIndependent_official/57963"
           }
         ],
-        "url": "https://t.me/dnepr_typical/5879",
+        "url": "https://t.me/KyivIndependent_official/57963",
         "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
         "verification_sources": [],
         "verification_status": "not_verified"
       },
-      "fingerprint": "19c2ae9dd4bca8c07fa96bdba22ee93db5a3a5f8debc0205f4c4550735f839f3"
+      "fingerprint": "fc724bcbd49f35e7a9ebd295cfbd3e7e0e6e2268d6a0394782df8960ad0a8225"
+    },
+    {
+      "event": {
+        "channel": "kyivindependent_official",
+        "confidence": "MEDIUM",
+        "coordinate_precision": "settlement_center",
+        "country": "UA",
+        "date": "2026-12-30T20:37:51+00:00",
+        "description": "⚡️Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire. \n\nThe newborn suffered a blast injury and an open traumatic brain injury, according to the local",
+        "event_type": "Military Strike",
+        "id": 11,
+        "lat": 46.63695,
+        "lng": 32.61458,
+        "location": "Kherson",
+        "source_count": 1,
+        "source_type": "telegram",
+        "sources": [
+          {
+            "channel": "kyivindependent_official",
+            "date": "2026-12-30T20:37:51+00:00",
+            "source_type": "telegram",
+            "url": "https://t.me/KyivIndependent_official/57963"
+          }
+        ],
+        "url": "https://t.me/KyivIndependent_official/57963",
+        "verification_note": "Недостаточно отличающихся сообщений для автоматической сверки.",
+        "verification_sources": [],
+        "verification_status": "not_verified"
+      },
+      "fingerprint": "0103344540df939bd9a9beb5cd115d11ef16db0826dd484029a1af6dc09f2b48"
     }
   ],
-  "generated_at": "2027-01-01T02:07:03Z",
+  "generated_at": "2027-01-01T09:42:07Z",
   "method_note": "Изменения показывают разницу между автоматическими выгрузками, а не доказанное изменение обстановки."
 }

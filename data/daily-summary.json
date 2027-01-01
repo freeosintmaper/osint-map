@@ -3,60 +3,61 @@
   "analytical_hypotheses_note": "Автоматические предположения о причинах событий, контроле территории или намерениях сторон не формируются из одной статистики публикаций. Для них нужны отдельная доказательная база и человеческая проверка.",
   "analytical_signals": [],
   "attention_candidates": [],
-  "corroborated_event_count": 2,
+  "corroborated_event_count": 0,
   "country_counts": {
-    "RU": 7,
-    "UA": 11
+    "RU": 8,
+    "UA": 8,
+    "US": 1
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 18,
+  "event_count": 17,
   "event_type_counts": {
     "Military Operation": 2,
-    "Military Strike": 13,
-    "Political Development": 3
+    "Military Strike": 8,
+    "Political Development": 7
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 2,
+    "cross_source_consistent_count": 0,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 16,
+    "not_independently_corroborated_count": 17,
     "rss_reports_not_independently_corroborated_count": 1
   },
-  "generated_at": "2027-01-01T02:07:03Z",
+  "generated_at": "2027-01-01T09:42:07Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 5,
-  "not_verified_event_count": 16,
+  "new_since_previous_snapshot": 7,
+  "not_verified_event_count": 17,
   "period": "last_24_hours",
   "publication_activity_signals": [],
   "source_type_counts": {
     "rss": 1,
-    "telegram": 17
+    "telegram": 16
   },
   "top_locations": [
     {
-      "country": "UA",
-      "events": 5,
-      "location": "Харьков"
-    },
-    {
       "country": "RU",
-      "events": 2,
+      "events": 4,
       "location": "Москва"
     },
     {
-      "country": "RU",
-      "events": 2,
-      "location": "Льгов"
+      "country": "UA",
+      "events": 3,
+      "location": "Киев"
     },
     {
       "country": "RU",
-      "events": 1,
+      "events": 2,
       "location": "Белгород"
     },
     {
       "country": "UA",
       "events": 1,
-      "location": "Киев"
+      "location": "Запорожье"
+    },
+    {
+      "country": "US",
+      "events": 1,
+      "location": "Вашингтон"
     },
     {
       "country": "UA",
@@ -76,17 +77,16 @@
   ],
   "top_sources": {
     "RVvoenkor": 2,
-    "astrapress": 2,
+    "astrapress": 5,
     "bazabazon": 1,
-    "dva_majors": 1,
     "exilenova_plus": 1,
     "kyivindependent_official": 2,
-    "lost_armour": 3,
+    "operativnoZSU": 2,
+    "readovkanews": 1,
     "supernova_plus": 1,
-    "ukrpravda_news": 3,
-    "uniannet": 1,
+    "ukrpravda_news": 1,
     "Суспільне Новини": 1
   },
-  "window_end": "2027-01-01T02:07:03Z",
-  "window_start": "2026-12-31T02:07:03Z"
+  "window_end": "2027-01-01T09:42:07Z",
+  "window_start": "2026-12-31T09:42:07Z"
 }
