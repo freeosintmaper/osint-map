@@ -4,64 +4,81 @@
   "analytical_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 34,
-      "delta": 33,
+      "current_period": 29,
+      "delta": 27,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
-  "attention_candidates": [],
-  "corroborated_event_count": 2,
+  "attention_candidates": [
+    {
+      "country": "US",
+      "date": "2027-01-02T02:32:38+00:00",
+      "description": "Трамп заявил в интервью Fox News, что победить Иран проще, чем заключить с ним сделку.\n\nТрамп заявил The New York Times, что вероятность гибели верховного лидера Ирана Хаменеи и командующего КСИР в ре",
+      "event_type": "Political Development",
+      "fact_checked": false,
+      "location": "Вашингтон",
+      "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
+      "source_count": 2,
+      "sources": [
+        "boris_rozhin",
+        "exilenova_plus"
+      ],
+      "status": "requires_human_review"
+    }
+  ],
+  "corroborated_event_count": 1,
   "country_counts": {
     "RU": 6,
-    "UA": 39,
+    "UA": 37,
     "US": 3
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 48,
+  "event_count": 46,
   "event_type_counts": {
+    "Air Raid Alert": 3,
     "Military Offensive": 5,
     "Military Operation": 4,
-    "Military Strike": 34,
+    "Military Strike": 29,
     "Political Development": 5
   },
   "evidence_breakdown": {
-    "cross_source_consistent_count": 2,
+    "cross_source_consistent_count": 1,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 46,
-    "rss_reports_not_independently_corroborated_count": 27
+    "not_independently_corroborated_count": 45,
+    "rss_reports_not_independently_corroborated_count": 25
   },
-  "generated_at": "2027-01-01T22:58:16Z",
+  "generated_at": "2027-01-02T03:09:58Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 6,
-  "not_verified_event_count": 46,
+  "new_since_previous_snapshot": 5,
+  "not_verified_event_count": 45,
   "period": "last_7_days",
   "publication_activity_signals": [
     {
       "classification": "analytical_signal",
-      "current_period": 34,
-      "delta": 33,
+      "current_period": 29,
+      "delta": 27,
       "event_type": "Military Strike",
       "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
       "label": "Повышенная публикационная активность",
-      "previous_period": 1,
+      "previous_period": 2,
       "requires_human_review": true,
       "signal_type": "publication_volume_change"
     }
   ],
   "source_type_counts": {
-    "rss": 27,
+    "rss": 25,
     "telegram": 21
   },
   "top_locations": [
     {
       "country": "UA",
-      "events": 17,
+      "events": 15,
       "location": "Киев"
     },
     {
@@ -80,11 +97,6 @@
       "location": "Вашингтон"
     },
     {
-      "country": "RU",
-      "events": 2,
-      "location": "Льгов"
-    },
-    {
       "country": "UA",
       "events": 2,
       "location": "Херсон"
@@ -95,25 +107,30 @@
       "location": "Днепр"
     },
     {
-      "country": "UA",
+      "country": "RU",
       "events": 1,
-      "location": "Слов'янськ"
+      "location": "Курск"
+    },
+    {
+      "country": "RU",
+      "events": 1,
+      "location": "Липецк"
     }
   ],
   "top_sources": {
     "BBC News Україна": 3,
-    "astrapress": 3,
-    "bazabazon": 2,
+    "RVvoenkor": 3,
     "boris_rozhin": 1,
     "dnepr_typical": 2,
+    "exilenova_plus": 1,
     "kyivindependent_official": 3,
     "lost_armour": 3,
-    "operativnoZSU": 2,
+    "odesa_typical": 1,
     "ukrpravda_news": 4,
     "Суспільне Новини": 13,
     "УНІАН": 4,
-    "Українська правда": 6
+    "Українська правда": 4
   },
-  "window_end": "2027-01-01T22:58:16Z",
-  "window_start": "2026-12-25T22:58:16Z"
+  "window_end": "2027-01-02T03:09:58Z",
+  "window_start": "2026-12-26T03:09:58Z"
 }
