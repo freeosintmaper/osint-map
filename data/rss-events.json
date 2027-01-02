@@ -671,34 +671,6 @@
       "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
       "verification_sources": [],
       "verification_status": "not_verified"
-    },
-    {
-      "channel": "rss_suspilne",
-      "confidence": "LOW",
-      "coordinate_precision": "settlement_center",
-      "country": "UA",
-      "date": "2026-12-26T08:51:02Z",
-      "description": "Нічна атака на Київ: загинула людина, частина міста без світла й води",
-      "event_type": "Military Offensive",
-      "id": "rss-91e7e7e7f8f1865a3c-524c8a",
-      "lat": 50.4501,
-      "lng": 30.5234,
-      "location": "Киев",
-      "source_count": 1,
-      "source_type": "rss",
-      "sources": [
-        {
-          "channel": "rss_suspilne",
-          "date": "2026-12-26T08:51:02Z",
-          "publisher": "Суспільне Новини",
-          "source_type": "rss",
-          "url": "https://suspilne.media/kyiv/1460777-nicna-ataka-na-kiiv-zaginula-ludina-castina-mista-bez-svitla-j-vodi/"
-        }
-      ],
-      "url": "https://suspilne.media/kyiv/1460777-nicna-ataka-na-kiiv-zaginula-ludina-castina-mista-bez-svitla-j-vodi/",
-      "verification_note": "RSS-заголовок классифицирован правилами и привязан к центру населённого пункта. Это не редакционная проверка и не независимое подтверждение.",
-      "verification_sources": [],
-      "verification_status": "not_verified"
     }
   ],
   "feed_health": {
@@ -706,27 +678,27 @@
       "endpoint": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "events_mapped": 1,
       "items_seen": 19,
-      "last_attempt": "2027-01-02T03:09:55Z",
+      "last_attempt": "2027-01-02T10:30:20Z",
       "last_error": null,
-      "last_success": "2027-01-02T03:09:55Z",
-      "latest_item_at": "2027-01-01T16:33:28Z",
+      "last_success": "2027-01-02T10:30:20Z",
+      "latest_item_at": "2027-01-02T10:26:47Z",
       "status": "ok"
     },
     "rss_kyivindependent": {
       "endpoint": "https://kyivindependent.com/news-archive/rss/",
       "events_mapped": 0,
       "items_seen": 15,
-      "last_attempt": "2027-01-02T03:09:55Z",
+      "last_attempt": "2027-01-02T10:30:20Z",
       "last_error": null,
-      "last_success": "2027-01-02T03:09:55Z",
-      "latest_item_at": "2027-01-01T23:20:00Z",
+      "last_success": "2027-01-02T10:30:20Z",
+      "latest_item_at": "2027-01-02T08:38:34Z",
       "status": "ok"
     },
     "rss_suspilne": {
       "endpoint": "https://suspilne.media/rss/ukrnet.rss",
-      "events_mapped": 13,
+      "events_mapped": 12,
       "items_seen": 50,
-      "last_attempt": "2027-01-02T03:09:55Z",
+      "last_attempt": "2027-01-02T10:30:20Z",
       "last_error": "HTTP 403",
       "last_success": "2027-01-01T22:58:12Z",
       "latest_item_at": "2027-01-01T21:59:28Z",
@@ -736,24 +708,24 @@
       "endpoint": "https://www.pravda.com.ua/rss/view_mainnews/",
       "events_mapped": 0,
       "items_seen": 20,
-      "last_attempt": "2027-01-02T03:09:55Z",
+      "last_attempt": "2027-01-02T10:30:20Z",
       "last_error": null,
-      "last_success": "2027-01-02T03:09:55Z",
-      "latest_item_at": "2027-01-02T01:32:00Z",
+      "last_success": "2027-01-02T10:30:20Z",
+      "latest_item_at": "2027-01-02T08:16:00Z",
       "status": "ok"
     },
     "rss_unian": {
       "endpoint": "https://rss.unian.net/site/news_ukr.rss",
       "events_mapped": 0,
       "items_seen": 100,
-      "last_attempt": "2027-01-02T03:09:55Z",
+      "last_attempt": "2027-01-02T10:30:20Z",
       "last_error": null,
-      "last_success": "2027-01-02T03:09:55Z",
-      "latest_item_at": "2027-01-02T02:30:00Z",
+      "last_success": "2027-01-02T10:30:20Z",
+      "latest_item_at": "2027-01-02T10:21:00Z",
       "status": "ok"
     }
   },
-  "generated_at": "2027-01-02T03:09:55Z",
+  "generated_at": "2027-01-02T10:30:20Z",
   "method_note": "RSS items are separate, unverified source records. Only the title is stored; the original publisher link is retained.",
   "window_days": 7
 }
