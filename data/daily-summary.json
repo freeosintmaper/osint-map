@@ -1,12 +1,24 @@
 {
   "analytical_hypotheses": [],
   "analytical_hypotheses_note": "Автоматические предположения о причинах событий, контроле территории или намерениях сторон не формируются из одной статистики публикаций. Для них нужны отдельная доказательная база и человеческая проверка.",
-  "analytical_signals": [],
+  "analytical_signals": [
+    {
+      "classification": "analytical_signal",
+      "current_period": 8,
+      "delta": 7,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 1,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    }
+  ],
   "attention_candidates": [
     {
       "country": "US",
-      "date": "2027-01-02T10:23:38+00:00",
-      "description": "«50 на 50, а может и 70 на 30»: Трамп оценил возможность ликвидации верховного лидера Ирана  В комментарии журналистам The New York Times президент США Дональд Трамп заявил, что Соединенные Штаты нане",
+      "date": "2027-01-02T16:41:01+00:00",
+      "description": "Джаред Кушнер заявил, что США обсуждают с Украиной и РФ новые обмены военнопленными  Спецпосланник Дональда Трампа сообщил, что завершен крупнейший в ходе этой войны обмен пленными, по его словам, оди",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Вашингтон",
@@ -15,109 +27,124 @@
       "sources": [
         "RVvoenkor",
         "astrapress",
-        "dva_majors",
-        "exilenova_plus"
+        "bazabazon",
+        "dva_majors"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "US",
-      "date": "2027-01-02T09:35:01+00:00",
-      "description": "🇷🇺Трамп опубликовал карту ударов по Ирану🇮🇷\n\n🇺🇸Пресс-секретарь Белого дома Уолтц заявил:\n\n\"Иран планировал убить «смертоносным химическим оружием» Трампа, всю его семью, а также ключевых американских ",
+      "date": "2027-01-02T15:25:56+00:00",
+      "description": "«47 лет главной целью Ирана были США… Америка наконец дает отпор». Трамп прокомментировал американские удары по Ирану   «Этой ночью по моему приказу вооруженные силы США начали массированные и разруши",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Вашингтон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "RVvoenkor",
         "astrapress",
+        "bazabazon",
         "dva_majors",
-        "exilenova_plus"
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "US",
-      "date": "2027-01-02T08:01:23+00:00",
-      "description": "‼️🇺🇸🇮🇷 «Победить их проще, чем заключить сделку»: Трамп заявил о готовности к затяжной войне с Ираном\n\n▪️ Президент США Дональд Трамп заявил, что нынешняя военная операция против Ирана по огневой мощи",
+      "date": "2027-01-02T14:38:51+00:00",
+      "description": "Новые удары по Ирану вдвое превзошли первые атаки по своей мощности — операция США продолжается, заявил Дональд Трамп.\n\nПо его словам, американские силы задействовали беспрецедентный масштаб вооружени",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Вашингтон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "RVvoenkor",
         "astrapress",
+        "bazabazon",
         "dva_majors",
-        "exilenova_plus"
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "US",
-      "date": "2027-01-02T07:40:17+00:00",
-      "description": "‼️🇺🇸🇮🇷 Белый дом обвинил Иран в подготовке покушений на Трампа и руководство США\n\n▪️ Пресс-секретарь Белого дома Майк Уолтц со ссылкой на данные американской разведки заявил, что КСИР якобы готовит по",
+      "date": "2027-01-02T10:39:08+00:00",
+      "description": "Трамп та прем’єр-міністр Ізраїлю Айзенкот під час зустрічі в Мар-а-Лаго минулого тижня таємно домовилися розпочати нову спільну військову кампанію проти Ірану, давши старт операції, яку дві країни роз",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Вашингтон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "RVvoenkor",
         "astrapress",
+        "bazabazon",
         "dva_majors",
-        "exilenova_plus"
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     },
     {
       "country": "US",
-      "date": "2027-01-02T06:49:52+00:00",
-      "description": "«50 на 50, а может и 70 на 30»: Трамп оценил возможность ликвидации верховного лидера Ирана  В комментарии журналистам The New York Times президент США Дональд Трамп заявил, что Соединенные Штаты нане",
+      "date": "2027-01-02T08:33:56+00:00",
+      "description": "🇺🇸США и Израиль🇮🇱 возобновили масштабные удары по Ирану. Тегеран отвечает  «Победить их проще, чем заключить сделку», заявил Трамп в разговоре с Fox News. Американский президент предупредил, что опера",
       "event_type": "Political Development",
       "fact_checked": false,
       "location": "Вашингтон",
       "reason": "Новое сообщение автоматически сопоставлено с отличающимися формулировками как минимум двух Telegram-каналов; первоисточники и детали требуют проверки.",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "RVvoenkor",
         "astrapress",
+        "bazabazon",
         "dva_majors",
-        "exilenova_plus"
+        "ukrpravda_news"
       ],
       "status": "requires_human_review"
     }
   ],
   "corroborated_event_count": 6,
   "country_counts": {
-    "RU": 1,
+    "RU": 3,
     "UA": 7,
     "US": 6
   },
   "editorially_fact_checked_count": 0,
-  "event_count": 14,
+  "event_count": 16,
   "event_type_counts": {
-    "Military Operation": 2,
-    "Military Strike": 6,
-    "Political Development": 6
+    "Air Raid Alert": 1,
+    "Military Strike": 8,
+    "Political Development": 7
   },
   "evidence_breakdown": {
     "cross_source_consistent_count": 6,
     "editorially_fact_checked_count": 0,
     "method_note": "Cross-source consistency means distinct wording and matching event context across at least two Telegram channel labels. It does not establish source independence, truth, or verification of every detail. RSS items remain unverified. Only an explicit editorial fact-check field can count as an editorial check.",
-    "not_independently_corroborated_count": 8,
-    "rss_reports_not_independently_corroborated_count": 1
+    "not_independently_corroborated_count": 10,
+    "rss_reports_not_independently_corroborated_count": 0
   },
-  "generated_at": "2027-01-02T10:30:24Z",
+  "generated_at": "2027-01-02T17:06:08Z",
   "method_note": "Это автоматическая статистика публикаций из открытых источников, а не оценка интенсивности боевых действий, подтверждение фактов или вывод о контроле территории. Несколько публикаций могут ссылаться на один первоисточник.",
-  "new_since_previous_snapshot": 10,
-  "not_verified_event_count": 8,
+  "new_since_previous_snapshot": 13,
+  "not_verified_event_count": 10,
   "period": "last_24_hours",
-  "publication_activity_signals": [],
+  "publication_activity_signals": [
+    {
+      "classification": "analytical_signal",
+      "current_period": 8,
+      "delta": 7,
+      "event_type": "Military Strike",
+      "interpretation_limit": "Изменение числа отобранных публикаций; не измеряет интенсивность боевых действий и может зависеть от работы источников и парсера.",
+      "label": "Повышенная публикационная активность",
+      "previous_period": 1,
+      "requires_human_review": true,
+      "signal_type": "publication_volume_change"
+    }
+  ],
   "source_type_counts": {
-    "rss": 1,
-    "telegram": 13
+    "telegram": 16
   },
   "top_locations": [
     {
@@ -127,36 +154,51 @@
     },
     {
       "country": "UA",
-      "events": 5,
+      "events": 2,
+      "location": "Одесса"
+    },
+    {
+      "country": "UA",
+      "events": 2,
       "location": "Киев"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Днепр"
-    },
-    {
-      "country": "UA",
-      "events": 1,
-      "location": "Сумы"
     },
     {
       "country": "RU",
       "events": 1,
-      "location": "Новомосковськ"
+      "location": "Белгород"
+    },
+    {
+      "country": "RU",
+      "events": 1,
+      "location": "Брянск"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Севастополь"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Запорожье"
+    },
+    {
+      "country": "UA",
+      "events": 1,
+      "location": "Харьков"
     }
   ],
   "top_sources": {
-    "BBC News Україна": 1,
-    "RVvoenkor": 2,
-    "astrapress": 4,
+    "RVvoenkor": 1,
+    "astrapress": 5,
+    "bazabazon": 1,
     "boris_rozhin": 1,
     "dva_majors": 2,
-    "exilenova_plus": 2,
-    "kyivindependent_official": 1,
-    "operativnoZSU": 1,
-    "ukrpravda_news": 1
+    "exilenova_plus": 1,
+    "odesa_typical": 1,
+    "ukrpravda_news": 4,
+    "uniannet": 2
   },
-  "window_end": "2027-01-02T10:30:24Z",
-  "window_start": "2027-01-01T10:30:24Z"
+  "window_end": "2027-01-02T17:06:08Z",
+  "window_start": "2027-01-01T17:06:08Z"
 }
